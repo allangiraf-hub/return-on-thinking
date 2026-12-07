@@ -1,10 +1,6 @@
 {
  "construction": [
   {
-   "date": "2016-10-01",
-   "value": 3703.0
-  },
-  {
    "date": "2016-11-01",
    "value": 3956.0
   },
@@ -474,11 +470,15 @@
   },
   {
    "date": "2026-08-01",
-   "value": 88815.0
+   "value": 89744.0
   },
   {
    "date": "2026-09-01",
-   "value": 96462.0
+   "value": 97392.0
+  },
+  {
+   "date": "2026-10-01",
+   "value": 105186.0
   }
  ],
  "gpu_rental": [
@@ -529,11 +529,6 @@
   },
   {
    "date": "2026-06-29",
-   "value": 4.3472,
-   "gpu_model": "B200"
-  },
-  {
-   "date": "2026-06-29",
    "value": 2.4851,
    "gpu_model": "H200"
   },
@@ -541,6 +536,11 @@
    "date": "2026-06-29",
    "value": 0.1517,
    "gpu_model": "RTX 4090"
+  },
+  {
+   "date": "2026-06-29",
+   "value": 4.3472,
+   "gpu_model": "B200"
   },
   {
    "date": "2026-07-06",
@@ -634,13 +634,13 @@
   },
   {
    "date": "2026-09-28",
-   "value": 0.1144,
-   "gpu_model": "RTX 4090"
+   "value": 2.6693,
+   "gpu_model": "H200"
   },
   {
    "date": "2026-09-28",
-   "value": 2.6693,
-   "gpu_model": "H200"
+   "value": 0.1144,
+   "gpu_model": "RTX 4090"
   },
   {
    "date": "2026-10-05",
@@ -679,17 +679,22 @@
   },
   {
    "date": "2026-11-23",
-   "value": 0.4011,
-   "gpu_model": "A100 SXM4"
-  },
-  {
-   "date": "2026-11-23",
    "value": 0.1144,
    "gpu_model": "RTX 4090"
   },
   {
+   "date": "2026-11-23",
+   "value": 0.4011,
+   "gpu_model": "A100 SXM4"
+  },
+  {
    "date": "2026-11-30",
    "value": 0.1215,
+   "gpu_model": "RTX 4090"
+  },
+  {
+   "date": "2026-12-07",
+   "value": 0.1206,
    "gpu_model": "RTX 4090"
   }
  ],
@@ -5307,6 +5312,24 @@
    "pr_number": null,
    "drawn_fraction": 0.2,
    "drawn_source": "estimated"
+  },
+  {
+   "id": "corescientific-bridge-ddtl-2026",
+   "announced_date": "2026-11-30",
+   "parties": "Core Scientific, Inc. (NASDAQ: CORZ; parent guarantor) / Core Scientific Finance II LLC (co-borrower and borrower representative) and Core Scientific Finance III LLC (co-borrower), with Core Scientific Finance Holding II LLC and Core Scientific Finance Holding III LLC (parent entities, guarantors) / Morgan Stanley Senior Funding, Inc. (administrative agent and collateral agent); Morgan Stanley Senior Funding, Goldman Sachs and TD Securities (USA) LLC (joint lead arrangers and joint bookrunners) and the lenders party thereto",
+   "instrument": "private_credit",
+   "amount_usd": 1125000000,
+   "amount_basis": "disclosed",
+   "location_bucket": "F3",
+   "primary_source_url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
+   "discovery_source": "Cowork scheduled harvest 2026-12-07 (Perplexity search and Exa search; EDGAR full-text search cross-check; released 2026-11-30 after the 2026-11-30 harvest had run, so picked up here); primary = Core Scientific Form 8-K (Items 1.01, 2.03, 7.01; event date 2026-11-23, filed 2026-11-30; acc. 0001839341-26-000033; Exhibit 10.1 = Credit Agreement), fetched via curl on the Mac in this run and the Item 1.01 text read verbatim; the press release of 2026-11-30 (Exhibit 99.1, novemberfinancingfacilit.htm, Miami dateline) fetched via Exa fetch in this run as a cross-check",
+   "circularity_flag": false,
+   "notes": "Closing announced 2026-11-30 of a 'Delayed-Draw Bridge Credit Agreement' dated 2026-11-23 (the Closing Date) providing 'a senior secured loan facility ... in an aggregate principal amount of $1.125 billion', drawable 'in up to five separate advances' until one business day before maturity. 'The Borrowers borrowed $925 million of the $1.125 billion initially available under the Credit Agreement on November 23, 2026, with the remaining $200.0 million available for draw subject to the satisfaction of specified conditions.' Use of proceeds: 'general corporate purposes related to the development of data center assets, including, without limitation, equipment purchases and deposits, energy and commodity deposits, real property acquisition costs and deposits, and pre-development costs', excluding repayment of indebtedness and dividends; no more than 50% of proceeds for data center assets in Pecos County, Texas. Maturity: '364 days after the Closing Date' (i.e. 2027-11-22). Pricing: 'term SOFR (subject to a 0% floor), plus an applicable margin of 3.50% per annum', with the margin increasing by 0.25% at 90 days, a further 0.50% at 180 days and a further 0.50% at 270 days after closing (SOFR+4.75% from day 270); up to $15.1875 million commitment and underwriting fees if fully drawn, plus delayed syndication fees from the three-month anniversary. Security: first-priority lien on substantially all assets of the borrowers and guarantors. Mandatory prepayment / commitment reduction with 100% of net cash proceeds of non-ordinary asset sales, specified new debt, casualty or condemnation proceeds, equity raises and certain development / termination fees; prepayable at any time without premium. Covenants: quarter-end liquidity (unrestricted cash plus undrawn revolver, per the 2026-08-27 8-K) of at least $150.0 million; minimum market capitalisation of $3,000.0 million as a condition to each borrowing. CEO quote in the release: the financing 'adds financial flexibility as we continue development of our customer-contracted projects and advance project bonds, which we still expect to complete in early 2027' - i.e. a bridge to a project-bond take-out (mirrors applied-digital-delta-forge-bridge-2026 and the TeraWulf precedent). Sibling of corescientific-credit-facilities-2026 (2026-08-27, $600m revolver). Context: Core Scientific's Dalton, Georgia campus hosts the CoreWeave / Meta GB300 deployment whose ~$4.3bn CoreWeave Financing DDTL IV-V loan priced on 2026-12-03 (SOFR+300, 98.75 OID per IFR / Bloomberg) but has no 8-K or press release yet, so it is NOT ledgered this week. JUDGMENT CALLS: (1) instrument=private_credit (bank-led senior secured delayed-draw bridge loan; mirrors applied-digital-delta-forge-bridge-2026 and whitefiber-nc1-term-loan-2026); (2) F3 non-circular - external bank credit to a data-centre capital holder, hyperscaler tenants only; (3) amount = the $1.125bn aggregate commitment, not the $925m drawn; (4) drawn_fraction=0.82 disclosed ($925m of $1.125bn drawn on 2026-11-23 per the 8-K; the $200m balance is conditional); (5) announced_date = press-release / 8-K filing date 2026-11-30 (agreement and first draw dated 2026-11-23, a week earlier) - reverse to 2026-11-23 if Allan prefers the agreement date.",
+   "entered_by": "claude",
+   "discovery_mode": "contemporaneous",
+   "pr_number": null,
+   "drawn_fraction": 0.82,
+   "drawn_source": "disclosed"
   }
  ]
 }
