@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T17:40:29+00:00",
+ "generated_at": "2026-12-14T23:38:34+00:00",
  "financing_f1": [
   {
    "ticker": "MSFT",
@@ -334,8 +334,8 @@
    },
    {
     "date": "2026-06-29",
-    "value": 2.4851,
-    "gpu_model": "H200"
+    "value": 4.3472,
+    "gpu_model": "B200"
    },
    {
     "date": "2026-06-29",
@@ -344,8 +344,8 @@
    },
    {
     "date": "2026-06-29",
-    "value": 4.3472,
-    "gpu_model": "B200"
+    "value": 2.4851,
+    "gpu_model": "H200"
    },
    {
     "date": "2026-07-06",
@@ -501,6 +501,11 @@
     "date": "2026-12-07",
     "value": 0.1206,
     "gpu_model": "RTX 4090"
+   },
+   {
+    "date": "2026-12-14",
+    "value": 0.4015,
+    "gpu_model": "RTX 4090"
    }
   ]
  },
@@ -509,34 +514,6 @@
    "unit": "percent",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&_format=csv",
    "points": [
-    {
-     "date": "2025-12-04",
-     "value": 4.11
-    },
-    {
-     "date": "2025-12-05",
-     "value": 4.14
-    },
-    {
-     "date": "2025-12-08",
-     "value": 4.17
-    },
-    {
-     "date": "2025-12-09",
-     "value": 4.18
-    },
-    {
-     "date": "2025-12-10",
-     "value": 4.13
-    },
-    {
-     "date": "2025-12-11",
-     "value": 4.14
-    },
-    {
-     "date": "2025-12-12",
-     "value": 4.19
-    },
     {
      "date": "2025-12-15",
      "value": 4.18
@@ -1508,6 +1485,34 @@
     {
      "date": "2026-12-03",
      "value": 5.08
+    },
+    {
+     "date": "2026-12-04",
+     "value": 5.01
+    },
+    {
+     "date": "2026-12-07",
+     "value": 5.01
+    },
+    {
+     "date": "2026-12-08",
+     "value": 5.01
+    },
+    {
+     "date": "2026-12-09",
+     "value": 4.92
+    },
+    {
+     "date": "2026-12-10",
+     "value": 4.93
+    },
+    {
+     "date": "2026-12-11",
+     "value": 4.88
+    },
+    {
+     "date": "2026-12-14",
+     "value": 4.86
     }
    ]
   },
@@ -1515,30 +1520,6 @@
    "unit": "percent",
    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
    "points": [
-    {
-     "date": "2026-06-11",
-     "value": 4.45
-    },
-    {
-     "date": "2026-06-12",
-     "value": 4.48
-    },
-    {
-     "date": "2026-06-15",
-     "value": 4.47
-    },
-    {
-     "date": "2026-06-16",
-     "value": 4.43
-    },
-    {
-     "date": "2026-06-17",
-     "value": 4.49
-    },
-    {
-     "date": "2026-06-18",
-     "value": 4.46
-    },
     {
      "date": "2026-06-22",
      "value": 4.51
@@ -1994,6 +1975,30 @@
     {
      "date": "2026-12-03",
      "value": 5.08
+    },
+    {
+     "date": "2026-12-04",
+     "value": 5.01
+    },
+    {
+     "date": "2026-12-07",
+     "value": 5.01
+    },
+    {
+     "date": "2026-12-08",
+     "value": 5.01
+    },
+    {
+     "date": "2026-12-09",
+     "value": 4.92
+    },
+    {
+     "date": "2026-12-10",
+     "value": 4.93
+    },
+    {
+     "date": "2026-12-11",
+     "value": 4.88
     }
    ]
   },
@@ -2001,30 +2006,6 @@
    "unit": "percent",
    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAA10Y",
    "points": [
-    {
-     "date": "2026-06-11",
-     "value": 1.55
-    },
-    {
-     "date": "2026-06-12",
-     "value": 1.53
-    },
-    {
-     "date": "2026-06-15",
-     "value": 1.53
-    },
-    {
-     "date": "2026-06-16",
-     "value": 1.55
-    },
-    {
-     "date": "2026-06-17",
-     "value": 1.5
-    },
-    {
-     "date": "2026-06-18",
-     "value": 1.51
-    },
     {
      "date": "2026-06-22",
      "value": 1.51
@@ -2480,6 +2461,30 @@
     {
      "date": "2026-12-03",
      "value": 1.52
+    },
+    {
+     "date": "2026-12-04",
+     "value": 1.56
+    },
+    {
+     "date": "2026-12-07",
+     "value": 1.56
+    },
+    {
+     "date": "2026-12-08",
+     "value": 1.55
+    },
+    {
+     "date": "2026-12-09",
+     "value": 1.57
+    },
+    {
+     "date": "2026-12-10",
+     "value": 1.56
+    },
+    {
+     "date": "2026-12-11",
+     "value": 1.6
     }
    ]
   }

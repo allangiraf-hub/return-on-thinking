@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07",
+ "generated_at": "2026-12-14",
  "revision_band": 0.2,
  "call_rule": "A move is 'called' only when the fixed-mid value leaves the prior quarter's +/-20% revision band AND the next quarter confirms it (two-quarter rule) - so single-quarter noise is never a call.",
  "note": "Historical backfill. The capital stock (denominator) and F come from filed capex/cash-flow truncated at each quarter-end; the Cp numerator is AI revenue stated on or before each quarter; the Cs numerator is a fixed forward projection (no quarterly history), so only its denominator moves. See methodology.",
@@ -381,22 +381,22 @@
   },
   {
    "quarter": "2026-Q4",
-   "asof": "2026-12-07",
+   "asof": "2026-12-14",
    "cp": [
-    0.09965903827763344,
-    0.26242801146960976,
-    0.5695228417377143
+    0.10035466890704009,
+    0.26496931152331177,
+    0.5753921512958403
    ],
    "cs10": [
-    0.08841184190255849,
-    0.669496390016248,
-    3.709040444767793
+    0.08901977515178391,
+    0.6758848211082005,
+    3.746747476034463
    ],
    "F": 0.8831416754361575,
    "stage": "ponzi",
    "color": "#E24B4A",
    "ai_revenue_usd": 105864870000.0,
-   "user_cost_usd": 201702686780.9414,
+   "user_cost_usd": 199768172003.3569,
    "K_total_usd": 997934122575.5374,
    "provisional": true,
    "calls": {

@@ -529,8 +529,8 @@
   },
   {
    "date": "2026-06-29",
-   "value": 2.4851,
-   "gpu_model": "H200"
+   "value": 4.3472,
+   "gpu_model": "B200"
   },
   {
    "date": "2026-06-29",
@@ -539,8 +539,8 @@
   },
   {
    "date": "2026-06-29",
-   "value": 4.3472,
-   "gpu_model": "B200"
+   "value": 2.4851,
+   "gpu_model": "H200"
   },
   {
    "date": "2026-07-06",
@@ -695,6 +695,11 @@
   {
    "date": "2026-12-07",
    "value": 0.1206,
+   "gpu_model": "RTX 4090"
+  },
+  {
+   "date": "2026-12-14",
+   "value": 0.4015,
    "gpu_model": "RTX 4090"
   }
  ],
@@ -5330,6 +5335,78 @@
    "pr_number": null,
    "drawn_fraction": 0.82,
    "drawn_source": "disclosed"
+  },
+  {
+   "id": "applied-digital-computeco4-notes-2026",
+   "announced_date": "2026-12-08",
+   "parties": "Applied Digital Corporation (NASDAQ: APLD; parent; completion guarantor) / APLD ComputeCo 4 LLC (subsidiary issuer) / APLD AEX-01 HoldCo LLC, APLD AEX-01 LLC and APLD AEX-01 LandCo LLC (subsidiary guarantors) / APLD AEX Holdings LLC (direct parent of the issuer; pledgor of the issuer's equity) / Rule 144A and Regulation S qualified institutional buyers; a subsidiary of Meta Platforms, Inc. (tenant of the financed building)",
+   "instrument": "abs",
+   "amount_usd": 1490000000,
+   "amount_basis": "disclosed",
+   "location_bucket": "F3",
+   "primary_source_url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/ex99-1.htm",
+   "discovery_source": "Cowork scheduled harvest 2026-12-14 (Exa search + Perplexity search; Perplexity research as cross-check; ir.applieddigital.com press-release watchlist; EDGAR submissions check via curl on the Mac); primary = Applied Digital pricing press release of 2026-12-08 (Dallas dateline, GlobeNewswire) furnished as Exhibit 99.1 to its Form 8-K of 2026-12-08 (Item 8.01; acc. 0001493152-26-055870), fetched via Exa fetch in this run and the terms read from it; the 8-K body (form8-k.htm, which names the Meta subsidiary as lessee) and the 2026-12-07 launch release (Exhibit 99.2 to the 8-K of 2026-12-07, acc. 0001493152-26-055548) surfaced by Exa search in this run as cross-checks",
+   "circularity_flag": false,
+   "notes": "PRICED 2026-12-08: APLD ComputeCo 4 LLC 'has priced a $1.49 billion offering ... of 8.500% senior secured notes due 2031 ... at an issue price of 95.607%', sold under Rule 144A / Regulation S; 'The Offering is expected to close on or around December 11, 2026, subject to market and other conditions' - no closing release or 8-K found as of this run. Use of proceeds: '(i) fund the development and construction of a 150 MW (critical IT load) data center building ... at Delta Forge 1, Applied Digital's AI Factory campus in Boyce, Louisiana' (the 8-K adds 'currently leased to a subsidiary of Meta Platforms, Inc.'), '(ii) repay in full the aggregate principal balance, if any, plus any accrued interest under the secured bridge loan facility entered into on November 20, 2026' (= applied-digital-delta-forge-bridge-2026, the $300m SOFR+300 364-day bridge - its take-out; that row stays as the bridge commitment), '(iii) fund the Project Accounts, including ... the Debt Service Reserve Account' and '(iv) pay related fees and expenses'. Security: first-priority liens on substantially all assets of the issuer and the three subsidiary guarantors and on all equity of the issuer held by APLD AEX Holdings LLC; Applied Digital gives 'a customary completion guarantee'. Press (Bloomberg via Bisnow/Investing.com) names Goldman Sachs as lead and reports this and TeraWulf's planned ~$5.25bn Hawesville notes as the first data-centre junk bonds since late September - TeraWulf's deal is NOT ledgered (no issuer document). Sibling of applied-digital-computeco3-notes-2026 ($1.59bn 7.000% due 2031, Polaris Forge 1, June 2026): coupon up 150 bp and issued at a 4.4-point discount for a Meta-leased building vs par for a CoreWeave-leased one. JUDGMENT CALLS: (1) instrument=abs (project / lease-backed senior secured notes issued by a ring-fenced subsidiary; mirrors computeco3) - reverse to private_credit if 144A notes are read as corporate credit; (2) F3 non-circular - external bond-market credit to a capital holder, hyperscaler is tenant only; (3) amount = $1.49bn face, not the ~$1.425bn gross proceeds implied by the 95.607 issue price; (4) drawn_fraction=1.0 estimated - notes fund in full at closing, but closing (expected 2026-12-11) is not confirmed by a primary document in this run - FLAG, set drawn_source=reported when a closing 8-K appears; (5) announced_date = pricing release date 2026-12-08 (launch 2026-12-07).",
+   "entered_by": "claude",
+   "discovery_mode": "contemporaneous",
+   "pr_number": null,
+   "drawn_fraction": 1.0,
+   "drawn_source": "estimated"
+  },
+  {
+   "id": "coreweave-ddtl-4-5-2026",
+   "announced_date": "2026-12-07",
+   "parties": "CoreWeave, Inc. (NASDAQ: CRWV; parent) / one or more wholly owned CoreWeave subsidiaries (SPV borrower(s); not named in the release or prospectus) / institutional lenders (not named in the primary documents) / a 'strategic customer' (not named in the filings; press reports Meta Platforms) as the contracted off-taker",
+   "instrument": "private_credit",
+   "amount_usd": 4300000000,
+   "amount_basis": "disclosed",
+   "location_bucket": "F3",
+   "primary_source_url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/default.aspx",
+   "discovery_source": "Cowork scheduled harvest 2026-12-14 (Exa search + Perplexity search; Perplexity research as cross-check; investors.coreweave.com watchlist; EDGAR submissions check via curl on the Mac; carried over as a watch item from the 2026-12-07 harvest, which found no primary document); primary = CoreWeave press release of 2026-12-07 'CoreWeave Advances Financing Strategy to Fund Existing Backlog Through 2027' (Livingston NJ dateline, Business Wire 20261207635269) on investors.coreweave.com, fetched via Exa fetch in this run and the amount and margin read from it; co-primary = the 424B2 preliminary prospectus supplement of 2026-12-07 (sec.gov, acc. 0001628280-26-077540, 'Delayed Draw Term Loan 4.5 Facility' summary), fetched via Exa fetch in this run and the funding mechanics read from it",
+   "circularity_flag": false,
+   "notes": "PRICED, not confirmed closed by a primary: the release says CoreWeave 'recently priced a $4.3 billion delayed draw term loan facility (DDTL 4.5 Facility) at SOFR + 300 basis points, reflecting strong investor demand. Backed by contracted customer workloads and the HPC infrastructure that supports them'. The 424B2 of the same day: 'We are currently in the process of entering into a new delayed draw term loan facility (the DDTL 4.5 Facility), with one or more of our wholly owned subsidiaries, which is expected to provide for delayed draw term loans in an aggregate principal amount not to exceed approximately $4.3 billion. The full principal amount is expected to be funded at closing, with a portion paid to us at closing and the remainder deposited into an escrow account, from which it may be drawn after closing ... to primarily fund the purchase and installation of certain equipment, hardware, infrastructure and other systems to be utilized by us in order to provide a strategic customer with certain services ordered by such strategic customer.' Maturity, rating, arrangers and the customer are NOT in the primary documents; press (Bloomberg / IFR / Fitch via trade press) reports ~6-year tenor, 98.75 OID, >$10bn of orders, tightened from SOFR+325 talk, expected 'A-' (Fitch) as the second investment-grade GPU-backed DDTL after DDTL 4.0, collateral of ~60,000 NVIDIA GB300 GPUs hosted at Core Scientific's Dalton GA campus and a Meta take-or-pay contract of up to $14.2bn through 2031, and a final size of $4.35bn - none of which is ledgered. Eighth CoreWeave DDTL (ledger has coreweave-ddtl-5-5-2026 and the coreweave-credit-facilities rollup; DDTL 4.0 $8.5bn and 5.0 $3.1bn remain backfill gaps). Same release: ~$650m raised under the ATM programme in Q4 2026 (no separate primary; NOT ledgered) and >$1.5bn of expected incremental customer prepayment (customer finance, not an instrument in the enum; NOT ledgered). JUDGMENT CALLS: (1) amount = $4.3bn as stated in the release and prospectus, not the $4.35bn final size reported by Bloomberg - restate when an 8-K or closing release appears; (2) instrument=private_credit (syndicated SPV term loan; mirrors coreweave-ddtl-5-5-2026); (3) F3 non-circular - financial lenders, the hyperscaler is the off-taker only; (4) drawn_fraction=1.0 estimated because the prospectus says the full principal funds at closing (part into escrow) - reverse to 0.2 to mirror the DDTL 5.5 convention or to 0.0 if closing is doubted - FLAG; (5) announced_date = release date 2026-12-07 (press says priced 2026-12-03/05).",
+   "entered_by": "claude",
+   "discovery_mode": "contemporaneous",
+   "pr_number": null,
+   "drawn_fraction": 1.0,
+   "drawn_source": "estimated"
+  },
+  {
+   "id": "coreweave-janestreet-equity-2026",
+   "announced_date": "2026-12-07",
+   "parties": "CoreWeave, Inc. (NASDAQ: CRWV; issuer) / Jane Street (purchaser of all the securities from the underwriters; also a CoreWeave customer and an April 2026 investor) / J.P. Morgan Securities LLC (representative of the underwriters; lead book-runner), Goldman Sachs, Morgan Stanley, Citigroup, Deutsche Bank Securities and MUFG (joint book-runners) and nine further book-runners",
+   "instrument": "equity",
+   "amount_usd": 3000000000,
+   "amount_basis": "disclosed",
+   "location_bucket": "F3",
+   "primary_source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
+   "discovery_source": "Cowork scheduled harvest 2026-12-14 (Exa search + Perplexity search; Perplexity research as cross-check; investors.coreweave.com watchlist; EDGAR submissions check via curl on the Mac); primary = CoreWeave Form 8-K (Item 8.01; event date 2026-12-07, filed 2026-12-09; acc. 0001769628-26-000490; Exhibit 99.1 = pricing press release), fetched via Exa fetch in this run and the terms and the closing read from it; the pricing release on investors.coreweave.com and the 'Advances Financing Strategy' release of 2026-12-07 (which names Jane Street as purchaser) fetched via Exa fetch as cross-checks; the 424B2 prospectus supplement (acc. 0001628280-26-077540) read for use of proceeds",
+   "circularity_flag": false,
+   "notes": "CLOSED 2026-12-09 per the 8-K: 'the pricing of its underwritten offering and sale ... of (i) 7,000,000 shares ... of the Company's Class A common stock ... (ii) 43,000,000 pre-funded warrants ... and (iii) 50,000,000 warrants (the Detachable Warrants)'; 'Each share of Common Stock was offered with one Detachable Warrant ... at a combined price to the public of $60.00. Each Pre-Funded Warrant was offered with one Detachable Warrant ... at a combined price to the public of $60.00'; 'The net proceeds from the Offering ... were approximately $2,960.4 million. The Offering closed on December 9, 2026.' Detachable Warrants exercisable at $95.00 until 2031-12-19 (a further $4.75bn if exercised in full - NOT counted); 9.90% beneficial-ownership cap; 60-day lock-up. The $60 price was a ~25% premium and the $95 strike a 98% premium to the 2026-12-04 close. The companion release says 'The securities offered will be purchased from the underwriters by Jane Street' and quotes Jane Street: 'CoreWeave gives our researchers the performance and flexibility to develop and reliably scale increasingly complex models' - i.e. a CUSTOMER buying its supplier's equity at a premium (press: Jane Street invested $1bn in April 2026 and has committed ~$6bn of cloud spend). Use of proceeds: general corporate purposes; the release frames it as the last parent-level capital needed to fund the $132.5bn backlog through 2027, alongside ~$650m of Q4 ATM proceeds and >$10.5bn of customer prepayments and deposits (neither ledgered). Context: CoreWeave's unsecured notes were yielding ~16% (press), so equity at a premium from a customer replaced parent-level debt. JUDGMENT CALLS: (1) F3 non-circular - Jane Street is a customer / financial investor, not a chip or cloud vendor - reverse to F4 / circularity_flag=true if customer-funded supplier equity is treated as circular (it is the mirror image of vendor finance); (2) amount = $3.0bn gross (60 x 50m units), not the $2,960.4m net; (3) instrument=equity for common stock plus pre-funded and detachable warrants (the warrants are not valued separately); (4) drawn_fraction=1.0 reported (closed 2026-12-09); (5) announced_date = pricing date 2026-12-07.",
+   "entered_by": "claude",
+   "discovery_mode": "contemporaneous",
+   "pr_number": null,
+   "drawn_fraction": 1.0,
+   "drawn_source": "reported"
+  },
+  {
+   "id": "edged-us-facilities-2026",
+   "announced_date": "2026-12-08",
+   "parties": "Edged US (private; AI-ready data-centre campus developer-operator; borrower) / MUFG Bank, Ltd. (lead, revolving credit facility and letter of credit facility) with Natixis CIB (documentation agent, LC facility), Citibank, N.A., Mizuho Bank, Ltd., Goldman Sachs Bank USA, CIBC, Standard Chartered, Societe Generale and Credit Agricole CIB (revolver / LC lender group) / Deutsche Bank AG and TD Securities (leads, multi-asset project finance facility) with Standard Chartered and First Citizens Bank",
+   "instrument": "private_credit",
+   "amount_usd": 725000000,
+   "amount_basis": "disclosed",
+   "location_bucket": "F3",
+   "primary_source_url": "https://www.prnewswire.com/news-releases/edged-us-secures-1-7-billion-in-new-financing-commitments-to-support-continued-platform-growth-302959858.html",
+   "discovery_source": "Cowork scheduled harvest 2026-12-14 (Exa search + Perplexity search; Perplexity research as cross-check; Exa search surfaced the PR Newswire release); primary = Edged US press release of 2026-12-08 (New York dateline, PR Newswire 302959858), fetched via Exa fetch in this run and the terms read from it; the same release on edged.us/news surfaced by Exa search as a cross-check",
+   "circularity_flag": false,
+   "notes": "Announced 2026-12-08: 'an additional $1.7 billion in new financing commitments: a $395 million upsized corporate revolving credit facility led by MUFG Bank, Ltd., a $950 million letter of credit facility led by MUFG Bank, Ltd. with Natixis CIB as documentation agent, and a $330 million upsize to the company's multi-asset project finance facility led by Deutsche Bank AG and TD Securities' ($395m + $950m + $330m = $1.675bn, rounded by the issuer to $1.7bn). 'These additional commitments bring cumulative year-to-date commitments to $3.6 billion' (so ~$1.9bn of earlier-2026 Edged commitments, including the base project finance facility, are NOT in the ledger - BACKFILL candidate). 'The three facilities can be upsized by an additional $1 billion over time' (accordion, NOT counted). Pricing, margins and maturities NOT disclosed. Edged US 'builds and operates ultra-efficient, AI-ready data center campuses for hyperscalers, technology providers and large enterprises' across Atlanta, Chicago, Columbus, Council Bluffs, Dallas, Des Moines, Ft. Worth, Kansas City and Phoenix; waterless ThermalWorks cooling, design PUE 1.15. JUDGMENT CALLS: (1) amount = $725m = the $395m revolver plus the $330m project-finance upsize; the $950m letter-of-credit facility is EXCLUDED as contingent, non-funded capacity (mirrors switch-revolver-lc-2026, where the LC facility was left out) - reverse to $1.675bn to count all three commitments as the issuer does; (2) the release calls the revolver 'upsized' without stating the increment, so the whole $395m is counted as the issuer presents it ('new financing commitments') - reverse to the increment if the base revolver is later ledgered; (3) instrument=private_credit for syndicated bank facilities (enum lacks 'bank_facility'; mirrors switch / nscale-revolver); (4) F3 non-circular - bank credit to a data-centre capital holder; (5) drawn_fraction=0.2 estimated - revolver and project-finance commitments, utilisation not stated (mirrors switch-revolver-lc-2026) - FLAG; (6) announced_date = release date 2026-12-08.",
+   "entered_by": "claude",
+   "discovery_mode": "contemporaneous",
+   "pr_number": null,
+   "drawn_fraction": 0.2,
+   "drawn_source": "estimated"
   }
  ]
 }
