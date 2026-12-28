@@ -1,0 +1,13 @@
+series_id,date,value,unit,source_url,retrieved_at,tier
+fmp_amzn_interest_q,2023-12-31,713000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=AMZN,2026-12-28T16:40:58+00:00,T2
+fmp_amzn_interest_q,2024-03-31,644000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=AMZN,2026-12-28T16:40:58+00:00,T2
+fmp_amzn_interest_q,2024-06-30,589000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=AMZN,2026-12-28T16:40:58+00:00,T2
+fmp_amzn_interest_q,2024-09-30,603000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=AMZN,2026-12-28T16:40:58+00:00,T2
+fmp_amzn_interest_q,2024-12-31,570000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=AMZN,2026-12-28T16:40:58+00:00,T2
+fmp_amzn_interest_q,2025-03-31,541000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=AMZN,2026-12-28T16:40:58+00:00,T2
+fmp_amzn_interest_q,2025-06-30,516000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=AMZN,2026-12-28T16:40:58+00:00,T2
+fmp_amzn_interest_q,2025-09-30,538000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=AMZN,2026-12-28T16:40:58+00:00,T2
+fmp_amzn_interest_q,2025-12-31,679000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=AMZN,2026-12-28T16:40:58+00:00,T2
+fmp_amzn_interest_q,2026-03-31,800000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=AMZN,2026-12-28T16:40:58+00:00,T2
+fmp_amzn_interest_q,2026-06-30,1314000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=AMZN,2026-12-28T16:40:58+00:00,T2
+fmp_amzn_interest_q,2026-09-30,1691000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=AMZN,2026-12-28T16:40:58+00:00,T2

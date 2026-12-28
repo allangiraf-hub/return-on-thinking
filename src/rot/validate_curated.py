@@ -55,11 +55,36 @@ def check_ai_revenue() -> list[str]:
     return errors
 
 
+LOANS = CURATED / "loans.csv"
+LOAN_FIELDS = ("id", "what", "amount_usd", "drawn", "payer", "claim", "source_url", "as_of")
+
+
+def check_loans() -> list[str]:
+    """The table of who repays the lenders: every cell filled ("Not disclosed" is an answer), every row in the ledger."""
+    if not LOANS.exists():
+        return []
+    with open(LEDGER) as f:
+        known = {r["id"] for r in csv.DictReader(f)}
+    out = []
+    with open(LOANS) as f:
+        for i, row in enumerate(csv.DictReader(f), start=2):
+            out += [f"loans.csv line {i}: missing {k}" for k in LOAN_FIELDS if not (row.get(k) or "").strip()]
+            if row.get("id") not in known:
+                out.append(f"loans.csv line {i}: {row.get('id')} is not in the ledger")
+            if row.get("source_url") and not URL_PATTERN.match(row["source_url"]):
+                out.append(f"loans.csv line {i}: source_url not an allowed primary domain")
+    return out
+
+
+def errors() -> list[str]:
+    return check_ledger() + check_ai_revenue() + check_loans()
+
+
 def main() -> None:
-    errors = check_ledger() + check_ai_revenue()
-    for e in errors:
+    found = errors()
+    for e in found:
         print(f"::error::{e}")
-    sys.exit(1 if errors else 0)
+    sys.exit(1 if found else 0)
 
 
 if __name__ == "__main__":

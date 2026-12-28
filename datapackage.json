@@ -317,6 +317,43 @@
    }
   },
   {
+   "name": "edgar_amzn_debt_q",
+   "path": "data/series/edgar_amzn_debt_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "edgar_amzn_ocf_q",
    "path": "data/series/edgar_amzn_ocf_q.csv",
    "format": "csv",
@@ -724,6 +761,43 @@
    }
   },
   {
+   "name": "edgar_googl_debt_q",
+   "path": "data/series/edgar_googl_debt_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "edgar_googl_ocf_q",
    "path": "data/series/edgar_googl_ocf_q.csv",
    "format": "csv",
@@ -948,6 +1022,43 @@
   {
    "name": "edgar_meta_debt_issued_q",
    "path": "data/series/edgar_meta_debt_issued_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "edgar_meta_debt_q",
+   "path": "data/series/edgar_meta_debt_q.csv",
    "format": "csv",
    "schema": {
     "fields": [
@@ -1723,6 +1834,80 @@
    }
   },
   {
+   "name": "fmp_amzn_interest_q",
+   "path": "data/series/fmp_amzn_interest_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fmp_amzn_opinc_q",
+   "path": "data/series/fmp_amzn_opinc_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "fmp_apld_advances_q",
    "path": "data/series/fmp_apld_advances_q.csv",
    "format": "csv",
@@ -1871,8 +2056,82 @@
    }
   },
   {
+   "name": "fmp_apld_interest_q",
+   "path": "data/series/fmp_apld_interest_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "fmp_apld_ocf_q",
    "path": "data/series/fmp_apld_ocf_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fmp_apld_opinc_q",
+   "path": "data/series/fmp_apld_opinc_q.csv",
    "format": "csv",
    "schema": {
     "fields": [
@@ -2093,8 +2352,82 @@
    }
   },
   {
+   "name": "fmp_crwv_interest_q",
+   "path": "data/series/fmp_crwv_interest_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "fmp_crwv_ocf_q",
    "path": "data/series/fmp_crwv_ocf_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fmp_crwv_opinc_q",
+   "path": "data/series/fmp_crwv_opinc_q.csv",
    "format": "csv",
    "schema": {
     "fields": [
@@ -2352,6 +2685,80 @@
    }
   },
   {
+   "name": "fmp_googl_interest_q",
+   "path": "data/series/fmp_googl_interest_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fmp_googl_opinc_q",
+   "path": "data/series/fmp_googl_opinc_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "fmp_iren_advances_q",
    "path": "data/series/fmp_iren_advances_q.csv",
    "format": "csv",
@@ -2500,8 +2907,82 @@
    }
   },
   {
+   "name": "fmp_iren_interest_q",
+   "path": "data/series/fmp_iren_interest_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "fmp_iren_ocf_q",
    "path": "data/series/fmp_iren_ocf_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fmp_iren_opinc_q",
+   "path": "data/series/fmp_iren_opinc_q.csv",
    "format": "csv",
    "schema": {
     "fields": [
@@ -2685,6 +3166,80 @@
    }
   },
   {
+   "name": "fmp_meta_interest_q",
+   "path": "data/series/fmp_meta_interest_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fmp_meta_opinc_q",
+   "path": "data/series/fmp_meta_opinc_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "fmp_msft_advances_q",
    "path": "data/series/fmp_msft_advances_q.csv",
    "format": "csv",
@@ -2761,6 +3316,80 @@
   {
    "name": "fmp_msft_debt_q",
    "path": "data/series/fmp_msft_debt_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fmp_msft_interest_q",
+   "path": "data/series/fmp_msft_interest_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fmp_msft_opinc_q",
+   "path": "data/series/fmp_msft_opinc_q.csv",
    "format": "csv",
    "schema": {
     "fields": [
@@ -2944,8 +3573,82 @@
    }
   },
   {
+   "name": "fmp_nbis_interest_q",
+   "path": "data/series/fmp_nbis_interest_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "fmp_nbis_ocf_q",
    "path": "data/series/fmp_nbis_ocf_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fmp_nbis_opinc_q",
+   "path": "data/series/fmp_nbis_opinc_q.csv",
    "format": "csv",
    "schema": {
     "fields": [
@@ -3131,6 +3834,80 @@
   {
    "name": "fmp_orcl_debt_q",
    "path": "data/series/fmp_orcl_debt_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fmp_orcl_interest_q",
+   "path": "data/series/fmp_orcl_interest_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fmp_orcl_opinc_q",
+   "path": "data/series/fmp_orcl_opinc_q.csv",
    "format": "csv",
    "schema": {
     "fields": [

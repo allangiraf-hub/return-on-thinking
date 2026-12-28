@@ -33,7 +33,7 @@ TRAJ_FILE = SITE_DATA / "trajectory.json"
 # Single source of truth for the version string the site prints (v5.2 audit:
 # this was hard-coded to "v5" here while the methodology page and the working
 # paper had moved to v5.2).
-METHODOLOGY_VERSION = "v6.1"
+METHODOLOGY_VERSION = "v6.2"
 
 
 def _trail_from_trajectory(n: int, q: str, point: dict) -> list:
@@ -126,6 +126,7 @@ def assemble() -> dict:
         "ai_revenue": json.loads(pd.read_csv(_CUR/"ai_revenue.csv").to_json(orient="records")) if (_CUR/"ai_revenue.csv").exists() else [],
         "ledger": json.loads(pd.read_csv(_CUR/"ledger.csv").to_json(orient="records")) if (_CUR/"ledger.csv").exists() else [],
     }
+    detail["loans"] = json.loads(pd.read_csv(_CUR/"loans.csv").to_json(orient="records")) if (_CUR/"loans.csv").exists() else []
     (SITE_DATA/"detail.json").write_text(json.dumps(detail, indent=1, default=str))
     build_ticker()  # refresh the weekly ticker too
     return {"quarter": q, "cp_mid": cp["cp_mid"], "cs10_mid": cs10["mid"], "F": frag["F"], "stage": frag["stage"]}

@@ -40,12 +40,21 @@ def _latest(ticker: str, asof: pd.Timestamp) -> pd.Timestamp | None:
 
 
 def _level(ticker: str, name: str, end: pd.Timestamp) -> float | None:
-    try:
-        s = read_series(f"fmp_{ticker.lower()}_{name}_q")
-    except FileNotFoundError:
+    """Balance-sheet figure at `end`. For debt, the filed lines win where they come to more than the
+    vendor's total for the same date: the vendor leaves lines out (see collectors/edgar_debt.py)."""
+    last = {}
+    for src in ("fmp", "edgar"):
+        try:
+            s = read_series(f"{src}_{ticker.lower()}_{name}_q")
+        except FileNotFoundError:
+            continue
+        s = s[s["date"] <= end].sort_values("date")
+        if len(s):
+            last[src] = (s["date"].iloc[-1], float(s["value"].iloc[-1]))
+    if not last:
         return None
-    s = s[s["date"] <= end].sort_values("date")
-    return float(s["value"].iloc[-1]) if len(s) else None
+    newest = max(d for d, _ in last.values())
+    return max(v for d, v in last.values() if d == newest)
 
 
 def missing_advances(asof=None) -> list[str]:
@@ -57,6 +66,44 @@ def missing_advances(asof=None) -> list[str]:
         end = _latest(t, asof)
         have = quarters(t, "advances").index
         out += [f"{t} {q.date()}" for q in (end - pd.offsets.MonthEnd(3 * i) for i in range(4)) if q not in have] if end is not None else []
+    return out
+
+
+def _cover(ticker: str, asof: pd.Timestamp) -> dict | None:
+    """Operating profit against interest charged, over the latest four quarters both are known.
+    Times covered is None when operating profit is negative: there is nothing to cover interest with."""
+    p, i = quarters(ticker, "opinc", asof), quarters(ticker, "interest", asof)
+    both = p.index.intersection(i.index)
+    if not len(both) or (asof - both.max()).days > STALE_DAYS:
+        return None
+    idx = [both.max() - pd.offsets.MonthEnd(3 * n) for n in range(4)]
+    if any(q not in both for q in idx):
+        return None
+    profit, interest = float(p[idx].sum()), float(i[idx].sum())
+    return {"to": both.max().date().isoformat(), "operating_profit_usd": profit, "interest_usd": interest,
+            "quarter": {"operating_profit_usd": float(p[idx[0]]), "interest_usd": float(i[idx[0]])},
+            "times": profit / interest if profit > 0 and interest > 0 else None}
+
+
+def stale_debt(asof=None) -> list[str]:
+    """Firms whose filed debt total lags the vendor's: until EDGAR catches up, the vendor's lower figure is used."""
+    out = []
+    for t in ("AMZN", "GOOGL", "META"):
+        v, e = (read_series(f"{src}_{t.lower()}_debt_q")["date"].max() for src in ("fmp", "edgar"))
+        if v > e:
+            out.append(f"{t} {v.date()}")
+    return out
+
+
+def missing_interest(asof=None) -> list[str]:
+    """Quarters in a firm's trailing year where a firm with more than $1bn of debt shows exactly zero
+    interest, or where operating profit is exactly zero. The vendor does this when it cannot place the line; read it from the filing instead."""
+    asof = pd.Timestamp(asof) if asof is not None else pd.Timestamp.today().normalize()
+    uni, out = load_universe(), []
+    for t in uni[uni.bucket.isin(GROUPS.values())].ticker:
+        s = quarters(t, "interest", asof)
+        out += [f"{t} {q.date()}" for q, v in s.tail(4).items() if v == 0 and (_level(t, "debt", q) or 0) > 1e9]
+        out += [f"{t} {q.date()} operating profit" for q, v in quarters(t, "opinc", asof).tail(4).items() if v == 0]
     return out
 
 
@@ -87,7 +134,8 @@ def funding_gap(asof=None) -> dict:
                           "operating_cash_usd": ocf, "advances_usd": adv, "own_cash_usd": own,
                           "gap_usd": max(0.0, spend - own), "gap_before_advances_usd": max(0.0, spend - ocf),
                           "covers": "all" if own >= spend else "part" if own > NONE * spend else "none",
-                          "cash_usd": _level(t, "cash", end), "debt_usd": _level(t, "debt", end)})
+                          "cash_usd": _level(t, "cash", end), "debt_usd": _level(t, "debt", end),
+                          "interest_cover": _cover(t, asof)})
             q1, q0 = _sum(t, end, 1), _sum(t, end - pd.offsets.MonthEnd(12), 1)
             if q1 and q0:   # same firms on both sides
                 now = [now[0] + q1[0], now[1] + q1[1] - q1[2]]

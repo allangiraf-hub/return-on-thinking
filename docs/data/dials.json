@@ -125,7 +125,7 @@
     "own_cash_usd": 694509000000.0,
     "gap_usd": 110371000000.0,
     "cash_usd": 561154000000.0,
-    "debt_usd": 848762000000.0,
+    "debt_usd": 882073000000.0,
     "quarter": {
      "spending_usd": 232748000000.0,
      "spending_year_ago_usd": 109304000000.0,
@@ -163,7 +163,17 @@
     "gap_before_advances_usd": 0.0,
     "covers": "all",
     "cash_usd": 64643000000.0,
-    "debt_usd": 133931000000.0
+    "debt_usd": 133931000000.0,
+    "interest_cover": {
+     "to": "2026-09-30",
+     "operating_profit_usd": 163191000000.0,
+     "interest_usd": 3223000000.0,
+     "quarter": {
+      "operating_profit_usd": 45915000000.0,
+      "interest_usd": 870000000.0
+     },
+     "times": 50.6332609370152
+    }
    },
    {
     "ticker": "GOOGL",
@@ -177,7 +187,17 @@
     "gap_before_advances_usd": 0.0,
     "covers": "all",
     "cash_usd": 265098000000.0,
-    "debt_usd": 142933000000.0
+    "debt_usd": 150331000000.0,
+    "interest_cover": {
+     "to": "2026-09-30",
+     "operating_profit_usd": 156976000000.0,
+     "interest_usd": 3076000000.0,
+     "quarter": {
+      "operating_profit_usd": 40576000000.0,
+      "interest_usd": 967000000.0
+     },
+     "times": 51.032509752925876
+    }
    },
    {
     "ticker": "AMZN",
@@ -191,7 +211,17 @@
     "gap_before_advances_usd": 46892000000.0,
     "covers": "part",
     "cash_usd": 114226000000.0,
-    "debt_usd": 271949000000.0
+    "debt_usd": 295115000000.0,
+    "interest_cover": {
+     "to": "2026-09-30",
+     "operating_profit_usd": 104366000000.0,
+     "interest_usd": 4484000000.0,
+     "quarter": {
+      "operating_profit_usd": 28076000000.0,
+      "interest_usd": 1691000000.0
+     },
+     "times": 23.275200713648527
+    }
    },
    {
     "ticker": "META",
@@ -205,7 +235,17 @@
     "gap_before_advances_usd": 0.0,
     "covers": "all",
     "cash_usd": 82449000000.0,
-    "debt_usd": 112095000000.0
+    "debt_usd": 114842000000.0,
+    "interest_cover": {
+     "to": "2026-09-30",
+     "operating_profit_usd": 79380000000.0,
+     "interest_usd": 2935000000.0,
+     "quarter": {
+      "operating_profit_usd": 12988000000.0,
+      "interest_usd": 882000000.0
+     },
+     "times": 27.045996592844975
+    }
    },
    {
     "ticker": "ORCL",
@@ -219,7 +259,17 @@
     "gap_before_advances_usd": 43171000000.0,
     "covers": "part",
     "cash_usd": 34738000000.0,
-    "debt_usd": 187854000000.0
+    "debt_usd": 187854000000.0,
+    "interest_cover": {
+     "to": "2026-11-30",
+     "operating_profit_usd": 25756000000.0,
+     "interest_usd": 5578000000.0,
+     "quarter": {
+      "operating_profit_usd": 7430000000.0,
+      "interest_usd": 1531000000.0
+     },
+     "times": 4.617425600573682
+    }
    },
    {
     "ticker": "CRWV",
@@ -233,7 +283,17 @@
     "gap_before_advances_usd": 20420812000.0,
     "covers": "part",
     "cash_usd": 5589000000.0,
-    "debt_usd": 66219000000.0
+    "debt_usd": 66219000000.0,
+    "interest_cover": {
+     "to": "2026-09-30",
+     "operating_profit_usd": -75589000.0,
+     "interest_usd": 2409644000.0,
+     "quarter": {
+      "operating_profit_usd": 207000000.0,
+      "interest_usd": 846000000.0
+     },
+     "times": null
+    }
    },
    {
     "ticker": "NBIS",
@@ -247,7 +307,17 @@
     "gap_before_advances_usd": 12421300000.0,
     "covers": "none",
     "cash_usd": 7425600000.0,
-    "debt_usd": 16072300000.0
+    "debt_usd": 16072300000.0,
+    "interest_cover": {
+     "to": "2026-09-30",
+     "operating_profit_usd": -503500000.0,
+     "interest_usd": 313200000.0,
+     "quarter": {
+      "operating_profit_usd": 50400000.0,
+      "interest_usd": 112500000.0
+     },
+     "times": null
+    }
    },
    {
     "ticker": "APLD",
@@ -261,7 +331,17 @@
     "gap_before_advances_usd": 4455412000.0,
     "covers": "part",
     "cash_usd": 2949909000.0,
-    "debt_usd": 6483408000.0
+    "debt_usd": 6483408000.0,
+    "interest_cover": {
+     "to": "2026-08-31",
+     "operating_profit_usd": -296050000.0,
+     "interest_usd": 97113000.0,
+     "quarter": {
+      "operating_profit_usd": -62379000.0,
+      "interest_usd": 77383000.0
+     },
+     "times": null
+    }
    },
    {
     "ticker": "IREN",
@@ -275,7 +355,17 @@
     "gap_before_advances_usd": 6132190481.0,
     "covers": "none",
     "cash_usd": 3522000000.0,
-    "debt_usd": 10215000000.0
+    "debt_usd": 10215000000.0,
+    "interest_cover": {
+     "to": "2026-09-30",
+     "operating_profit_usd": -1156309000.0,
+     "interest_usd": 122971000.0,
+     "quarter": {
+      "operating_profit_usd": -186000000.0,
+      "interest_usd": 73000000.0
+     },
+     "times": null
+    }
    }
   ],
   "note": "Capital spending beyond own cash (operating cash flow less the rise in customers' advance payments), summed over the firms that fall short, trailing four quarters. The need for outside money, not a probability of a crash."
@@ -605,7 +695,7 @@
    "off_balance_ledger_intensity": 0.07701920767349305,
    "circularity_flags": 26,
    "circularity_bonus_applied": 0.15,
-   "ledger_debt_like_usd": 93293876400.0,
+   "ledger_debt_like_usd": 99243876400.0,
    "ledger_off_balance_debt_usd": 45500600000.0,
    "ledger_off_balance_committed_usd": 383050600000.0,
    "ledger_off_balance_estimated_drawn_usd": 12894600000.0,
@@ -621,5 +711,5 @@
   "social_value_flow_usd": 122739520007.664,
   "capital_cost_usd": 211947060124.06247
  },
- "methodology_version": "v6.1"
+ "methodology_version": "v6.2"
 }

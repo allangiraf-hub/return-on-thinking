@@ -4,11 +4,12 @@ from __future__ import annotations
 import sys
 import traceback
 
-from .collectors import census_c30, damodaran, edgar, eia, fmp, fmp_revenue, fred, treasury, vastai
-from . import backfill as backfill_mod, datapackage, gap, mapviz, supplier, ticker
+from .collectors import census_c30, damodaran, edgar, edgar_debt, eia, fmp, fmp_revenue, fred, treasury, vastai
+from . import backfill as backfill_mod, datapackage, gap, mapviz, supplier, ticker, validate_curated
 
 COLLECTORS = {
     "edgar": edgar.run,
+    "edgar_debt": edgar_debt.run,
     "fred": fred.run,
     "treasury": treasury.run,
     "fmp": fmp.run,
@@ -46,6 +47,18 @@ def weekly() -> int:
     if holes:
         print('[FAIL] advance payments missing, read them by hand into cash_flow_fill.csv:', holes)
         failures.append('advances')
+    zeros = gap.missing_interest()
+    if zeros:
+        print('[FAIL] interest shown as zero, read it from the filing into cash_flow_fill.csv:', zeros)
+        failures.append('interest')
+    lag = gap.stale_debt()
+    if lag:
+        print('[FAIL] filed debt lags the vendor, whose total leaves lines out:', lag)
+        failures.append('filed_debt')
+    bad = validate_curated.errors()
+    if bad:
+        print('[FAIL] curated files:', bad)
+        failures.append('curated')
     old = supplier.stale()
     if old:
         print('[FAIL] supplier_support.csv is a filing cycle behind, read the latest reports:', old)

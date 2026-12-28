@@ -52,3 +52,29 @@ def test_known_oracle_and_nebius_advances():
 
 def test_every_quarter_has_an_advances_reading():
     assert gap.missing_advances("2026-12-28") == []
+
+
+def test_interest_cover():
+    f = {x["ticker"]: x["interest_cover"] for x in gap.funding_gap("2026-12-28")["firms"]}
+    assert len(f) == 9 and all(f.values())
+    assert f["ORCL"]["times"] == pytest.approx(25.756 / 5.578, rel=1e-3)
+    assert f["META"]["interest_usd"] == pytest.approx(0.708e9 + 0.562e9 + 0.783e9 + 0.882e9, rel=2e-3)
+    assert f["CRWV"]["times"] is None and f["CRWV"]["operating_profit_usd"] < 0
+
+
+def test_a_zero_interest_quarter_is_caught(monkeypatch):
+    assert gap.missing_interest("2026-12-28") == []
+    real = gap.quarters
+    def zero(t, c, asof=None):
+        s = real(t, c, asof).copy()
+        if t == "META" and c == "interest":
+            s.iloc[-1] = 0.0
+        return s
+    monkeypatch.setattr(gap, "quarters", zero)
+    assert gap.missing_interest("2026-12-28") == ["META 2026-09-30"]
+
+
+def test_debt_takes_the_filed_total_where_the_vendor_falls_short():
+    f = {x["ticker"]: x["debt_usd"] for x in gap.funding_gap("2026-12-28")["firms"]}
+    assert f["AMZN"] == pytest.approx(295.1e9, rel=1e-3)
+    assert f["MSFT"] == pytest.approx(133.931e9, rel=1e-3)
