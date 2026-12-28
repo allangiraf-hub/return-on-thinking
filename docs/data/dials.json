@@ -2,12 +2,12 @@
  "generated_at": "2026-12-28",
  "quarter": "2026-Q4",
  "earnings_cp": {
-  "cp_low": 0.09771315880762357,
-  "cp_mid": 0.26396008114552133,
-  "cp_high": 0.579181407989531,
+  "cp_low": 0.09751818074235172,
+  "cp_mid": 0.26320604199690817,
+  "cp_high": 0.5773885941518658,
   "realized_ai_revenue_usd": 111722450000.0,
-  "user_cost_mid_usd": 211627548974.7394,
-  "K_total_mid_usd": 1042889638957.7511,
+  "user_cost_mid_usd": 212233824786.80405,
+  "K_total_mid_usd": 1043094443625.932,
   "firms": [
    "MSFT",
    "AMZN",
@@ -74,13 +74,13 @@
   "note": "v3: AI-attributed revenue of every measurable K-holder (stated AI ARR + cloud-segment x AI-share + neocloud total) over the AI-attributed user cost of the same firms. Meta excluded (AI monetized via ad uplift, no revenue line). Population-consistent."
  },
  "earnings_cp_ecosystem": {
-  "cp_eco_low": 0.21379186581998566,
-  "cp_eco_mid": 0.6898912769500868,
-  "cp_eco_high": 1.702522915692101,
+  "cp_eco_low": 0.21336526284371193,
+  "cp_eco_mid": 0.687920505351406,
+  "cp_eco_high": 1.6972528800865208,
   "ecosystem_revenue_low_usd": 212000000000.0,
   "ecosystem_revenue_high_usd": 372000000000.0,
-  "kholder_cp_mid": 0.26396008114552133,
-  "wedge_mid": 0.42593119580456545,
+  "kholder_cp_mid": 0.26320604199690817,
+  "wedge_mid": 0.42471446335449786,
   "as_of": "2026-12-07",
   "source": "Exponential View, deduplicated; tier T2",
   "note": "Ecosystem quasi-rents (full GenAI stack, deduplicated) over the K-holder user cost - the ecosystem line the framework reports ALONGSIDE the K-holder Cp (S2). Revenue is an external-model estimate (EV), banded from trailing twelve months to run-rate, flagged distinct from the filed K-holder line and NOT put on the trajectory. The wedge (ecosystem minus K-holder) is mostly scope: revenue earned outside the eight firms, or not yet disclosed by them."
@@ -88,18 +88,18 @@
  "benefit_cs": {
   "cs": {
    "low": {
-    "h10": 0.08435954952688511,
-    "h30": 0.08435954952688511,
+    "h10": 0.08419294817571835,
+    "h30": 0.08419294817571837,
     "annual_flow_usd": 29223695239.92
    },
    "mid": {
-    "h10": 0.6403832047578814,
-    "h30": 1.0641388793495778,
+    "h10": 0.6385820542904264,
+    "h30": 1.0611458679374466,
     "annual_flow_usd": 122739520007.664
    },
    "high": {
-    "h10": 3.528890095310766,
-    "h30": 11.596872333445795,
+    "h10": 3.5181503527028224,
+    "h30": 11.561578680043588,
     "annual_flow_usd": 374063299070.976
    }
   },
@@ -108,12 +108,12 @@
   "note": "v3: economy-wide AI productivity value built as a per-occupation sum over SOC major groups (usage-weighted wage bill x effect x adoption x social share), over the AI-attributed user cost of all K-holders. A projection, not realized value. 30y illustrative."
  },
  "fragility_f": {
-  "F": 0.8934694611562979,
+  "F": 0.8934778837564273,
   "stage": "ponzi",
   "color": "#E24B4A",
   "components": {
    "centre_external_share": 0.12688378671948855,
-   "edge_external_share": 0.7434694611562979,
+   "edge_external_share": 0.7434778837564273,
    "off_balance_ledger_intensity": 0.07701920767349305,
    "circularity_flags": 26,
    "circularity_bonus_applied": 0.15,
@@ -123,14 +123,14 @@
    "ledger_off_balance_estimated_drawn_usd": 12894600000.0,
    "ledger_equity_usd": 110862000000.0,
    "ai_capex_ttm_usd": 590769515481.0,
-   "edge_plus_offbalance_variant": 0.8204886688297909
+   "edge_plus_offbalance_variant": 0.8204970914299203
   },
   "note": "v3 (S9.3): F = max(centre, edge, off-balance ledger leverage) + circularity bonus. The weakest-link located leverage now includes SPV/ABS finance engineered to stay out of the filed capex/OCF ratio, plus a reciprocal-capital bonus. Ledger intensity is coarse (commitments not draws; discovery bias), reported, and binds only if it exceeds the filed edge; equity finance is excluded from leverage."
  },
  "flows": {
   "private_earnings_flow_usd": 55861225000.0,
   "social_value_flow_usd": 122739520007.664,
-  "capital_cost_usd": 211627548974.7394
+  "capital_cost_usd": 212233824786.80405
  },
  "methodology_version": "v5.3"
 }
