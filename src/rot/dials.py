@@ -85,7 +85,8 @@ def _ai_revenue(corner: str, asof=None) -> tuple[float, list[dict]]:
     stated = df[(df.metric == "ai_arr") & (df.basis == "realized") & (df.ticker.isin(STATED_FIRMS))]
     for _, r in stated.sort_values("d").groupby("entity").tail(1).iterrows():
         total += r.value_usd_low
-        contributors.append({"entity": r.entity, "value": r.value_usd_low, "basis": "stated AI ARR", "tier": "T2"})
+        contributors.append({"entity": r.entity, "value": r.value_usd_low, "basis": "stated AI ARR", "tier": "T2",
+                             "stated_on": r.d.date().isoformat()})
 
     for tk, share_key in CLOUD_FIRMS.items():
         # Switch-on discipline (v5.1 fix): recognise AI-attributed cloud revenue

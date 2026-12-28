@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21",
+ "generated_at": "2026-12-28",
  "quarter": "2026-Q4",
  "earnings_cp": {
-  "cp_low": 0.0975568472179499,
-  "cp_mid": 0.2577866500516907,
-  "cp_high": 0.559933455247483,
-  "realized_ai_revenue_usd": 105864870000.0,
+  "cp_low": 0.10075360022418496,
+  "cp_mid": 0.2720501722721382,
+  "cp_high": 0.6009674027600085,
+  "realized_ai_revenue_usd": 111722450000.0,
   "user_cost_mid_usd": 205334275414.9066,
   "K_total_mid_usd": 1018195272486.6606,
   "firms": [
@@ -23,19 +23,22 @@
     "entity": "Microsoft",
     "value": 37000000000.0,
     "basis": "stated AI ARR",
-    "tier": "T2"
+    "tier": "T2",
+    "stated_on": "2026-04-29"
    },
    {
     "entity": "Amazon AWS",
     "value": 25000000000.0,
     "basis": "stated AI ARR",
-    "tier": "T2"
+    "tier": "T2",
+    "stated_on": "2026-07-30"
    },
    {
     "entity": "Nebius",
-    "value": 3000000000.0,
+    "value": 2595200000.0,
     "basis": "stated AI ARR",
-    "tier": "T2"
+    "tier": "T2",
+    "stated_on": "2026-11-12"
    },
    {
     "entity": "Google Cloud",
@@ -45,8 +48,8 @@
    },
    {
     "entity": "Oracle",
-    "value": 6138180000.0,
-    "basis": "cloud x 18% AI (auto annual)",
+    "value": 12400560000.0,
+    "basis": "cloud x 18% AI (auto ttm)",
     "tier": "T3"
    },
    {
@@ -76,8 +79,8 @@
   "cp_eco_high": 0.8310446893818413,
   "ecosystem_revenue_low_usd": 110000000000.0,
   "ecosystem_revenue_high_usd": 175000000000.0,
-  "kholder_cp_mid": 0.2577866500516907,
-  "wedge_mid": 0.08920851116057849,
+  "kholder_cp_mid": 0.2720501722721382,
+  "wedge_mid": 0.07494498894013102,
   "source": "Exponential View, The State of the AI Economy (2026), deduplicated; tier T2",
   "note": "Ecosystem quasi-rents (full GenAI stack, deduplicated) over the K-holder user cost - the ecosystem line the framework reports ALONGSIDE the K-holder Cp (S2). Revenue is an external-model estimate (EV), banded 110bn TTM to 175bn run-rate, flagged distinct from the filed K-holder line and NOT put on the trajectory. The wedge (ecosystem minus K-holder) is the value captured above the capital-holders - the S5 competition read-out."
  },
@@ -113,9 +116,9 @@
    "off_balance_ledger_intensity": 0.07987995216233575,
    "circularity_flags": 26,
    "circularity_bonus_applied": 0.15,
-   "ledger_debt_like_usd": 92173070000.0,
+   "ledger_debt_like_usd": 93293876400.0,
    "ledger_off_balance_debt_usd": 45500600000.0,
-   "ledger_off_balance_committed_usd": 381200600000.0,
+   "ledger_off_balance_committed_usd": 383050600000.0,
    "ledger_off_balance_estimated_drawn_usd": 12894600000.0,
    "ledger_equity_usd": 110862000000.0,
    "ai_capex_ttm_usd": 569612259000.0,
@@ -124,9 +127,9 @@
   "note": "v3 (S9.3): F = max(centre, edge, off-balance ledger leverage) + circularity bonus. The weakest-link located leverage now includes SPV/ABS finance engineered to stay out of the filed capex/OCF ratio, plus a reciprocal-capital bonus. Ledger intensity is coarse (commitments not draws; discovery bias), reported, and binds only if it exceeds the filed edge; equity finance is excluded from leverage."
  },
  "flows": {
-  "private_earnings_flow_usd": 52932435000.0,
+  "private_earnings_flow_usd": 55861225000.0,
   "social_value_flow_usd": 122739520007.664,
   "capital_cost_usd": 205334275414.9066
  },
- "methodology_version": "v5.2"
+ "methodology_version": "v5.2.1"
 }

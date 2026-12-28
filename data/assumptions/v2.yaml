@@ -3,6 +3,10 @@
 # full back-series (CI will enforce from P2). Review notes for Allan inline.
 version: 2
 status: active   # v2: population-consistent attribution, F max-aggregator, Cs banded appropriability (adversarial review 2026-06-13)
+# CHANGELOG 2026-12-28 (v5.2.1, data correction - no parameter changed): Oracle segment feed repaired (had been
+# frozen at FY2021 since 2026-10-19 after an FMP relabelling) and moved to trailing-4q like Google Cloud; Nebius
+# Q3-2026 entered net of ~$325m non-recurring revenue; three verified deals from the lost 19 Oct / 16 Nov harvests
+# entered. Microsoft and AWS published no newer AI run-rate, so their figures stand as last disclosed.
 # CHANGELOG 2026-08-11 (methods & data review -> research/reviews/return-on-thinking-methods-data-review-2026-08-11.md):
 # oracle AI share mid 0.10->0.18; hyperscaler ai_capex_share mid 0.65->0.75 (Dell'Oro ~75%); adoption mid 0.15->0.20
 # (band {0.12,0.20,0.32}, BTOS 21.5% firm-wtd / Census WP-26-25 32% empl-wtd); compensation pin 15.5->15.73tn (BEA 2025);
@@ -60,13 +64,13 @@ revenue_attribution:  # v3 - AI share of segment revenue for firms that don't st
   # neoclouds: total revenue used directly (pure-play AI); META excluded (AI monetized via ad uplift, no revenue line)
 
 ai_capex_share:  # NEW v2 - fraction of each bucket's capex that is AI/data-centre, banded
-  hyperscaler: {low: 0.55, mid: 0.75, high: 0.90}   # v5.2 2026-08-11: raised from {0.45,0.65,0.85} - Dell'Oro (10 Jun 2026): 2026 global DC capex >$1tn and ~75% of hyperscaler capex is AI infrastructure (~$450bn); MSFT FY26Q4: 'roughly 2/3 of our CapEx was for short-lived assets' + DC shells/leases on top; big-4 2026 capex guidance $720-745bn (AMZN ~$220bn, GOOGL $195-205bn, META $130-145bn, MSFT ~$175-190bn est). SemiAnalysis calibration still pending; prior note (v5, +78% YoY) retained in git history.
+  hyperscaler: {low: 0.55, mid: 0.75, high: 0.90}   # v5.2 2026-08-11: raised from {0.45,0.65,0.85} - Dell'Oro (10 Jun 2026): 2026 global DC capex >$1tn and ~75% of hyperscaler capex is AI infrastructure (~$450bn); MSFT FY26Q4: 'roughly 2/3 of our CapEx was for short-lived assets' + DC shells/leases on top; big-4 2026 capex guidance $720-745bn (AMZN ~$220bn, GOOGL $195-205bn, META $130-145bn, MSFT ~$175-190bn est). prior note (v5, +78% YoY) retained in git history.
   neocloud: {low: 0.95, mid: 1.0, high: 1.0}        # neocloud capex is essentially all AI compute
 
-k_allocation:  # share of AI capex by asset class (until SemiAnalysis calibration)
+k_allocation:  # share of AI capex by asset class (documented band)
   hyperscaler: {chips_servers: 0.60, buildings: 0.25, power_cooling_other: 0.15}
   neocloud:    {chips_servers: 0.75, buildings: 0.15, power_cooling_other: 0.10}
-  # REVIEW: crude; flagged for replacement by Accelerator-Model vintages if SemiAnalysis grants access.
+  # REVIEW: crude; to be re-grounded on disclosed splits (e.g. Alphabet Q3-2026: ~65% servers/network, ~35% data centres).
 
 quasi_rent_margin:  # converts AI revenues to quasi-rents: revenue net of OPERATING costs only
   # (energy, labour, inference, sales). Depreciation is NOT netted here - it is charged
@@ -90,7 +94,7 @@ map:
   trail_quarters: 4
 
 calibration_credits:
-  - "SemiAnalysis (pending response to research-access request, 2026-06-12)"
+  []   # SemiAnalysis vintage calibration not pursued (decision 2026-12-28)
 
 cs_macro:  # social-return inputs - bounded estimate, every figure sourced. v2 replaces with live collectors.
   us_employee_compensation_usd: 15730000000000   # ~$15.73tn 2025 annual, BEA NIPA compensation of employees (FRED COE quarterly: 15,510.9/15,610.3/15,836.9/15,949.6; Q2-2026 16,230 SAAR); refreshed 2026-08-11 from the 15.5tn pin
