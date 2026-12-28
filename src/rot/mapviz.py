@@ -127,6 +127,8 @@ def assemble() -> dict:
         "ledger": json.loads(pd.read_csv(_CUR/"ledger.csv").to_json(orient="records")) if (_CUR/"ledger.csv").exists() else [],
     }
     detail["loans"] = json.loads(pd.read_csv(_CUR/"loans.csv").to_json(orient="records")) if (_CUR/"loans.csv").exists() else []
+    from . import building_bonds as _bb
+    detail["building_bonds"] = json.loads(_bb.load().to_json(orient="records")) if _bb.FILE.exists() else []
     (SITE_DATA/"detail.json").write_text(json.dumps(detail, indent=1, default=str))
     build_ticker()  # refresh the weekly ticker too
     return {"quarter": q, "cp_mid": cp["cp_mid"], "cs10_mid": cs10["mid"], "F": frag["F"], "stage": frag["stage"]}

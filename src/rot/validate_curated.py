@@ -7,6 +7,8 @@ import re
 import sys
 from pathlib import Path
 
+import pandas as pd
+
 from .config import CURATED, ROOT
 
 LEDGER = CURATED / "ledger.csv"
@@ -76,8 +78,20 @@ def check_loans() -> list[str]:
     return out
 
 
+def check_building_bonds() -> list[str]:
+    from . import building_bonds as bb
+    if not bb.FILE.exists():
+        return []
+    raw = pd.read_csv(bb.FILE)
+    empty = [f"building_bonds.csv: {r.id} has an empty cell" for r in raw.drop(columns="note").itertuples() if any(pd.isna(x) for x in r)]
+    if empty:
+        return empty
+    out = [f"building_bonds.csv: {r.id} source_url not an allowed primary domain" for r in raw.itertuples() if not URL_PATTERN.match(r.source_url)]
+    return out + [f"building_bonds.csv: {i} is in the ledger and looks like one of these bonds; add its terms" for i in bb.missing()]
+
+
 def errors() -> list[str]:
-    return check_ledger() + check_ai_revenue() + check_loans()
+    return check_ledger() + check_ai_revenue() + check_loans() + check_building_bonds()
 
 
 def main() -> None:
