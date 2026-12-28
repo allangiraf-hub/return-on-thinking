@@ -48,3 +48,7 @@ def test_known_oracle_and_nebius_advances():
     f = {x["ticker"]: x for x in gap.funding_gap("2026-12-28")["firms"]}
     assert f["ORCL"]["advances_usd"] == pytest.approx(-217e6 + 4592e6 + 15360e6 - 2591e6)
     assert f["NBIS"]["advances_usd"] == pytest.approx(1556e6 + 3200.6e6 + 1197.1e6 + 3434e6)
+
+
+def test_every_quarter_has_an_advances_reading():
+    assert gap.missing_advances("2026-12-28") == []

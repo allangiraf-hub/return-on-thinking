@@ -47,6 +47,18 @@ def _level(ticker: str, name: str, end: pd.Timestamp) -> float | None:
     return float(s["value"].iloc[-1]) if len(s) else None
 
 
+def missing_advances(asof=None) -> list[str]:
+    """Quarters in a firm's trailing year with no reading of advance payments. They count as zero, which
+    understates the gap, so the weekly run fails loudly until they are read into cash_flow_fill.csv."""
+    asof = pd.Timestamp(asof) if asof is not None else pd.Timestamp.today().normalize()
+    uni, out = load_universe(), []
+    for t in uni[uni.bucket.isin(GROUPS.values())].ticker:
+        end = _latest(t, asof)
+        have = quarters(t, "advances").index
+        out += [f"{t} {q.date()}" for q in (end - pd.offsets.MonthEnd(3 * i) for i in range(4)) if q not in have] if end is not None else []
+    return out
+
+
 def words(spend: float, spend0: float, cash: float, cash0: float) -> str:
     """How spending and own cash moved on a year earlier, in one phrase. For groups, never one firm."""
     ds, dc, flat = spend - spend0, cash - cash0, FLAT * spend0
