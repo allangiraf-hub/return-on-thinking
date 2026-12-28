@@ -1,44 +1,88 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Earnings — The Return on Thinking</title><link rel="stylesheet" href="style.css"></head><body><div class="wrap">
-<div class="crumb"><a href="https://priceofthinking.com/">The Price of Thinking</a> · <a href="index.html">The Return on Thinking</a> · Earnings</div>
-<h1>Earnings — is the machinery paying for itself?</h1>
-<div class="meta" id="meta">Loading…</div>
-<p class="sub">The coverage ratio: the quasi-rents the AI capital actually earns, against the annual cost of holding it. A gap is normal for a young technology — the trajectory is the signal, not the level.</p>
-<div class="panel"><h3>Coverage ratio (Cp)</h3><div id="cp" style="font:bold 26px Helvetica,Arial,sans-serif"></div><div class="legend" id="cpn"></div></div>
-<p class="sub" style="font-size:13px;color:#6b6b6b">Two bars are often confused. This ratio sets earnings against depreciation <em>plus a required return on the whole installed stock</em> — a stricter test than &ldquo;revenue vs depreciation&rdquo; alone, which is why it sits well below 1.0 even as the picture improves. On the looser depreciation-only test, independent bottom-up work (Exponential View, <em>The State of the AI Economy</em>, 25&nbsp;Jun&nbsp;2026) finds quarterly AI revenue first cleared quarterly infrastructure depreciation around Q4&nbsp;2025&nbsp;/&nbsp;Q1&nbsp;2026 — consistent with this dial&rsquo;s upward trajectory. <a href="https://intelligence.exponentialview.co/">Source</a>.</p>
-<div class="panel" id="ecopanel" style="display:none"><h3>Ecosystem coverage — the whole stack, alongside</h3><div id="cpeco" style="font:bold 22px Helvetica,Arial,sans-serif"></div><div class="legend" id="econ"></div></div>
-<h2>What the AI capital earns</h2>
-<p class="sub">Realized AI revenue stated on earnings calls (K-holders only; guidance and chipmaker revenue excluded). Each figure is kept with its verbatim sentence. Companies choose when to update these figures; an old date means no newer figure has been published, so the number is a floor.</p>
-<div class="panel"><table id="rev"><thead><tr><th>Company</th><th>AI revenue (realized)</th><th>As of</th><th>Basis</th></tr></thead><tbody></tbody></table>
-<div class="src">Source: company earnings-call transcripts, tier T2; full evidence in the repository's <code>data/curated/ai_revenue.csv</code>.</div></div>
-<h2>What it costs to hold — the user cost</h2>
-<div class="panel" id="ucpanel"></div>
-<h2>Data-centre construction</h2>
-<p class="sub">The durable, building-shaped part of the build-out — monthly, since 2014.</p>
-<div class="panel"><div id="constr"></div><div class="src">Source: <a href="https://www.census.gov/construction/c30/c30index.html">US Census C30</a>, private SA.</div></div>
-<h2>GPU rental prices</h2>
-<p class="sub">The open-market price of an hour of AI compute — a check on what the machinery is worth. Falling prices would be the first hard evidence of overcapacity.</p>
-<div class="panel"><div id="gpu"></div><div class="src">Source: <a href="https://vast.ai/">vast.ai</a> marketplace, weekly medians; append-only archive.</div></div>
-<div class="nav" style="margin-top:24px"><a href="index.html">← back to the dashboard</a><a href="benefit.html">Benefit →</a><a href="fragility.html">Fragility →</a><a href="methodology.html">Methodology</a></div>
-<footer>Levels uncertain to a factor of several; the corners span depreciation × margin. © Allan Pedersen.</footer>
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Earnings — The Return on Thinking</title>
+<meta name="description" content="What the AI capital earns, against the annual cost of holding it.">
+<meta name="author" content="Allan Pedersen">
+<link rel="canonical" href="https://returns.priceofthinking.com/earnings.html">
+<meta property="og:title" content="Earnings">
+<meta property="og:description" content="What the AI capital earns, against the annual cost of holding it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://returns.priceofthinking.com/earnings.html">
+<meta property="og:image" content="https://priceofthinking.com/images/og.png">
+<meta property="og:site_name" content="The Return on Thinking">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="https://priceofthinking.com/img/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="https://priceofthinking.com/img/favicon.svg">
+<link rel="preload" href="https://priceofthinking.com/fonts-returns/FormaDJR-VF.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="head is-book">
+<div class="head__top"><a href="index.html">The Return on Thinking</a><a href="https://priceofthinking.com/">The book</a></div>
+<h1>Earnings: is the machinery paying for itself?</h1>
+</header>
+<main id="main">
+<div class="text">
+<p>The coverage ratio sets what the AI capital actually earns against the annual cost of holding it. A gap is normal for a young technology: the direction is the signal, not the level.</p>
+<p class="small" id="meta">Loading the latest numbers.</p>
+<noscript><p class="small">The numbers and charts on this page are drawn from the published data by a script, which your browser has turned off. The same data is in the <a href="https://github.com/allangiraf-hub/return-on-thinking/tree/main/docs/data">repository</a>.</p></noscript>
+
+<section><h2>Coverage</h2>
+<p class="num" id="cp">&nbsp;</p><p id="cpn"></p>
+<p>Two bars are often confused. This ratio sets earnings against depreciation <em>plus a required return on the whole installed stock</em>, a stricter test than revenue against depreciation alone. That is why it sits well below 1.0 even as the picture improves. On the looser test, independent bottom-up work (Exponential View, <em>The State of the AI Economy</em>, 25 June 2026) finds that quarterly AI revenue first cleared quarterly infrastructure depreciation around the turn of 2025 to 2026, consistent with this number’s upward path. <a href="https://intelligence.exponentialview.co/">Source</a>.</p></section>
+<section id="ecopanel" hidden><h2>The whole stack, alongside</h2>
+<p class="num" id="cpeco"></p><p id="econ"></p></section>
+<section><h2>What the AI capital earns</h2>
+<p>Realised AI revenue as stated on earnings calls, by the companies that own the capital. Guidance and chipmaker revenue are left out. Each figure is kept with the sentence it came from. Companies choose when to update these figures; an old date means no newer one has been published, so the number is a floor.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="AI revenue by company"><table id="rev"><thead><tr><th scope="col">Company</th><th scope="col">AI revenue, annual rate</th><th scope="col">As of</th></tr></thead><tbody></tbody></table></div>
+<p class="small">Source: company earnings-call transcripts, tier T2. Full evidence in the repository’s <code>data/curated/ai_revenue.csv</code>.</p></section>
+<section><h2>What it costs to hold</h2><p class="num" id="uc">&nbsp;</p><p id="ucn"></p></section>
+<section><h2>Data-centre construction</h2>
+<p>The durable, building-shaped part of the build-out, month by month.</p>
+<figure class="fig"><div id="constr"></div><figcaption>US private data-centre construction, seasonally adjusted annual rate. Source: <a href="https://www.census.gov/construction/c30/c30index.html">US Census C30</a>.</figcaption></figure></section>
+<section><h2>The rental price of a chip</h2>
+<p>The open-market price of an hour of AI computing is a check on what the machinery is worth. Falling prices would be the first hard evidence of overcapacity. A line stops in the last week that enough offers were listed.</p>
+<figure class="fig"><div id="gpu"></div><figcaption>Median asking price, US dollars per chip-hour, weekly. Source: <a href="https://vast.ai/">vast.ai</a> marketplace.</figcaption></figure></section>
+<p class="small">Levels are uncertain to a factor of several; the low and high ends span depreciation and margin. © Allan Pedersen.</p>
 </div>
-<script src="spark.js"></script><script>
-Promise.all([fetch('data/dials.json?t='+Date.now()).then(r=>r.json()),fetch('data/detail.json?t='+Date.now()).then(r=>r.json())]).then(([d,x])=>{
- const cp=d.earnings_cp;
- document.getElementById('meta').innerHTML='Assembled '+d.generated_at+' · '+d.quarter+' · methodology '+(d.methodology_version||'v5');
- document.getElementById('cp').textContent=cp.cp_low.toFixed(2)+' – '+cp.cp_high.toFixed(2)+'  (mid '+cp.cp_mid.toFixed(2)+')';
- document.getElementById('cpn').textContent='Realized AI revenue $'+(cp.realized_ai_revenue_usd/1e9).toFixed(0)+'bn ÷ annual user cost $'+(cp.user_cost_mid_usd/1e9).toFixed(0)+'bn of a $'+(cp.K_total_mid_usd/1e12).toFixed(1)+'tn installed stock. 1.0 = pays for itself. Realized only; guidance excluded.';
- const eco=d.earnings_cp_ecosystem;
- if(eco&&eco.cp_eco_mid!=null){document.getElementById('ecopanel').style.display='';
-  document.getElementById('cpeco').textContent=eco.cp_eco_low.toFixed(2)+' \u2013 '+eco.cp_eco_high.toFixed(2)+'  (mid '+eco.cp_eco_mid.toFixed(2)+')';
-  document.getElementById('econ').innerHTML='Whole-stack GenAI quasi-rents (apps + models + hosting, deduplicated) over the same capital cost \u2014 reported <em>alongside</em> the K-holder line. Revenue $'+(eco.ecosystem_revenue_low_usd/1e9).toFixed(0)+'\u2013'+(eco.ecosystem_revenue_high_usd/1e9).toFixed(0)+'bn (Exponential View, deduplicated; external estimate, tier T2 \u2014 not a filed number). Wedge vs K-holders +'+eco.wedge_mid.toFixed(2)+' = value captured above the capital-holders (apps &amp; labs).';}
- const tb=document.querySelector('#rev tbody');
- x.ai_revenue.filter(r=>r.basis==='realized'&&r.metric==='ai_arr').sort((a,b)=>b.value_usd_low-a.value_usd_low).forEach(r=>{
-  tb.insertAdjacentHTML('beforeend','<tr><td><strong>'+r.entity+'</strong></td><td>$'+(r.value_usd_low/1e9).toFixed(r.value_usd_low<1e10?1:0)+'bn'+(r.value_usd_high>r.value_usd_low?' <span style="color:#6b6b6b">(headline $'+(r.value_usd_high/1e9).toFixed(1)+'bn incl. non-recurring)</span>':'')+'</td><td>'+r.call_date+'</td><td>'+r.basis+'</td></tr>');});
- document.getElementById('ucpanel').innerHTML='<div style="font:bold 22px Helvetica,Arial,sans-serif">$'+(cp.user_cost_mid_usd/1e9).toFixed(0)+'bn / year <span style="font-weight:normal;font-size:14px;color:#6b6b6b">(mid)</span></div>'
-  +'<div class="legend">User cost = Σ (required return + depreciation) × capital, by asset class. The installed stock (~$'+(cp.K_total_mid_usd/1e12).toFixed(1)+'tn) is built by perpetual inventory from K-holder capex — an upper bound on AI capital. Depreciation carried as a band (chips 18–40%/yr).</div>';
- document.getElementById('constr').innerHTML=spark(x.construction,860,120,'$mn SAAR');
- if(x.gpu_rental){const by={};x.gpu_rental.forEach(p=>{(by[p.gpu_model]=by[p.gpu_model]||[]).push(p)});
-  document.getElementById('gpu').innerHTML=Object.entries(by).map(([m,pts])=>'<div style="margin-bottom:6px">'+spark(pts,860,64,m+' $/hr')+'</div>').join('');}
-}).catch(e=>{document.getElementById('meta').textContent='not yet assembled';});
-</script></body></html>
+<nav class="field is-essay" aria-label="Other pages"><ul class="rows" role="list">
+<li><a class="row" href="benefit.html"><span class="row__t">Benefit: what is it worth to the world?</span></a></li>
+<li><a class="row" href="fragility.html"><span class="row__t">Fragility: whose money burns?</span></a></li>
+<li><a class="row" href="history.html"><span class="row__t">The past booms on the map</span></a></li>
+<li><a class="row" href="methodology.html"><span class="row__t">How the numbers are made</span></a></li>
+<li><a class="row" href="system.html"><span class="row__t">How the system is built</span></a></li>
+</ul></nav>
+</main>
+<script src="charts.js"></script>
+<script>
+Promise.all([load('dials'), load('detail')]).then(([d, x]) => {
+  const cp = d.earnings_cp, eco = d.earnings_cp_ecosystem;
+  byId('meta').textContent = 'Assembled ' + day(d.generated_at) + ', for ' + quarter(d.quarter) + '. Methodology ' + (d.methodology_version || 'v5') + '.';
+  byId('cp').textContent = times(cp.cp_mid) + ', between ' + times(cp.cp_low) + ' and ' + times(cp.cp_high);
+  byId('cpn').textContent = 'Realised AI revenue of ' + bn(cp.realized_ai_revenue_usd) + ', less running costs, against an annual cost of ' + bn(cp.user_cost_mid_usd) + ' for a stock of $' + (cp.K_total_mid_usd / 1e12).toFixed(1) + 'tn. ×1.00 means it pays for itself.';
+  if (eco && eco.cp_eco_mid != null) {
+    byId('ecopanel').hidden = false;
+    byId('cpeco').textContent = times(eco.cp_eco_mid) + ', between ' + times(eco.cp_eco_low) + ' and ' + times(eco.cp_eco_high);
+    byId('econ').textContent = 'This counts what the whole AI industry earns (applications, models and hosting, without double counting) over the same capital cost. Revenue is $' + (eco.ecosystem_revenue_low_usd / 1e9).toFixed(0) + '–' + (eco.ecosystem_revenue_high_usd / 1e9).toFixed(0) + 'bn, an outside estimate by Exponential View (tier T2), not a filed number. The gap of ' + eco.wedge_mid.toFixed(2) + ' is value captured by the application makers and AI labs rather than the owners of the capital.';
+  }
+  const big = v => '$' + (v / 1e9).toFixed(v < 1e10 ? 1 : 0) + 'bn';
+  byId('rev').tBodies[0].innerHTML = x.ai_revenue.filter(r => r.basis === 'realized' && r.metric === 'ai_arr').sort((a, b) => a.entity === b.entity ? (b.call_date < a.call_date ? -1 : 1) : a.entity < b.entity ? -1 : 1)
+    .map(r => '<tr><td>' + esc(r.entity) + '</td><td>' + big(r.value_usd_low) + (r.value_usd_high > r.value_usd_low ? ' ($' + (r.value_usd_high / 1e9).toFixed(1) + 'bn including non-recurring)' : '') + '</td><td>' + day(r.call_date) + '</td></tr>').join('');
+  byId('uc').textContent = bn(cp.user_cost_mid_usd) + ' a year';
+  byId('ucn').textContent = 'The user cost is the required return plus depreciation, times the capital, for each class of asset. The installed stock, about $' + (cp.K_total_mid_usd / 1e12).toFixed(1) + 'tn, is built up from the capital spending of the companies that own it: an upper bound on AI capital. Depreciation is carried as a range (chips 18–40% a year).';
+  series('constr', x.construction, 'Data-centre construction', v => '$' + Math.round(v / 1000) + 'bn');
+  const by = {};
+  (x.gpu_rental || []).forEach(p => (by[p.gpu_model] = by[p.gpu_model] || []).push(p));
+  Object.entries(by).forEach(([m, pts]) => {
+    byId('gpu').insertAdjacentHTML('beforeend', '<div class="panel"><p class="fig__title">' + esc(m) + '</p><div></div></div>');
+    series(byId('gpu').lastElementChild.lastElementChild, pts, m, v => '$' + v.toFixed(2), 120);
+  });
+}).catch(failed);
+</script>
+</body>
+</html>

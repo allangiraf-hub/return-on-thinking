@@ -1,34 +1,75 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Benefit — The Return on Thinking</title><link rel="stylesheet" href="style.css"></head><body><div class="wrap">
-<div class="crumb"><a href="https://priceofthinking.com/">The Price of Thinking</a> · <a href="index.html">The Return on Thinking</a> · Benefit</div>
-<h1>Benefit — is the world getting value, even where investors aren't?</h1>
-<div class="meta" id="meta">Loading…</div>
-<p class="sub">The value society gets back — time saved, work improved — set against the same capital cost. The most important number in the debate, and the one nobody else tracks as a live series. A bounded estimate, gross of harms; the harms are shown separately below.</p>
-<div class="panel"><h3>Social return (Cs)</h3>
- <div id="cs" style="font:bold 26px Helvetica,Arial,sans-serif"></div><div class="legend" id="csn"></div></div>
-<h2>How it is built</h2>
-<div class="panel"><div class="legend">Per-task productivity effects from randomised experiments × measured AI usage by occupation × wages × adoption, integrated over a horizon and set against the user cost. Published as a range with acknowledged biases in both directions — the experimental tasks were chosen because AI was expected to help, so this is not a floor.</div>
-<table style="margin-top:10px"><thead><tr><th>Experiment</th><th>Measured effect</th><th>Domain</th></tr></thead><tbody>
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Benefit — The Return on Thinking</title>
+<meta name="description" content="The value society gets back, against the same capital cost.">
+<meta name="author" content="Allan Pedersen">
+<link rel="canonical" href="https://returns.priceofthinking.com/benefit.html">
+<meta property="og:title" content="Benefit">
+<meta property="og:description" content="The value society gets back, against the same capital cost.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://returns.priceofthinking.com/benefit.html">
+<meta property="og:image" content="https://priceofthinking.com/images/og.png">
+<meta property="og:site_name" content="The Return on Thinking">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="https://priceofthinking.com/img/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="https://priceofthinking.com/img/favicon.svg">
+<link rel="preload" href="https://priceofthinking.com/fonts-returns/FormaDJR-VF.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="head is-book">
+<div class="head__top"><a href="index.html">The Return on Thinking</a><a href="https://priceofthinking.com/">The book</a></div>
+<h1>Benefit: is the world getting value, even where investors are not?</h1>
+</header>
+<main id="main">
+<div class="text">
+<p>The value society gets back, in time saved and work improved, set against the same capital cost. It is the most important number in the debate, and the one nobody else tracks as a live series. It is a bounded estimate, before subtracting harms; the harms are shown separately below.</p>
+<p class="small" id="meta">Loading the latest numbers.</p>
+<noscript><p class="small">The numbers and charts on this page are drawn from the published data by a script, which your browser has turned off. The same data is in the <a href="https://github.com/allangiraf-hub/return-on-thinking/tree/main/docs/data">repository</a>.</p></noscript>
+
+<section><h2>Coverage</h2><p class="num" id="cs">&nbsp;</p><p id="csn"></p></section>
+<section><h2>How it is built</h2>
+<p>Productivity effects per task from randomised experiments, times measured AI use by occupation, times wages, times adoption, added up over a horizon and set against the user cost. It is published as a range with known biases in both directions. The experimental tasks were chosen because AI was expected to help, so this is not a floor.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="The experiments"><table><thead><tr><th scope="col">Experiment</th><th scope="col">Measured effect</th><th scope="col">Domain</th></tr></thead><tbody>
 <tr><td>Noy &amp; Zhang 2023 (<em>Science</em>)</td><td>−40% time, +18% quality</td><td>professional writing</td></tr>
 <tr><td>Brynjolfsson, Li &amp; Raymond 2025 (<em>QJE</em>)</td><td>+14% issues/hour</td><td>customer support</td></tr>
 <tr><td>Dell'Acqua et al. 2023/26</td><td>+12% tasks, +25% speed (inside frontier)</td><td>consulting</td></tr>
 <tr><td>Cui et al. 2026</td><td>+26% tasks</td><td>software development</td></tr>
-</tbody></table>
-<div class="src">Usage weights: Anthropic Economic Index. Employment &amp; wages: BLS OEWS May-2025. Adoption: Census BTOS (any-function use 21.5%, late Jul 2026; high corner = Census employment-weighted 32%). The productivity coefficient ρ is the AEI-occupation-share-weighted mean of these four trials (0.26–0.30; mid held at 0.27) — derivation in <code>data/curated/rct_effects.csv</code>.</div></div>
-<h2>The minus side — harms, tracked not netted</h2>
-<p class="sub">The benefit number is published <em>before</em> subtracting harms. Two indicators stand beside it rather than inside it.</p>
-<div class="panel"><h3>Electricity prices in data-centre states</h3><div id="elec"></div>
-<div class="src">Source: <a href="https://www.eia.gov/electricity/data.php">EIA</a>, all-sectors retail price, cents/kWh.</div></div>
-<div class="nav" style="margin-top:24px"><a href="index.html">← back to the dashboard</a><a href="earnings.html">Earnings →</a><a href="fragility.html">Fragility →</a><a href="methodology.html">Methodology</a></div>
-<footer>Bounded estimate, gross of harms; not a floor. © Allan Pedersen.</footer>
+</tbody></table></div>
+<p class="small">Usage weights: Anthropic Economic Index. Employment &amp; wages: BLS OEWS May-2025. Adoption: Census BTOS (any-function use 21.5%, late Jul 2026; high corner = Census employment-weighted 32%). The productivity coefficient ρ is the AEI-occupation-share-weighted mean of these four trials (0.26–0.30; mid held at 0.27) — derivation in <code>data/curated/rct_effects.csv</code>.</p></section>
+<section><h2>The harms, tracked but not subtracted</h2>
+<p>The benefit number is published before subtracting harms. This indicator stands beside it rather than inside it.</p>
+<figure class="fig"><div class="fig__title">Electricity prices in data-centre states<span class="label">Cents per kilowatt-hour, all sectors</span></div><div id="elec"></div>
+<figcaption>Source: <a href="https://www.eia.gov/electricity/data.php">EIA</a>, retail price, all sectors.</figcaption></figure></section>
+<p class="small">© Allan Pedersen.</p>
 </div>
-<script src="spark.js"></script><script>
-Promise.all([fetch('data/dials.json?t='+Date.now()).then(r=>r.json()),fetch('data/detail.json?t='+Date.now()).then(r=>r.json())]).then(([d,x])=>{
- const cs=d.benefit_cs.cs;
- document.getElementById('meta').innerHTML='Assembled '+d.generated_at+' · '+d.quarter+' · methodology '+(d.methodology_version||'');
- document.getElementById('cs').textContent=cs.low.h10.toFixed(2)+' – '+cs.high.h10.toFixed(2)+'  (mid '+cs.mid.h10.toFixed(2)+', 10-yr)';
- document.getElementById('csn').textContent='30-year horizon: '+cs.low.h30.toFixed(2)+' – '+cs.high.h30.toFixed(2)+' (mid '+cs.mid.h30.toFixed(2)+'). 1.0 = the world gets back what the capital cost. Annual value flow ≈ $'+(cs.mid.annual_flow_usd/1e9).toFixed(0)+'bn (mid). The wide high corner reflects genuine uncertainty about how deep adoption goes.';
- const states={va:'Virginia',tx:'Texas',oh:'Ohio',ia:'Iowa',or:'Oregon',az:'Arizona'};
- document.getElementById('elec').innerHTML=Object.entries(states).map(([k,n])=>x.elec[k]?'<div style="margin-bottom:6px">'+spark(x.elec[k],860,60,n+' ¢/kWh')+'</div>':'').join('');
-}).catch(e=>{document.getElementById('meta').textContent='not yet assembled';});
-</script></body></html>
+<nav class="field is-essay" aria-label="Other pages"><ul class="rows" role="list">
+<li><a class="row" href="earnings.html"><span class="row__t">Earnings: does it pay for itself?</span></a></li>
+<li><a class="row" href="fragility.html"><span class="row__t">Fragility: whose money burns?</span></a></li>
+<li><a class="row" href="history.html"><span class="row__t">The past booms on the map</span></a></li>
+<li><a class="row" href="methodology.html"><span class="row__t">How the numbers are made</span></a></li>
+<li><a class="row" href="system.html"><span class="row__t">How the system is built</span></a></li>
+</ul></nav>
+</main>
+<script src="charts.js"></script>
+<script>
+Promise.all([load('dials'), load('detail')]).then(([d, x]) => {
+  const cs = d.benefit_cs.cs;
+  byId('meta').textContent = 'Assembled ' + day(d.generated_at) + ', for ' + quarter(d.quarter) + '. Methodology ' + (d.methodology_version || 'v5') + '.';
+  byId('cs').textContent = times(cs.mid.h10) + ' over ten years, between ' + times(cs.low.h10) + ' and ' + times(cs.high.h10);
+  byId('csn').textContent = 'Over thirty years it is ' + times(cs.mid.h30) + ', between ' + times(cs.low.h30) + ' and ' + times(cs.high.h30) + '. ×1.00 means the world gets back what the capital cost. The value is about ' + bn(cs.mid.annual_flow_usd) + ' a year in the middle estimate. The high end is wide because nobody knows how deep adoption will go.';
+  const states = { va: 'Virginia', tx: 'Texas', oh: 'Ohio', ia: 'Iowa', or: 'Oregon', az: 'Arizona' };
+  Object.entries(states).forEach(([k, n]) => {
+    if (!x.elec[k]) return;
+    byId('elec').insertAdjacentHTML('beforeend', '<div class="panel"><p class="fig__title">' + n + '</p><div></div></div>');
+    series(byId('elec').lastElementChild.lastElementChild, x.elec[k], n, v => v.toFixed(1) + '¢', 120);
+  });
+}).catch(failed);
+</script>
+</body>
+</html>
