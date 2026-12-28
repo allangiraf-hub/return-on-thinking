@@ -20,10 +20,10 @@
    "F": 0.8046211054401303,
    "stage": "ponzi",
    "color": "#E24B4A",
-   "gap_usd": 10177226790.0,
-   "gap_share": 0.0643110665858836,
-   "gap_large_usd": 9894000000.0,
-   "gap_specialist_usd": 283226790.0,
+   "gap_usd": 10573123790.0,
+   "gap_share": 0.06681278526165968,
+   "gap_large_usd": 10269000000.0,
+   "gap_specialist_usd": 304123790.0,
    "gap_direction": {
     "large": "holding steady",
     "specialist": "slowing"
@@ -53,10 +53,10 @@
    "F": 0.7625352750442707,
    "stage": "ponzi",
    "color": "#E24B4A",
-   "gap_usd": 312743000.0,
-   "gap_share": 0.0020150272920374094,
+   "gap_usd": 332646000.0,
+   "gap_share": 0.002143263857503049,
    "gap_large_usd": 0.0,
-   "gap_specialist_usd": 312743000.0,
+   "gap_specialist_usd": 332646000.0,
    "gap_direction": {
     "large": "slowing",
     "specialist": "in retreat"
@@ -92,7 +92,7 @@
    "gap_specialist_usd": 364450000.0,
    "gap_direction": {
     "large": "slowing",
-    "specialist": "building on less cash"
+    "specialist": "building faster than cash"
    },
    "ai_revenue_usd": 0.0,
    "user_cost_usd": 67274912394.965675,
@@ -218,10 +218,10 @@
    "F": 0.7104619536160398,
    "stage": "speculative",
    "color": "#BA7517",
-   "gap_usd": 6566105000.0,
-   "gap_share": 0.03039557415682769,
+   "gap_usd": 8982906000.0,
+   "gap_share": 0.041583341336578136,
    "gap_large_usd": 0.0,
-   "gap_specialist_usd": 6566105000.0,
+   "gap_specialist_usd": 8982906000.0,
    "gap_direction": {
     "large": "building faster than cash",
     "specialist": "building on less cash"
@@ -251,10 +251,10 @@
    "F": 0.717340226316232,
    "stage": "speculative",
    "color": "#BA7517",
-   "gap_usd": 7298517000.0,
-   "gap_share": 0.02929982031036051,
+   "gap_usd": 9347249000.0,
+   "gap_share": 0.037524433538511585,
    "gap_large_usd": 0.0,
-   "gap_specialist_usd": 7298517000.0,
+   "gap_specialist_usd": 9347249000.0,
    "gap_direction": {
     "large": "paying its way",
     "specialist": "building faster than cash"
@@ -284,10 +284,10 @@
    "F": 0.8974644950799319,
    "stage": "ponzi",
    "color": "#E24B4A",
-   "gap_usd": 9290769000.0,
-   "gap_share": 0.03305089207284633,
+   "gap_usd": 9899311000.0,
+   "gap_share": 0.035215713516990946,
    "gap_large_usd": 0.0,
-   "gap_specialist_usd": 9290769000.0,
+   "gap_specialist_usd": 9899311000.0,
    "gap_direction": {
     "large": "building faster than cash",
     "specialist": "building on less cash"
@@ -317,10 +317,10 @@
    "F": 0.9273090767905015,
    "stage": "ponzi",
    "color": "#E24B4A",
-   "gap_usd": 13158346923.0,
-   "gap_share": 0.04052206205541105,
+   "gap_usd": 13681185923.0,
+   "gap_share": 0.04213218181642421,
    "gap_large_usd": 548000000.0,
-   "gap_specialist_usd": 12610346923.0,
+   "gap_specialist_usd": 13133185923.0,
    "gap_direction": {
     "large": "building faster than cash",
     "specialist": "building on less cash"
@@ -350,10 +350,10 @@
    "F": 0.8537404195754433,
    "stage": "ponzi",
    "color": "#E24B4A",
-   "gap_usd": 19798970924.0,
-   "gap_share": 0.05331217507634067,
+   "gap_usd": 20088659924.0,
+   "gap_share": 0.054092213127054166,
    "gap_large_usd": 6279000000.0,
-   "gap_specialist_usd": 13519970924.0,
+   "gap_specialist_usd": 13809659924.0,
    "gap_direction": {
     "large": "paying its way",
     "specialist": "building faster than cash"
@@ -383,13 +383,13 @@
    "F": 0.7780390281334716,
    "stage": "ponzi",
    "color": "#E24B4A",
-   "gap_usd": 29370397924.0,
-   "gap_share": 0.06846818464505268,
+   "gap_usd": 32799991924.0,
+   "gap_share": 0.07646324401936519,
    "gap_large_usd": 13348000000.0,
-   "gap_specialist_usd": 16022397924.0,
+   "gap_specialist_usd": 19451991924.0,
    "gap_direction": {
     "large": "building faster than cash",
-    "specialist": "building faster than cash"
+    "specialist": "building on less cash"
    },
    "ai_revenue_usd": 28650844000.0,
    "user_cost_usd": 134359268821.4888,
@@ -416,10 +416,10 @@
    "F": 0.6698647743648375,
    "stage": "speculative",
    "color": "#BA7517",
-   "gap_usd": 50734909405.0,
-   "gap_share": 0.09970387956697041,
+   "gap_usd": 54165122405.0,
+   "gap_share": 0.1064449095175896,
    "gap_large_usd": 26990000000.0,
-   "gap_specialist_usd": 23744909405.0,
+   "gap_specialist_usd": 27175122405.0,
    "gap_direction": {
     "large": "building faster than cash",
     "specialist": "building faster than cash"
@@ -449,10 +449,10 @@
    "F": 0.6734749126940038,
    "stage": "speculative",
    "color": "#BA7517",
-   "gap_usd": 72855913481.0,
-   "gap_share": 0.12041999585048026,
+   "gap_usd": 76286913481.0,
+   "gap_share": 0.12609092887461626,
    "gap_large_usd": 39404000000.0,
-   "gap_specialist_usd": 33451913481.0,
+   "gap_specialist_usd": 36882913481.0,
    "gap_direction": {
     "large": "building faster than cash",
     "specialist": "building faster than cash"
@@ -482,10 +482,10 @@
    "F": 0.8934778837564273,
    "stage": "ponzi",
    "color": "#E24B4A",
-   "gap_usd": 155239469481.0,
-   "gap_share": 0.20714359130526339,
+   "gap_usd": 158011305481.0,
+   "gap_share": 0.21084218719372388,
    "gap_large_usd": 96428000000.0,
-   "gap_specialist_usd": 58811469481.0,
+   "gap_specialist_usd": 61583305481.0,
    "gap_direction": {
     "large": "building faster than cash",
     "specialist": "building on less cash"
@@ -515,10 +515,10 @@
    "F": 0.8934778837564273,
    "stage": "ponzi",
    "color": "#E24B4A",
-   "gap_usd": 169182469481.0,
-   "gap_share": 0.22022622528559033,
+   "gap_usd": 171954305481.0,
+   "gap_share": 0.2238343472220021,
    "gap_large_usd": 110371000000.0,
-   "gap_specialist_usd": 58811469481.0,
+   "gap_specialist_usd": 61583305481.0,
    "gap_direction": {
     "large": "building faster than cash",
     "specialist": "building on less cash"

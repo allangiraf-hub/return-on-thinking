@@ -1,8 +1,8 @@
 series_id,date,value,unit,source_url,retrieved_at,tier
-fmp_nbis_capex_q,2024-09-30,172100000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=NBIS,2026-12-28T11:57:13+00:00,T2
-fmp_nbis_capex_q,2024-12-31,417700000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=NBIS,2026-12-28T11:57:13+00:00,T2
-fmp_nbis_capex_q,2025-09-30,955500000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=NBIS,2026-12-28T11:57:13+00:00,T2
-fmp_nbis_capex_q,2025-12-31,2056000000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=NBIS,2026-12-28T11:57:13+00:00,T2
-fmp_nbis_capex_q,2026-03-31,2472900000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=NBIS,2026-12-28T11:57:13+00:00,T2
-fmp_nbis_capex_q,2026-06-30,5657400000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=NBIS,2026-12-28T11:57:13+00:00,T2
-fmp_nbis_capex_q,2026-09-30,7300400000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=NBIS,2026-12-28T11:57:13+00:00,T2
+fmp_nbis_capex_q,2024-09-30,172100000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=NBIS,2026-12-28T12:20:55+00:00,T2
+fmp_nbis_capex_q,2024-12-31,417700000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=NBIS,2026-12-28T12:20:55+00:00,T2
+fmp_nbis_capex_q,2025-09-30,955500000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=NBIS,2026-12-28T12:20:55+00:00,T2
+fmp_nbis_capex_q,2025-12-31,2056000000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=NBIS,2026-12-28T12:20:55+00:00,T2
+fmp_nbis_capex_q,2026-03-31,2472900000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=NBIS,2026-12-28T12:20:55+00:00,T2
+fmp_nbis_capex_q,2026-06-30,5657400000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=NBIS,2026-12-28T12:20:55+00:00,T2
+fmp_nbis_capex_q,2026-09-30,7300400000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=NBIS,2026-12-28T12:20:55+00:00,T2

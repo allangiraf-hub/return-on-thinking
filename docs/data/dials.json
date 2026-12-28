@@ -108,11 +108,11 @@
   "note": "v3: economy-wide AI productivity value built as a per-occupation sum over SOC major groups (usage-weighted wage bill x effect x adoption x social share), over the AI-attributed user cost of all K-holders. A projection, not realized value. 30y illustrative."
  },
  "funding_gap": {
-  "gap_usd": 169182469481.0,
+  "gap_usd": 171954305481.0,
   "gap_before_advances_usd": 133492714481.0,
   "spending_usd": 768221265481.0,
-  "share_of_spending": 0.22022622528559033,
-  "advances_usd": 48969755000.0,
+  "share_of_spending": 0.2238343472220021,
+  "advances_usd": 51741591000.0,
   "covered": {
    "all": 0.520895499748304,
    "part": 0.44512216123813786,
@@ -137,15 +137,15 @@
    "specialist": {
     "firms": 4,
     "spending_usd": 58414265481.0,
-    "own_cash_usd": -397204000.0,
-    "gap_usd": 58811469481.0,
+    "own_cash_usd": -3169040000.0,
+    "gap_usd": 61583305481.0,
     "cash_usd": 19486509000.0,
     "debt_usd": 98989708000.0,
     "quarter": {
      "spending_usd": 23640098000.0,
      "spending_year_ago_usd": 3874913000.0,
      "own_cash_usd": -3945666000.0,
-     "own_cash_year_ago_usd": 1648705000.0
+     "own_cash_year_ago_usd": 989541000.0
     },
     "direction": "building on less cash"
    }
@@ -227,9 +227,9 @@
     "to": "2026-09-30",
     "spending_usd": 27617761000.0,
     "operating_cash_usd": 7196949000.0,
-    "advances_usd": 3492000000.0,
-    "own_cash_usd": 3704949000.0,
-    "gap_usd": 23912812000.0,
+    "advances_usd": 6263836000.0,
+    "own_cash_usd": 933113000.0,
+    "gap_usd": 26684648000.0,
     "gap_before_advances_usd": 20420812000.0,
     "covers": "part",
     "cash_usd": 5589000000.0,
