@@ -1,5 +1,5 @@
 series_id,date,value,unit,source_url,retrieved_at,tier
-fmp_meta_advances_q,2021-12-31,100000000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=META,2026-12-28T12:20:58+00:00,T2
-fmp_meta_advances_q,2022-03-31,-52000000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=META,2026-12-28T12:20:58+00:00,T2
-fmp_meta_advances_q,2022-06-30,24000000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=META,2026-12-28T12:20:58+00:00,T2
-fmp_meta_advances_q,2022-09-30,-7000000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=META,2026-12-28T12:20:58+00:00,T2
+fmp_meta_advances_q,2021-12-31,100000000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=META,2026-12-28T14:56:09+00:00,T2
+fmp_meta_advances_q,2022-03-31,-52000000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=META,2026-12-28T14:56:09+00:00,T2
+fmp_meta_advances_q,2022-06-30,24000000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=META,2026-12-28T14:56:09+00:00,T2
+fmp_meta_advances_q,2022-09-30,-7000000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=META,2026-12-28T14:56:09+00:00,T2
