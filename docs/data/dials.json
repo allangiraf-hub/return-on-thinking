@@ -692,16 +692,16 @@
   "components": {
    "centre_external_share": 0.12688378671948855,
    "edge_external_share": 0.7434778837564273,
-   "off_balance_ledger_intensity": 0.07701920767349305,
+   "off_balance_ledger_intensity": 0.08962987867931545,
    "circularity_flags": 26,
    "circularity_bonus_applied": 0.15,
-   "ledger_debt_like_usd": 99243876400.0,
-   "ledger_off_balance_debt_usd": 45500600000.0,
-   "ledger_off_balance_committed_usd": 383050600000.0,
+   "ledger_debt_like_usd": 106693876400.0,
+   "ledger_off_balance_debt_usd": 52950600000.0,
+   "ledger_off_balance_committed_usd": 390500600000.0,
    "ledger_off_balance_estimated_drawn_usd": 12894600000.0,
    "ledger_equity_usd": 110862000000.0,
    "ai_capex_ttm_usd": 590769515481.0,
-   "edge_plus_offbalance_variant": 0.8204970914299203
+   "edge_plus_offbalance_variant": 0.8331077624357428
   },
   "note": "v3 (S9.3): F = max(centre, edge, off-balance ledger leverage) + circularity bonus. The weakest-link located leverage now includes SPV/ABS finance engineered to stay out of the filed capex/OCF ratio, plus a reciprocal-capital bonus. Ledger intensity is coarse (commitments not draws; discovery bias), reported, and binds only if it exceeds the filed edge; equity finance is excluded from leverage.",
   "superseded": "Replaced on the site by funding_gap in v6 (2026-12-28); kept here for two quarters."
