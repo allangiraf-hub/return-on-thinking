@@ -39,3 +39,7 @@ P1 adds FMP (transcripts, quarterly statements), the assumptions file, the deal 
 **Cite the dataset:** Pedersen, A. (2026). *The Return on Thinking* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20671019 (concept DOI - always resolves to the latest quarterly release)
 
 Compiled series (`data/series/`, `data/curated/`) are licensed **CC-BY-4.0** — use freely, cite the dataset DOI (on the website and each release). Machine-readable schema: `datapackage.json`. Quarterly snapshots are archived on Zenodo automatically via GitHub releases. Code is MIT. Underlying facts remain the property of their sources (SEC, US Census, US Treasury, FRED, vast.ai, et al.).
+
+## The website
+
+`docs/` is the site: hand-written HTML pages, one stylesheet (`style.css`, cut from the Plain theme of priceofthinking.com) and one script (`charts.js`) that draws the charts as SVG from the JSON in `docs/data/`. No build step and no outside libraries. The fonts load from `priceofthinking.com/fonts-returns/`.

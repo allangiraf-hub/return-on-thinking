@@ -1,176 +1,93 @@
-<!DOCTYPE html><html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Return on Thinking — is the AI boom paying for itself?</title>
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>The Return on Thinking</title>
+<meta name="description" content="Is the AI boom paying for itself, in money and for the world?">
+<meta name="author" content="Allan Pedersen">
+<link rel="canonical" href="https://returns.priceofthinking.com/">
+<meta property="og:title" content="The Return on Thinking">
+<meta property="og:description" content="Is the AI boom paying for itself, in money and for the world?">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://returns.priceofthinking.com/">
+<meta property="og:image" content="https://priceofthinking.com/images/og.png">
+<meta property="og:site_name" content="The Return on Thinking">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="https://priceofthinking.com/img/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="https://priceofthinking.com/img/favicon.svg">
+<link rel="preload" href="https://priceofthinking.com/fonts-returns/FormaDJR-VF.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
-</head><body><div class="wrap">
-<div class="crumb"><a href="https://priceofthinking.com/">The Price of Thinking</a> · The Return on Thinking</div>
-<h1>The Return on Thinking</h1>
-<div class="meta" id="meta">Loading…</div>
-<p class="sub">Is the AI boom paying for itself — in money, and for the world? Three measured numbers, from public filings. No crash prediction; the direction of travel is the signal.</p>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top is-book">
+<h1 class="top__name">The Return on Thinking</h1>
+<p class="top__line">Is the AI boom paying for itself, in money and for the world?</p>
+<nav class="top__links" aria-label="Site"><a href="https://indicators.priceofthinking.com/">Indicators</a><a href="https://priceofthinking.com/">The book</a></nav>
+</header>
+<main id="main">
+<section class="field is-essay" style="flex:none;padding-bottom:.875rem" aria-label="The three numbers"><ul class="rows rows--values" role="list">
+<li><a class="row" href="earnings.html"><span class="row__n">1</span><span class="row__t">Does it pay for itself?</span><span class="row__k" id="k1">&nbsp;</span><span class="row__v" id="v1">&nbsp;</span></a></li>
+<li><a class="row" href="benefit.html"><span class="row__n">2</span><span class="row__t">What is it worth to the world?</span><span class="row__k" id="k2">&nbsp;</span><span class="row__v" id="v2">&nbsp;</span></a></li>
+<li><a class="row" href="fragility.html"><span class="row__n">3</span><span class="row__t">Whose money burns if it goes wrong?</span><span class="row__k" id="k3">&nbsp;</span><span class="row__v" id="v3">&nbsp;</span></a></li>
+</ul></section>
+<div class="text">
+<p>Three measured numbers, from public filings. The first two set what AI brings in against what its capital costs: ×1.00 means it pays for itself. The third shows how far the build leans on outside money. There is no crash prediction here; the direction of travel is the signal.</p>
+<p class="small" id="meta">Loading the latest numbers.</p>
+<noscript><p class="small">The numbers and charts on this page are drawn from the published data by a script, which your browser has turned off. The same data is in the <a href="https://github.com/allangiraf-hub/return-on-thinking/tree/main/docs/data">repository</a>.</p></noscript>
 
-<div class="gaugewrap" id="gauges" style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px;">
- <div class="panel"><div id="g_cp" style="height:168px"></div></div>
- <div class="panel"><div id="g_cs" style="height:168px"></div></div>
- <div class="panel"><div id="g_f" style="height:168px"></div></div>
+<section aria-labelledby="h-map"><h2 id="h-map">Where the boom sits</h2>
+<p>The orange path is AI since 2023. The large dot is today, counting ten years of benefit; the open dot counts thirty. The grey areas are past booms, with arrows for the direction each one travelled. They are placed from economic history and show the right region, not exact coordinates. <a href="history.html">Sources and caveats</a>.</p>
+<figure class="fig fig--wide"><div id="map"></div></figure>
+<p id="reading"></p></section>
+<section aria-labelledby="h-flow"><h2 id="h-flow">The same picture in dollars</h2>
+<p>The map divides by capital cost on both axes, which can tie them to the level of interest rates. These are the raw annual amounts instead.</p>
+<figure class="fig"><div id="flow"></div></figure></section>
+<section aria-labelledby="h-tj"><h2 id="h-tj">Is it moving?</h2>
+<p>The point of this page is the direction, not the level. Each line is the middle estimate at past quarter-ends, rebuilt from filed capital spending and the AI revenue firms had disclosed by then. The grey band is the revision range, 20% either side. A move is only called, with a triangle, when the line leaves the previous quarter’s band and the next quarter confirms it, so one noisy quarter never counts.</p>
+<figure class="fig fig--wide"><div class="trio"><div><p class="fig__title">Earnings</p><div id="tj_cp"></div></div><div><p class="fig__title">Benefit, 10 years</p><div id="tj_cs"></div></div><div><p class="fig__title">Fragility</p><div id="tj_f"></div></div></div>
+<figcaption id="calls"></figcaption></figure></section>
+<p class="small">Levels are uncertain to a factor of several. Benefit is a bounded estimate, before subtracting harms. © Allan Pedersen.</p>
 </div>
-
-<h2>The map: where the boom sits</h2>
-<p class="sub">Position shows the two coverage numbers; the dot's <b>colour</b> shows how the build is financed — green cash-funded, amber leverage rising, red debt-carried. The amber trail is AI's own path since 2023; grey boxes and arrows are past booms and the direction they travelled, placed from economic-history figures.</p>
-<div class="panel">
- <div id="map" style="height:540px"></div>
- <div class="legend" id="maplegend"></div>
-</div>
-<p class="sub" id="reading"></p>
-
-<h2>The same picture in dollars</h2>
-<p class="sub">The coverage map divides by capital cost on both axes, which can couple them to the interest-rate environment. This view plots the raw annual flows instead — private earnings against value to the world — with the dot sized by the capital cost it must cover.</p>
-<div class="panel"><div id="flow" style="height:400px"></div>
-<div class="legend" id="flowlegend"></div></div>
-
-<h2>The trajectory: is it moving?</h2>
-<p class="sub">The whole point of this dashboard is the <b>direction of travel</b>, not the level. Each line is the fixed-mid estimate at past quarter-ends, rebuilt from filed capex and the AI revenue firms had disclosed by then. The shaded band is the ±20% revision range around the mid; a move is only <b>called</b> (▲/▼) when the line leaves the prior quarter's band <i>and</i> the next quarter confirms it — so single-quarter noise never counts.</p>
-<div class="panel"><div id="traj" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;"><div id="tj_cp" style="height:220px"></div><div id="tj_cs" style="height:220px"></div><div id="tj_f" style="height:220px"></div></div>
-<div class="legend" id="trajlegend"></div></div>
-
-<h2>Look closer</h2>
-<div class="nav">
- <a href="earnings.html">▸ Earnings — does it pay for itself?</a>
- <a href="benefit.html">▸ Benefit — value to the world</a>
- <a href="fragility.html">▸ Fragility — whose money burns?</a>
-</div>
-<div class="nav" style="margin-top:8px">
- <a href="methodology.html">Methodology &amp; sources</a>
- <a href="system.html">How it's built</a>
- <a href="https://github.com/allangiraf-hub/return-on-thinking">Code &amp; data</a>
- <a href="https://doi.org/10.5281/zenodo.20671019">Dataset DOI</a>
-</div>
-
-<footer>1.0 = pays for itself. Levels are uncertain to a factor of several; only banded movements are called. Benefit is a bounded estimate, gross of harms. © Allan Pedersen · open methods · part of <a href="https://priceofthinking.com/">The Price of Thinking</a>.</footer>
-</div>
-<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
+<nav class="field is-paper" aria-label="Sources"><ul class="rows" role="list">
+<li><a class="row" href="history.html"><span class="row__t">The past booms on the map</span></a></li>
+<li><a class="row" href="methodology.html"><span class="row__t">How the numbers are made</span></a></li>
+<li><a class="row" href="system.html"><span class="row__t">How the system is built</span></a></li>
+<li><a class="row" href="https://github.com/allangiraf-hub/return-on-thinking"><span class="row__t">Code and data</span></a></li>
+<li><a class="row" href="https://doi.org/10.5281/zenodo.20671019"><span class="row__t">Dataset DOI</span></a></li>
+</ul></nav>
+</main>
+<script src="charts.js"></script>
 <script>
-const CORAL='#D85A30',TEAL='#1D9E75',AMBER='#BA7517',RED='#E24B4A',PURPLE='#7F77DD',
- HIST='#7a796f',ARROW='#5F5E5A',FAINT='#b9b6ab',TXT='#444441',PANEL='#ffffff',BREAK='#b0413e';
-function fragColor(f){ return f.color || (f.F<0.33?TEAL:(f.F<0.75?AMBER:RED)); }
-function fmtv(v){ return '×'+v.toFixed(2); }
-const insts=[];
-function E(id){ const c=echarts.init(document.getElementById(id)); insts.push(c); return c; }
-
-function gauge(id,val,o){
- const c=E(id);
- c.setOption({series:[{type:'gauge',startAngle:200,endAngle:-20,min:0,max:o.max,center:['50%','60%'],radius:'88%',splitNumber:o.split||3,
-  axisLine:{lineStyle:{width:11,color:o.bands}},
-  pointer:{width:4,length:'58%',itemStyle:{color:o.needle}},
-  anchor:{show:true,size:9,itemStyle:{color:o.needle}},
-  axisTick:{distance:-13,length:4,lineStyle:{color:FAINT}},
-  splitLine:{distance:-13,length:11,lineStyle:{color:FAINT,width:2}},
-  axisLabel:{distance:-2,fontSize:11,color:TXT,formatter:o.lab||function(){return '';}},
-  detail:{valueAnimation:true,formatter:o.fmt,fontSize:22,color:TXT,offsetCenter:[0,'-10%']},
-  title:{offsetCenter:[0,'33%'],fontSize:12,color:TXT},
-  data:[{value:val,name:o.name}]}]});
-}
-
-Promise.all([
- fetch('data/dials.json?t='+Date.now()).then(r=>r.json()),
- fetch('data/map.json?t='+Date.now()).then(r=>r.json()),
- fetch('data/trajectory.json?t='+Date.now()).then(r=>r.json()).catch(()=>null)
-]).then(([d,m,tj])=>{
- const cp=d.earnings_cp, cs=d.benefit_cs.cs, f=d.fragility_f, fl=d.flows, frag=fragColor(f);
- document.getElementById('meta').innerHTML='Last assembled '+d.generated_at+' · '+d.quarter+' · updates each quarter · <a href="methodology.html">how the numbers are made</a>';
- const bk=function(v){return Math.abs(v-1)<0.02?'1.0':'';};
-
- // ---- gauges ----
- gauge('g_cp',cp.cp_mid,{max:1.5,bands:[[1/1.5,CORAL],[1,TEAL]],needle:CORAL,name:'earnings',fmt:function(v){return fmtv(v);},lab:bk});
- gauge('g_cs',cs.mid.h10,{max:1.5,bands:[[1/1.5,CORAL],[1,TEAL]],needle:TEAL,name:'benefit (10-yr)',fmt:function(v){return fmtv(v);},lab:bk});
- gauge('g_f',f.F,{max:1,split:4,bands:[[0.33,TEAL],[0.75,AMBER],[1,RED]],needle:frag,name:'fragility ('+f.stage+')',fmt:function(v){return Math.round(v*100)+'%';}});
-
- // ---- map ----
- const mc=E('map');
- const trail=(tj&&tj.series?tj.series:[]).map(p=>[p.cp[1],p.cs10[1]]);
- const tdata=trail.map((p,i)=> i===trail.length-1
-   ?{value:p,symbolSize:17,itemStyle:{color:frag,opacity:1,borderColor:PANEL,borderWidth:2},label:{show:true,position:'right',formatter:'AI '+d.quarter+' · 10-yr',color:frag,fontSize:11,fontWeight:'bold'}}
-   :{value:p,symbolSize:5,itemStyle:{color:frag,opacity:0.36,borderColor:PANEL,borderWidth:1}});
- if(tdata.length) tdata[0].label={show:true,position:'left',formatter:(tj.series[0].quarter),color:FAINT,fontSize:11};
- const booms=m.historical_booms||[];
- const bAreas=booms.map(b=>[{xAxis:b.cp[0],yAxis:b.cs[0],itemStyle:{color:HIST,opacity:0.10,borderColor:HIST,borderWidth:1.3,borderType:'dashed'},label:{show:true,position:'insideTop',color:HIST,fontSize:11,fontWeight:'bold',formatter:b.name}},{xAxis:b.cp[1],yAxis:b.cs[1]}]);
- const bArrows=booms.map(b=>{ const dx=b.cp[1]-b.cp[0],dy=b.cs[1]-b.cs[0];
-   return [{coord:[b.cp[0]+0.18*dx,b.cs[0]+0.12*dy]},{coord:[b.cp[1]-0.18*dx,b.cs[1]-0.12*dy]}]; });
- const ymax=Math.max(3.2, cs.mid.h30+0.3, ...booms.map(b=>b.cs[1]));
- mc.setOption({
-  grid:{left:58,right:22,top:16,bottom:48},
-  xAxis:{min:0,max:1.3,name:'earnings ÷ cost  (Cp)',nameLocation:'middle',nameGap:28,nameTextStyle:{color:TXT,fontSize:12},axisLine:{lineStyle:{color:FAINT}},axisLabel:{color:TXT},splitLine:{show:false}},
-  yAxis:{min:0,max:ymax,name:'value to the world ÷ cost  (Cs)',nameLocation:'middle',nameGap:38,nameTextStyle:{color:TXT,fontSize:12},axisLine:{lineStyle:{color:FAINT}},axisLabel:{color:TXT},splitLine:{show:false}},
-  series:[
-   {type:'scatter',silent:true,symbolSize:0,data:[
-     {value:[0.05,ymax*0.97],label:{show:true,formatter:'noble failure',color:FAINT,fontSize:11,position:'right'}},
-     {value:[1.25,ymax*0.97],label:{show:true,formatter:'healthy boom',color:FAINT,fontSize:11,position:'left'}},
-     {value:[0.05,0.08],label:{show:true,formatter:'waste',color:FAINT,fontSize:11,position:'right'}},
-     {value:[1.25,0.08],label:{show:true,formatter:'profit, no benefit',color:FAINT,fontSize:11,position:'left'}}],
-    markLine:{silent:true,symbol:'none',lineStyle:{color:FAINT,type:'dashed'},label:{show:false},data:[{xAxis:1},{yAxis:1}]},
-    markArea:{silent:true,data:bAreas}},
-   {type:'line',data:[],silent:true,markLine:{silent:true,symbol:['none','arrow'],symbolSize:10,lineStyle:{color:ARROW,width:1.8},label:{show:false},data:bArrows}},
-   {type:'line',z:9,symbol:'circle',lineStyle:{color:frag,width:1.5,type:'dotted'},data:[{value:[cp.cp_mid,cs.mid.h10],symbolSize:0},{value:[cp.cp_mid,cs.mid.h30],symbolSize:9,itemStyle:{color:PANEL,borderColor:frag,borderWidth:2},label:{show:true,position:'top',formatter:'30-yr '+fmtv(cs.mid.h30),color:frag,fontSize:11}}]},
-   {type:'line',z:10,symbol:'circle',data:tdata,lineStyle:{color:frag,width:2,opacity:0.55}}
-  ]
- });
- document.getElementById('maplegend').innerHTML='Dot &amp; trail colour = financing fragility ('+f.stage+', '+Math.round(f.F*100)+'%). The amber line is AI quarter by quarter; the vertical reach is the 10-year benefit (×'+cs.mid.h10.toFixed(2)+') up to the 30-year (×'+cs.mid.h30.toFixed(2)+'). Grey boxes &amp; arrows = past booms and their ordinal direction of travel (Fogel, Hawke, David, Goolsbee-Klenow, Altman) — illustrative cross-era placements, not quarterly tracks. <a href="history.html">sources &amp; caveats</a>.';
- const h10=cs.mid.h10,h30=cs.mid.h30, soc=h10>=1?('the broader value to the world is larger still — ×'+h10.toFixed(1)+' of the cost over 10 years'):('counting the broader value to the world, it covers the cost only over a longer horizon — ×'+h10.toFixed(1)+' at 10 years, ×'+h30.toFixed(1)+' at 30');
- document.getElementById('reading').textContent='Reading, '+d.quarter+': earnings cover about '+Math.round(cp.cp_mid*100)+'% of the capital cost; '+soc+'. Financing is '+f.stage+' overall ('+Math.round(f.F*100)+'%), but the neocloud edge is far more exposed. Whether the dot travels up and to the right toward a healthy boom — as the past booms did — or stalls, is the open question.';
-
- // ---- flow ----
- const fc=E('flow');
- const uc=fl.capital_cost_usd/1e9, pe=fl.private_earnings_flow_usd/1e9, sv=fl.social_value_flow_usd/1e9;
- const FM=Math.max(160,uc*1.3,sv*1.2,pe*1.2);
- fc.setOption({
-  grid:{left:64,right:22,top:18,bottom:46},
-  xAxis:{min:0,max:FM,name:'private earnings flow ($bn/yr)',nameLocation:'middle',nameGap:28,nameTextStyle:{color:TXT,fontSize:12},axisLine:{lineStyle:{color:FAINT}},axisLabel:{color:TXT},splitLine:{show:false}},
-  yAxis:{min:0,max:FM,name:'social value flow ($bn/yr)',nameLocation:'middle',nameGap:42,nameTextStyle:{color:TXT,fontSize:12},axisLine:{lineStyle:{color:FAINT}},axisLabel:{color:TXT},splitLine:{show:false}},
-  series:[{type:'scatter',symbolSize:Math.max(18,Math.sqrt(uc)*2.2),data:[[pe,sv]],itemStyle:{color:frag,opacity:0.22,borderColor:frag,borderWidth:1.5},
-     label:{show:true,formatter:'AI '+d.quarter,position:'top',color:frag,fontSize:12,fontWeight:'bold'},
-     markLine:{silent:true,symbol:'none',label:{show:true,fontSize:10,color:BREAK},lineStyle:{color:BREAK,type:'dashed'},
-       data:[{xAxis:uc,label:{formatter:'breaks even (private)',position:'insideEndTop'}},{yAxis:uc,label:{formatter:'breaks even (social)',position:'insideEndTop'}}]}},
-   {type:'scatter',symbolSize:9,data:[[pe,sv]],itemStyle:{color:frag},silent:true}]
- });
- document.getElementById('flowlegend').innerHTML='AI now: private earnings $'+Math.round(pe)+'bn, social value $'+Math.round(sv)+'bn, against a capital cost of $'+Math.round(uc)+'bn/yr (dot size). Right of the red line = pays for itself privately; above it = pays for itself for the world.';
-
- // ---- trajectory (3 small multiples) ----
- if(tj&&tj.series&&tj.series.length>1){
-  const S=tj.series, RB=tj.revision_band||0.2, qs=S.map(p=>p.quarter), n=S.length;
-  const specs=[{id:'tj_cp',key:'cp',label:'earnings (Cp)',color:CORAL,ref:1},
-               {id:'tj_cs',key:'cs10',label:'benefit (Cs, 10y)',color:TEAL,ref:1},
-               {id:'tj_f',key:'F',label:'fragility (F)',color:AMBER,ref:null}];
-  specs.forEach(sp=>{
-   const c=E(sp.id);
-   const vals=S.map(p=>Array.isArray(p[sp.key])?p[sp.key][1]:p[sp.key]);
-   const lower=vals.map(v=>+(v*(1-RB)).toFixed(4)), band=vals.map(v=>+(v*2*RB).toFixed(4));
-   const ymx=Math.max.apply(null,vals.concat([sp.ref||0]))*1.2||1;
-   const mid=S.map((p,i)=>{ const cl=(p.calls||{})[sp.key], prov=(i===n-1);
-     const it=prov?{color:PANEL,borderColor:sp.color,borderWidth:2}:{color:sp.color};
-     const o={value:vals[i],symbolSize:prov?7:4,itemStyle:it};
-     if(cl) o.label={show:true,formatter:cl==='up'?'▲':'▼',color:sp.color,position:'top',fontSize:12,fontWeight:'bold'};
-     return o; });
-   c.setOption({
-    title:[{text:sp.label,left:4,top:2,textStyle:{fontSize:12,color:TXT,fontWeight:500}},
-           {text:(sp.key==='F'?Math.round(vals[n-1]*100)+'%':fmtv(vals[n-1])),right:4,top:2,textStyle:{fontSize:12,color:sp.color,fontWeight:500}}],
-    grid:{left:6,right:8,top:30,bottom:22,containLabel:true},
-    xAxis:{type:'category',data:qs,boundaryGap:false,axisTick:{show:false},axisLine:{lineStyle:{color:FAINT}},
-      axisLabel:{fontSize:10,color:FAINT,interval:function(i){return i===0||i===n-1;}}},
-    yAxis:{type:'value',min:0,max:ymx,axisLabel:{show:false},splitLine:{show:false},axisLine:{show:false},axisTick:{show:false}},
-    series:[
-     {type:'line',data:lower,stack:'b'+sp.key,symbol:'none',lineStyle:{opacity:0},areaStyle:{opacity:0},silent:true},
-     {type:'line',data:band,stack:'b'+sp.key,symbol:'none',lineStyle:{opacity:0},areaStyle:{color:sp.color,opacity:0.12},silent:true},
-     {type:'line',data:mid,symbol:'circle',lineStyle:{color:sp.color,width:2},itemStyle:{color:sp.color},
-       markLine:sp.ref!=null?{silent:true,symbol:'none',lineStyle:{color:BREAK,type:'dashed',opacity:0.7},label:{show:true,formatter:'breaks even',position:'insideEndTop',fontSize:9,color:BREAK},data:[{yAxis:sp.ref}]}:undefined}
-    ]
-   });
-  });
-  const calls=[];S.forEach(p=>{for(const k in (p.calls||{})){if(p.calls[k])calls.push(p.quarter+' '+(k==='cp'?'earnings':k==='cs10'?'benefit':'fragility')+' '+(p.calls[k]==='up'?'↑':'↓'));}});
-  document.getElementById('trajlegend').innerHTML='Line = fixed-mid estimate; shaded = ±'+Math.round(RB*100)+'% revision band; ▲/▼ = a confirmed called move. '+
-   (calls.length?'<b>Called so far:</b> '+calls.join('; ')+'. ':'No moves called yet. ')+
-   'The latest point (hollow) is the current, not-yet-closed quarter. <a href="methodology.html">how the backfill works</a>.';
- }
-
- window.addEventListener('resize',function(){insts.forEach(function(c){c&&c.resize();});});
-}).catch(function(e){document.getElementById('meta').textContent='dashboard not yet assembled — run python -m rot.cli assemble';console.error(e);});
+Promise.all([load('dials'), load('map'), load('trajectory').catch(() => null)]).then(([d, m, tj]) => {
+  const cp = d.earnings_cp, cs = d.benefit_cs.cs, f = d.fragility_f, fl = d.flows, q = quarter(d.quarter);
+  const put = (id, s) => { byId(id).textContent = s; };
+  put('k1', 'Earnings, ' + q); put('v1', times(cp.cp_mid));
+  put('k2', 'Benefit over 10 years'); put('v2', times(cs.mid.h10));
+  put('k3', 'Fragility: ' + stage(f.stage)); put('v3', pct(f.F));
+  byId('meta').innerHTML = 'Last assembled ' + day(d.generated_at) + ', for ' + q + '. <a href="methodology.html">How the numbers are made</a>.';
+  boomMap('map', d, m, tj);
+  const h10 = cs.mid.h10, h30 = cs.mid.h30;
+  const social = h10 >= 1 ? 'The value to the world is larger still: ' + times(h10) + ' of the cost over ten years.'
+    : h30 >= 1 ? 'Counting the value to the world, it covers the cost only over a longer horizon: ' + times(h10) + ' at ten years, ' + times(h30) + ' at thirty.'
+    : 'Counting the value to the world, it still falls short: ' + times(h10) + ' at ten years, ' + times(h30) + ' at thirty.';
+  put('reading', 'In ' + q + ', earnings cover about ' + Math.round(cp.cp_mid * 100) + '% of the capital cost. ' + social + ' Financing is ' + stage(f.stage) + ' overall, at ' + pct(f.F) + ', with the strain at the edge, among the young cloud companies, not at the centre. Whether the dot travels up and to the right, as past booms did, or stalls, is the open question.');
+  bars('flow', [
+    { label: 'What the capital costs', value: fl.capital_cost_usd, text: bn(fl.capital_cost_usd) + ' a year', colour: GREY },
+    { label: 'What it earns its owners', value: fl.private_earnings_flow_usd, text: bn(fl.private_earnings_flow_usd) + ' a year', colour: ORANGE },
+    { label: 'What it is worth to the world', value: fl.social_value_flow_usd, text: bn(fl.social_value_flow_usd) + ' a year', colour: INK },
+  ], 'Capital cost ' + bn(fl.capital_cost_usd) + ' a year, private earnings ' + bn(fl.private_earnings_flow_usd) + ', value to the world ' + bn(fl.social_value_flow_usd));
+  if (tj && tj.series && tj.series.length > 1) {
+    const S = tj.series, band = tj.revision_band || 0.2, calls = [];
+    trajectory('tj_cp', S, 'cp', band, 'Earnings', times, 1);
+    trajectory('tj_cs', S, 'cs10', band, 'Benefit over 10 years', times, 1);
+    trajectory('tj_f', S, 'F', band, 'Fragility', pct, null);
+    for (const p of S) for (const k in (p.calls || {})) if (p.calls[k]) calls.push(({ cp: 'earnings', cs10: 'benefit', F: 'fragility' })[k] + ' ' + p.calls[k] + ' in ' + quarter(p.quarter));
+    put('calls', (calls.length ? 'Moves called so far: ' + calls.join('; ') + '. ' : 'No moves called yet. ') + 'The open dot is the current quarter, not yet closed.');
+  }
+}).catch(failed);
 </script>
-</body></html>
+</body>
+</html>
