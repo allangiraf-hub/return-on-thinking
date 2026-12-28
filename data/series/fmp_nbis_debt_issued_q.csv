@@ -1,4 +1,4 @@
 series_id,date,value,unit,source_url,retrieved_at,tier
-fmp_nbis_debt_issued_q,2025-09-30,3161700000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=NBIS,2026-12-28T11:54:00+00:00,T2
-fmp_nbis_debt_issued_q,2026-03-31,4337500000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=NBIS,2026-12-28T11:54:00+00:00,T2
-fmp_nbis_debt_issued_q,2026-09-30,6501800000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=NBIS,2026-12-28T11:54:00+00:00,T2
+fmp_nbis_debt_issued_q,2025-09-30,3161700000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=NBIS,2026-12-28T11:57:13+00:00,T2
+fmp_nbis_debt_issued_q,2026-03-31,4337500000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=NBIS,2026-12-28T11:57:13+00:00,T2
+fmp_nbis_debt_issued_q,2026-09-30,6501800000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=NBIS,2026-12-28T11:57:13+00:00,T2
