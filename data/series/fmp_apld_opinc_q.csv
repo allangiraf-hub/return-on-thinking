@@ -1,0 +1,13 @@
+series_id,date,value,unit,source_url,retrieved_at,tier
+fmp_apld_opinc_q,2023-11-30,-8093999.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=APLD,2026-12-28T16:40:58+00:00,T2
+fmp_apld_opinc_q,2024-02-29,-33733000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=APLD,2026-12-28T16:40:58+00:00,T2
+fmp_apld_opinc_q,2024-05-31,31898999.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=APLD,2026-12-28T16:40:58+00:00,T2
+fmp_apld_opinc_q,2024-08-31,9483000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=APLD,2026-12-28T16:40:58+00:00,T2
+fmp_apld_opinc_q,2024-11-30,-18615000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=APLD,2026-12-28T16:40:58+00:00,T2
+fmp_apld_opinc_q,2025-02-28,-18943000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=APLD,2026-12-28T16:40:58+00:00,T2
+fmp_apld_opinc_q,2025-05-31,-44101000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=APLD,2026-12-28T16:40:58+00:00,T2
+fmp_apld_opinc_q,2025-08-31,-20542000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=APLD,2026-12-28T16:40:58+00:00,T2
+fmp_apld_opinc_q,2025-11-30,-30957000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=APLD,2026-12-28T16:40:58+00:00,T2
+fmp_apld_opinc_q,2026-02-28,-85667000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=APLD,2026-12-28T16:40:58+00:00,T2
+fmp_apld_opinc_q,2026-05-31,-117047000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=APLD,2026-12-28T16:40:58+00:00,T2
+fmp_apld_opinc_q,2026-08-31,-62379000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=APLD,2026-12-28T16:40:58+00:00,T2

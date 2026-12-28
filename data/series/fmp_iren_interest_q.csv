@@ -1,0 +1,13 @@
+series_id,date,value,unit,source_url,retrieved_at,tier
+fmp_iren_interest_q,2023-12-31,30000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=IREN,2026-12-28T16:40:58+00:00,T2
+fmp_iren_interest_q,2024-03-31,126000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=IREN,2026-12-28T16:40:58+00:00,T2
+fmp_iren_interest_q,2024-06-30,63000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=IREN,2026-12-28T16:40:58+00:00,T2
+fmp_iren_interest_q,2024-09-30,22000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=IREN,2026-12-28T16:40:58+00:00,T2
+fmp_iren_interest_q,2024-12-31,1722000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=IREN,2026-12-28T16:40:58+00:00,T2
+fmp_iren_interest_q,2025-03-31,4119000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=IREN,2026-12-28T16:40:58+00:00,T2
+fmp_iren_interest_q,2025-06-30,5182000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=IREN,2026-12-28T16:40:58+00:00,T2
+fmp_iren_interest_q,2025-09-30,9280000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=IREN,2026-12-28T16:40:58+00:00,T2
+fmp_iren_interest_q,2025-12-31,10668000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=IREN,2026-12-28T16:40:58+00:00,T2
+fmp_iren_interest_q,2026-03-31,14837000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=IREN,2026-12-28T16:40:58+00:00,T2
+fmp_iren_interest_q,2026-06-30,24466000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=IREN,2026-12-28T16:40:58+00:00,T2
+fmp_iren_interest_q,2026-09-30,73000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=IREN,2026-12-28T16:40:58+00:00,T2

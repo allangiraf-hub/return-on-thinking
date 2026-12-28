@@ -118,7 +118,7 @@ def _store(sid: str, df: pd.DataFrame, path: str, ticker: str) -> list[str]:
 
 
 def run_funding() -> list[str]:
-    """Advance payments, cash held and debt for every builder: the inputs of the funding gap."""
+    """Advance payments, cash held, debt, operating profit and interest for every builder."""
     uni, written = load_universe(), []
     for t in uni[uni.bucket.isin(["hyperscaler", "neocloud"])].ticker:
         path = "cash-flow-statement-as-reported"
@@ -130,6 +130,11 @@ def run_funding() -> list[str]:
         path = "balance-sheet-statement"
         rows = [r for r in _get(path, symbol=t, period="quarter", limit=20) if r["date"] >= STARTS.get(t, "")]
         for name, field in (("cash", "cashAndShortTermInvestments"), ("debt", "totalDebt")):
+            df = pd.DataFrame([{"date": r["date"], "value": float(r.get(field) or 0)} for r in rows])
+            written += _store(f"fmp_{t.lower()}_{name}_q", df, path, t)
+        path = "income-statement"
+        rows = [r for r in _get(path, symbol=t, period="quarter", limit=20) if r["date"] >= STARTS.get(t, "")]
+        for name, field in (("opinc", "operatingIncome"), ("interest", "interestExpense")):
             df = pd.DataFrame([{"date": r["date"], "value": float(r.get(field) or 0)} for r in rows])
             written += _store(f"fmp_{t.lower()}_{name}_q", df, path, t)
     return written

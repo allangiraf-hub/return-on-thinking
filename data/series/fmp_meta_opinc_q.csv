@@ -1,0 +1,13 @@
+series_id,date,value,unit,source_url,retrieved_at,tier
+fmp_meta_opinc_q,2023-12-31,16384000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=META,2026-12-28T16:40:58+00:00,T2
+fmp_meta_opinc_q,2024-03-31,13818000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=META,2026-12-28T16:40:58+00:00,T2
+fmp_meta_opinc_q,2024-06-30,14847000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=META,2026-12-28T16:40:58+00:00,T2
+fmp_meta_opinc_q,2024-09-30,17350000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=META,2026-12-28T16:40:58+00:00,T2
+fmp_meta_opinc_q,2024-12-31,23364000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=META,2026-12-28T16:40:58+00:00,T2
+fmp_meta_opinc_q,2025-03-31,17555000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=META,2026-12-28T16:40:58+00:00,T2
+fmp_meta_opinc_q,2025-06-30,20441000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=META,2026-12-28T16:40:58+00:00,T2
+fmp_meta_opinc_q,2025-09-30,20535000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=META,2026-12-28T16:40:58+00:00,T2
+fmp_meta_opinc_q,2025-12-31,24745000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=META,2026-12-28T16:40:58+00:00,T2
+fmp_meta_opinc_q,2026-03-31,22872000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=META,2026-12-28T16:40:58+00:00,T2
+fmp_meta_opinc_q,2026-06-30,18775000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=META,2026-12-28T16:40:58+00:00,T2
+fmp_meta_opinc_q,2026-09-30,12988000000.0,USD,https://financialmodelingprep.com/stable/income-statement?symbol=META,2026-12-28T16:40:58+00:00,T2

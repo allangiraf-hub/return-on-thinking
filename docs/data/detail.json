@@ -5671,6 +5671,136 @@
    "pr_number": null,
    "drawn_fraction": 0.0,
    "drawn_source": "estimated"
+  },
+  {
+   "id": "coreweave-ddtl-4-0-2026",
+   "announced_date": "2026-03-31",
+   "parties": "CoreWeave, Inc. (NASDAQ: CRWV) / CoreWeave Compute Acquisition Co. VIII, LLC (borrower) / MUFG + Morgan Stanley (co-structuring agents, joint bookrunners)",
+   "instrument": "private_credit",
+   "amount_usd": 8500000000,
+   "amount_basis": "disclosed",
+   "location_bucket": "F3",
+   "primary_source_url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-Landmark-8-5-Billion-Financing-Facility-Achieving-First-Investment-Grade-Rated-GPU-backed-Financing/default.aspx",
+   "discovery_source": "Working session 2026-12-28: backfill flagged in the coreweave-ddtl-5-5-2026 row",
+   "circularity_flag": false,
+   "notes": "DDTL 4.0: up to about $7.5bn at first, $8.5bn once the assets reach stabilisation; matures March 2032; floating SOFR + 2.25% and fixed about 5.9%; rated A3 (Moody's) / A (low) (DBRS). Non-recourse; secured by substantially all assets of the borrower. The customer is not named in the release (press: Meta). Amount drawn not stated in the release.",
+   "entered_by": "claude+allan",
+   "discovery_mode": "retrospective",
+   "pr_number": null,
+   "drawn_fraction": null,
+   "drawn_source": null
+  }
+ ],
+ "loans": [
+  {
+   "id": "amazon-supplier-loan-facility-2026",
+   "what": "Chips and servers for Amazon",
+   "amount_usd": 80000000000,
+   "drawn": "Not yet paid out; opens in 2027",
+   "payer": "Amazon",
+   "claim": "The equipment bought with the loan",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+   "as_of": "2026-09-30",
+   "note": "An upper limit. Lenders not named"
+  },
+  {
+   "id": "broadcom-anthropic-spv-oct-2026",
+   "what": "Chips leased to Anthropic, October",
+   "amount_usd": 63000000000,
+   "drawn": "Not yet paid out; deliveries start in 2027",
+   "payer": "Anthropic, through its rent",
+   "claim": "The chips. If they fetch less than 72.5% of the rent still owed, Broadcom pays the difference, up to $43bn",
+   "source_url": "https://investors.broadcom.com/news-releases/news-release-details/bank-america-blackstone-citi-and-morgan-stanley-announce",
+   "as_of": "2026-11-01",
+   "note": "Terms: Broadcom 10-K, 1 November 2026, financial guarantees. Rent: Anthropic guarantees it and the leased equipment secures it (prospectus). Whole financing, which may include some equity"
+  },
+  {
+   "id": "spacex-apollo-gpu-lease-2026",
+   "what": "Chips leased to SpaceX",
+   "amount_usd": 44000000000,
+   "drawn": "Notes priced; leases start in 2027",
+   "payer": "SpaceX, through its rent",
+   "claim": "Not disclosed in the release. The company that borrows buys the chips",
+   "source_url": "https://ir.apollo.com/news-events/press-releases/detail/662/apollo-and-goldman-sachs-announce-pricing-of-44-billion",
+   "as_of": "2026-11-23",
+   "note": null
+  },
+  {
+   "id": "broadcom-aixpv-anthropic-2026",
+   "what": "Chips leased to Anthropic, June",
+   "amount_usd": 35000000000,
+   "drawn": "Paid out in stages over several years",
+   "payer": "Anthropic, through its rent",
+   "claim": "The chips. If they fetch less than 85% of the rent still owed, Broadcom pays the difference, up to $29bn",
+   "source_url": "https://ir.apollo.com/news-events/press-releases/detail/629/apollo-leads-35-billion-capital-solution-for-broadcom-ai",
+   "as_of": "2026-11-18",
+   "note": "Terms: Broadcom 10-K, 1 November 2026, financial guarantees. Rent: prospectus. Whole financing, including a small part of equity"
+  },
+  {
+   "id": "oracle-supplier-ddtl-2026",
+   "what": "Equipment for Oracle, lent by a supplier",
+   "amount_usd": 15700000000,
+   "drawn": "Not yet",
+   "payer": "Oracle",
+   "claim": "First claim on the equipment",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+   "as_of": "2026-11-30",
+   "note": "An upper limit"
+  },
+  {
+   "id": "meta-blackrock-elpaso-spv-2026",
+   "what": "Meta\u2019s campus in El Paso, Texas",
+   "amount_usd": 12500000000,
+   "drawn": "Yes",
+   "payer": "Meta, through its rent. It may leave after four years, but then makes up a fall in the property\u2019s value, within a limit",
+   "claim": "Not disclosed in the release",
+   "source_url": "https://www.prnewswire.com/news-releases/meta-announces-new-strategic-venture-with-blackrock-to-develop-data-center-in-el-paso-302836040.html",
+   "as_of": "2026-07-28",
+   "note": null
+  },
+  {
+   "id": "coreweave-ddtl-4-0-2026",
+   "what": "Chips run by CoreWeave for one customer",
+   "amount_usd": 8500000000,
+   "drawn": "Not disclosed",
+   "payer": "The customer, through its contract with CoreWeave. The release does not name it",
+   "claim": "The assets of the CoreWeave company that borrowed, and nothing else of CoreWeave\u2019s",
+   "source_url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-Landmark-8-5-Billion-Financing-Facility-Achieving-First-Investment-Grade-Rated-GPU-backed-Financing/default.aspx",
+   "as_of": "2026-03-31",
+   "note": "Up to 7.5 at first"
+  },
+  {
+   "id": "switch-revolver-lc-2026",
+   "what": "Credit line for Switch, a data-centre owner",
+   "amount_usd": 6000000000,
+   "drawn": "Not disclosed",
+   "payer": "Switch, from its whole business",
+   "claim": "Not disclosed",
+   "source_url": "https://www.prnewswire.com/news-releases/switch-expands-corporate-revolving-credit-and-letter-of-credit-facilities-to-nearly-10-billion-302796143.html",
+   "as_of": "2026-06-10",
+   "note": "More than $6bn"
+  },
+  {
+   "id": "nebius-convertible-aug-2026",
+   "what": "Nebius notes that can turn into shares",
+   "amount_usd": 5750000000,
+   "drawn": "Yes",
+   "payer": "Nebius. If its shares rise far enough, lenders take shares instead",
+   "claim": "Nothing in particular; the notes are unsecured",
+   "source_url": "https://www.businesswire.com/news/home/20260824987558/en/Nebius-Group-announces-closing-of-private-offering-of-convertible-senior-notes-with-aggregate-gross-proceeds-of-approximately-%245.75-billion",
+   "as_of": "2026-08-24",
+   "note": null
+  },
+  {
+   "id": "terawulf-raylan-notes-2026",
+   "what": "TeraWulf\u2019s campus in Kentucky for Anthropic",
+   "amount_usd": 5250000000,
+   "drawn": "Priced 16 December; closing not confirmed",
+   "payer": "Anthropic, through its rent once the buildings are ready. From then Google may step in if Anthropic does not pay; that support ends if Anthropic earns a strong credit rating",
+   "claim": "The project companies\u2019 assets and shares",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/16/3423162/0/en/terawulf-inc-announces-pricing-of-5-25-billion-of-senior-secured-notes-to-finance-justified-data-campus.html",
+   "as_of": "2026-12-16",
+   "note": "Google\u2019s agreement: TeraWulf 8-K of 4 November 2026"
   }
  ]
 }
