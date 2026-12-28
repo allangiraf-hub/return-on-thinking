@@ -15,6 +15,10 @@ _CACHE = CURATED / "cik_cache.json"
 def load_universe() -> pd.DataFrame:
     """ticker,bucket from curated file + cik column (cached lookup)."""
     uni = pd.read_csv(UNIVERSE_FILE, comment="#")
+    # An inline comment leaves trailing blanks on the last field, and "neocloud   " matches no
+    # bucket: that silently dropped NBIS from K, edge and AI capex until v5.2.2 (2026-12-28).
+    for col in ("ticker", "bucket"):
+        uni[col] = uni[col].str.strip()
     cache = json.loads(_CACHE.read_text()) if _CACHE.exists() else {}
     unknown = [t for t in uni["ticker"] if t not in cache]
     if unknown:

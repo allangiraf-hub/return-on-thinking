@@ -7,7 +7,8 @@ AMZN,hyperscaler
 META,hyperscaler
 ORCL,hyperscaler
 CRWV,neocloud
-NBIS,neocloud   # foreign filer - no us-gaap XBRL; covered via FMP in P1
+# NBIS: foreign filer - no us-gaap XBRL; covered via FMP
+NBIS,neocloud
 APLD,neocloud
 IREN,neocloud
 NVDA,chipmaker

@@ -3,6 +3,10 @@
 # full back-series (CI will enforce from P2). Review notes for Allan inline.
 version: 2
 status: active   # v2: population-consistent attribution, F max-aggregator, Cs banded appropriability (adversarial review 2026-06-13)
+# CHANGELOG 2026-12-28 (v5.2.2, data correction - no parameter changed): Nebius restored to the capital base. A
+# formatting slip in universe.csv had kept its capital, capex and cash flow out of the cost, the edge and the AI-capex
+# denominator since launch, while its revenue counted in Cp. Cp 0.272->0.266, Cs 0.660->0.647, F 0.883->0.866;
+# back-series restated on the same run.
 # CHANGELOG 2026-12-28 (v5.2.1, data correction - no parameter changed): Oracle segment feed repaired (had been
 # frozen at FY2021 since 2026-10-19 after an FMP relabelling) and moved to trailing-4q like Google Cloud; Nebius
 # Q3-2026 entered net of ~$325m non-recurring revenue; three verified deals from the lost 19 Oct / 16 Nov harvests

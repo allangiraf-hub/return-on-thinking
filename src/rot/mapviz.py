@@ -31,7 +31,7 @@ TRAJ_FILE = SITE_DATA / "trajectory.json"
 # Single source of truth for the version string the site prints (v5.2 audit:
 # this was hard-coded to "v5" here while the methodology page and the working
 # paper had moved to v5.2).
-METHODOLOGY_VERSION = "v5.2.1"
+METHODOLOGY_VERSION = "v5.2.2"
 
 
 def _trail_from_trajectory(n: int, q: str, point: dict) -> list:
