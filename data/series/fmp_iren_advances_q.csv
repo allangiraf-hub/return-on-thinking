@@ -1,6 +1,6 @@
 series_id,date,value,unit,source_url,retrieved_at,tier
-fmp_iren_advances_q,2025-09-30,22457000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=IREN,2026-12-28T14:56:09+00:00,T2
-fmp_iren_advances_q,2025-12-31,23284000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=IREN,2026-12-28T14:56:09+00:00,T2
-fmp_iren_advances_q,2026-03-31,73763000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=IREN,2026-12-28T14:56:09+00:00,T2
-fmp_iren_advances_q,2026-06-30,1722158000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=IREN,2026-12-28T14:56:09+00:00,T2
-fmp_iren_advances_q,2026-09-30,645000000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=IREN,2026-12-28T14:56:09+00:00,T2
+fmp_iren_advances_q,2025-09-30,22457000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=IREN,2026-12-28T17:57:20+00:00,T2
+fmp_iren_advances_q,2025-12-31,23284000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=IREN,2026-12-28T17:57:20+00:00,T2
+fmp_iren_advances_q,2026-03-31,73763000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=IREN,2026-12-28T17:57:20+00:00,T2
+fmp_iren_advances_q,2026-06-30,1722158000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=IREN,2026-12-28T17:57:20+00:00,T2
+fmp_iren_advances_q,2026-09-30,645000000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=IREN,2026-12-28T17:57:20+00:00,T2
