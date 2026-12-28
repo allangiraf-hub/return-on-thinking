@@ -1,8 +1,9 @@
 {
- "generated_at": "2026-12-28T11:47:31+00:00",
+ "generated_at": "2026-12-28T11:50:47+00:00",
  "financing_f1": [
   {
    "ticker": "MSFT",
+   "bucket": "hyperscaler",
    "capex_t4q_usd": 135921000000.0,
    "ocf_t4q_usd": 195878000000.0,
    "capex_share_of_ocf": 0.694,
@@ -10,6 +11,7 @@
   },
   {
    "ticker": "GOOGL",
+   "bucket": "hyperscaler",
    "capex_t4q_usd": 159804000000.0,
    "ocf_t4q_usd": 179551000000.0,
    "capex_share_of_ocf": 0.89,
@@ -17,6 +19,7 @@
   },
   {
    "ticker": "AMZN",
+   "bucket": "hyperscaler",
    "capex_t4q_usd": 215192000000.0,
    "ocf_t4q_usd": 168300000000.0,
    "capex_share_of_ocf": 1.279,
@@ -24,6 +27,7 @@
   },
   {
    "ticker": "META",
+   "bucket": "hyperscaler",
    "capex_t4q_usd": 104438000000.0,
    "ocf_t4q_usd": 133087000000.0,
    "capex_share_of_ocf": 0.785,
@@ -31,9 +35,42 @@
   },
   {
    "ticker": "ORCL",
+   "bucket": "hyperscaler",
    "capex_t4q_usd": 94452000000.0,
    "ocf_t4q_usd": 51281000000.0,
    "capex_share_of_ocf": 1.842,
+   "source_url": "https://data.sec.gov/"
+  },
+  {
+   "ticker": "CRWV",
+   "bucket": "neocloud",
+   "capex_t4q_usd": 27617761000.0,
+   "ocf_t4q_usd": 7196949000.0,
+   "capex_share_of_ocf": 3.837,
+   "source_url": "https://data.sec.gov/"
+  },
+  {
+   "ticker": "NBIS",
+   "bucket": "neocloud",
+   "capex_t4q_usd": 17486700000.0,
+   "ocf_t4q_usd": 5065400000.0,
+   "capex_share_of_ocf": 3.452,
+   "source_url": "https://data.sec.gov/"
+  },
+  {
+   "ticker": "APLD",
+   "bucket": "neocloud",
+   "capex_t4q_usd": 4690549000.0,
+   "ocf_t4q_usd": 235629000.0,
+   "capex_share_of_ocf": 19.907,
+   "source_url": "https://data.sec.gov/"
+  },
+  {
+   "ticker": "IREN",
+   "bucket": "neocloud",
+   "capex_t4q_usd": 8619255481.0,
+   "ocf_t4q_usd": 2487065000.0,
+   "capex_share_of_ocf": 3.466,
    "source_url": "https://data.sec.gov/"
   }
  ],

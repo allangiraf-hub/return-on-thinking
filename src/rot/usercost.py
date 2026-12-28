@@ -11,21 +11,13 @@ from __future__ import annotations
 import pandas as pd
 
 from .assumptions import load
-from .seriesio import read_series
+from .seriesio import flow_series, read_series
 from .universe import load_universe
 
 
 def _firm_capex_q(ticker: str, asof: pd.Timestamp | None = None) -> pd.Series | None:
-    t = ticker.lower()
-    for sid in (f"edgar_{t}_capex_q", f"fmp_{t}_capex_q"):
-        try:
-            s = read_series(sid).sort_values("date").set_index("date")["value"]
-            if asof is not None:
-                s = s[s.index <= asof]
-            return s
-        except FileNotFoundError:
-            continue
-    return None
+    df = flow_series(ticker, "capex", asof)
+    return None if df is None else df.set_index("date")["value"]
 
 
 def _perpetual_inventory(capex_q: pd.Series, delta_annual: float) -> float:
@@ -36,29 +28,18 @@ def _perpetual_inventory(capex_q: pd.Series, delta_annual: float) -> float:
     return k
 
 
-def _trailing4_sum(sid: str, asof: pd.Timestamp | None) -> float | None:
-    try:
-        df = read_series(sid).sort_values("date")
-    except FileNotFoundError:
-        return None
-    if asof is not None:
-        df = df[df["date"] <= asof]
-    df = df.tail(4)
-    return float(df["value"].sum()) if len(df) else None
-
-
 def _debt_weight(ticker: str, asof: pd.Timestamp | None) -> float:
-    """Debt-funded share of the build = trailing-4q debt issued / trailing-4q capex,
+    """Debt-funded share of the build = debt issued / capex over the same trailing year,
     clipped to [0,1]. The remainder (internal funds + new equity) carries the equity
-    required return. Sourced from filed cash-flow (ProceedsFromIssuanceOfLongTermDebt)."""
-    t = ticker.lower()
-    debt = _trailing4_sum(f"edgar_{t}_debt_issued_q", asof)
-    if debt is None:
-        debt = _trailing4_sum(f"fmp_{t}_debt_issued_q", asof)
-    cap = _trailing4_sum(f"edgar_{t}_capex_q", asof) or _trailing4_sum(f"fmp_{t}_capex_q", asof)
-    if not cap or debt is None:
+    required return. Sourced from filed cash-flow (ProceedsFromIssuanceOfLongTermDebt).
+    Quarters without an issue are absent from the series, so the window is set by dates:
+    the last four rows could reach back several years (v5.3)."""
+    cap, debt = flow_series(ticker, "capex", asof), flow_series(ticker, "debt_issued", asof)
+    if cap is None or cap.empty or debt is None:
         return 0.0
-    return max(0.0, min(1.0, debt / cap))
+    end = cap["date"].iloc[-1]
+    year = lambda d: float(d.loc[(d["date"] > end - pd.Timedelta(days=360)) & (d["date"] <= end), "value"].sum())
+    return max(0.0, min(1.0, year(debt) / year(cap))) if year(cap) else 0.0
 
 
 def user_cost(corner: str = "mid", tickers: list[str] | None = None,

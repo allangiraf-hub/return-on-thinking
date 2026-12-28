@@ -195,7 +195,7 @@ def cp_ecosystem_band(asof=None) -> dict:
     hosting, deduplicated) over the SAME K-holder user cost - the 'ecosystem total
     alongside' the K-holder Cp (value-coverage-framework S2). Revenue is the Exponential
     View triangulation figure (tier T2, an external model - calibration shown distinct
-    from the filed K-holder line), banded $110bn TTM (low) to $175bn run-rate (high).
+    from the filed K-holder line), banded from the trailing twelve months (low) to the run-rate (high).
     Live snapshot only: EV is a single point with no back-history, so this is deliberately
     NOT put on the trajectory. Returns {} if the ecosystem_total row is absent."""
     a = load()
@@ -220,10 +220,11 @@ def cp_ecosystem_band(asof=None) -> dict:
         "ecosystem_revenue_low_usd": lo, "ecosystem_revenue_high_usd": hi,
         "kholder_cp_mid": kh.get("cp_mid"),
         "wedge_mid": (out["mid"] - kh["cp_mid"]) if kh.get("cp_mid") is not None else None,
-        "source": "Exponential View, The State of the AI Economy (2026), deduplicated; tier T2",
+        "as_of": str(r.call_date),
+        "source": "Exponential View, deduplicated; tier T2",
         "note": "Ecosystem quasi-rents (full GenAI stack, deduplicated) over the K-holder user cost - "
                 "the ecosystem line the framework reports ALONGSIDE the K-holder Cp (S2). Revenue is an "
-                "external-model estimate (EV), banded 110bn TTM to 175bn run-rate, flagged distinct from "
+                "external-model estimate (EV), banded from trailing twelve months to run-rate, flagged distinct from "
                 "the filed K-holder line and NOT put on the trajectory. The wedge (ecosystem minus "
-                "K-holder) is the value captured above the capital-holders - the S5 competition read-out.",
+                "K-holder) is mostly scope: revenue earned outside the eight firms, or not yet disclosed by them.",
     }

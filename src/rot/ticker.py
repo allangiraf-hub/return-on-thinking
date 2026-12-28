@@ -12,32 +12,23 @@ import json
 import pandas as pd
 
 from .config import SITE_DATA
-from .seriesio import read_series
+from .seriesio import read_series, trailing_year
 from .universe import load_universe
-
-
-def _trailing4(sid: str) -> float | None:
-    try:
-        df = read_series(sid)
-    except FileNotFoundError:
-        return None
-    df = df.sort_values("date").tail(4)
-    return float(df["value"].sum()) if len(df) == 4 else None
 
 
 def build() -> dict:
     uni = load_universe()
     financing = []
-    for _, firm in uni[uni.bucket == "hyperscaler"].iterrows():
-        t = firm.ticker.lower()
-        capex, ocf = _trailing4(f"edgar_{t}_capex_q"), _trailing4(f"edgar_{t}_ocf_q")
-        if capex and ocf:
+    for _, firm in uni[uni.bucket.isin(["hyperscaler", "neocloud"])].iterrows():
+        capex, ocf = trailing_year(firm.ticker, "capex"), trailing_year(firm.ticker, "ocf")
+        if capex and ocf is not None:
             financing.append(
                 {
                     "ticker": firm.ticker,
+                    "bucket": firm.bucket,
                     "capex_t4q_usd": capex,
                     "ocf_t4q_usd": ocf,
-                    "capex_share_of_ocf": round(capex / ocf, 3),
+                    "capex_share_of_ocf": round(capex / ocf, 3) if ocf > 0 else None,
                     "source_url": "https://data.sec.gov/",
                 }
             )

@@ -28,17 +28,19 @@
 </header>
 <main id="main">
 <div class="text">
-<p>The question is not how much is borrowed, but where the borrowing sits. The centre, the largest cloud companies, funds itself from cash flow. Fragility gathers at the edge, among the young cloud companies known as neoclouds. In every past crisis the financing was the part that moved fast.</p>
+<p>The question is not how much is borrowed, but where the borrowing sits. At the centre, among the largest cloud companies, most still pay from their own cash flow, but not all of them. Fragility gathers at the edge, among the young cloud companies known as neoclouds. In every past crisis the financing was the part that moved fast.</p>
 <p class="small" id="meta">Loading the latest numbers.</p>
 <noscript><p class="small">The numbers and charts on this page are drawn from the published data by a script, which your browser has turned off. The same data is in the <a href="https://github.com/allangiraf-hub/return-on-thinking/tree/main/docs/data">repository</a>.</p></noscript>
 
 <section><h2>The index</h2><p class="num" id="f">&nbsp;</p>
 <div id="fbar"></div>
 <p id="fn" style="margin-top:1.5rem"></p></section>
+<section><h2>How to read a fall</h2>
+<p>The index measures how much of the build leans on outside money, not how close a crash is. It can fall for a bad reason. If lenders withdraw and companies are forced to cut back, the shortfall shrinks and the index drops. Money that customers pay in advance also counts as cash flow, and lowers it. Read it beside the spending in the table below.</p></section>
 <section><h2>Firm by firm</h2>
 <p>Capital spending over the past year, divided by operating cash flow. Above 100%, the build takes more than the whole company generates.</p>
 <div class="table-wrap table-wrap--text" tabindex="0" role="region" aria-label="Capital spending against cash flow by company"><table id="f1"><thead><tr><th scope="col">Company</th><th scope="col" class="n">Capital spending</th><th scope="col" class="n">Cash flow</th><th scope="col" class="n">Ratio</th></tr></thead><tbody></tbody></table></div>
-<p class="small">Trailing four quarters. Source: SEC EDGAR XBRL.</p></section>
+<p class="small">Trailing four quarters. The five largest cloud companies come first, then the neoclouds. Sources: SEC EDGAR XBRL; Financial Modeling Prep for Nebius and for IREN’s capital spending.</p></section>
 <section><h2>The deal ledger</h2>
 <p>Every externally financed arrangement: one row, one primary document. Deals reported only in the press are left out until a primary source is found; their absence is itself a finding.</p>
 <details id="deals"><summary id="dealsum">The deals</summary>
@@ -61,9 +63,10 @@ Promise.all([load('dials'), load('ticker'), load('detail')]).then(([d, t, x]) =>
   byId('meta').textContent = 'Assembled ' + day(d.generated_at) + ', for ' + quarter(d.quarter) + '. Methodology ' + (d.methodology_version || 'v5') + '.';
   byId('f').textContent = pct(f.F) + ', ' + stage(f.stage);
   scale('fbar', f.F);
-  byId('fn').textContent = 'The largest cloud companies rely on outside money for ' + pct(c.centre_external_share) + ' of their build, the neoclouds for ' + pct(c.edge_external_share) + '. Off-balance-sheet borrowing in the ledger adds up to ' + pct(c.off_balance_ledger_intensity) + ' of AI capital spending, counting what has been drawn. The index takes the largest of these and adds ' + Math.round(c.circularity_bonus_applied * 100) + ' points for ' + c.circularity_flags + ' open circular deals. The ledger holds ' + bn(c.ledger_debt_like_usd) + ' of drawn debt-like finance; ' + bn(c.ledger_off_balance_debt_usd) + ' drawn off the balance sheet, out of ' + bn(c.ledger_off_balance_committed_usd) + ' committed; and ' + bn(c.ledger_equity_usd) + ' of circular equity. The drawn amounts are coarse estimates.';
-  byId('f1').tBodies[0].innerHTML = (t.financing_f1 || []).sort((a, b) => b.capex_share_of_ocf - a.capex_share_of_ocf)
-    .map(r => '<tr><td>' + esc(NAMES[r.ticker] || r.ticker) + '</td><td class="n">' + bn(r.capex_t4q_usd) + '</td><td class="n">' + bn(r.ocf_t4q_usd) + '</td><td class="n">' + Math.round(100 * r.capex_share_of_ocf).toLocaleString('en-GB') + '%</td></tr>').join('');
+  byId('fn').textContent = 'The largest cloud companies cannot pay for ' + pct(c.centre_external_share) + ' of their build from their own cash flow, the neoclouds for ' + pct(c.edge_external_share) + '. Each company’s shortfall is counted; one company’s surplus does not hide another’s. Off-balance-sheet borrowing in the ledger adds up to ' + pct(c.off_balance_ledger_intensity) + ' of AI capital spending, counting what has been drawn. The index takes the largest of these and adds ' + Math.round(c.circularity_bonus_applied * 100) + ' points for ' + c.circularity_flags + ' open circular deals. The ledger holds ' + bn(c.ledger_debt_like_usd) + ' of drawn debt-like finance; ' + bn(c.ledger_off_balance_debt_usd) + ' drawn off the balance sheet, out of ' + bn(c.ledger_off_balance_committed_usd) + ' committed; and ' + bn(c.ledger_equity_usd) + ' of circular equity. The drawn amounts are coarse estimates.';
+  const bn1 = v => Math.abs(v) < 1e10 ? (v < 0 ? '−' : '') + '$' + (Math.abs(v) / 1e9).toFixed(1) + 'bn' : bn(v);
+  byId('f1').tBodies[0].innerHTML = (t.financing_f1 || []).sort((a, b) => (a.bucket > b.bucket) - (a.bucket < b.bucket) || (b.capex_share_of_ocf ?? Infinity) - (a.capex_share_of_ocf ?? Infinity))
+    .map(r => '<tr><td>' + esc(NAMES[r.ticker] || r.ticker) + '</td><td class="n">' + bn1(r.capex_t4q_usd) + '</td><td class="n">' + bn1(r.ocf_t4q_usd) + '</td><td class="n">' + (r.capex_share_of_ocf == null ? 'no cash flow' : Math.round(100 * r.capex_share_of_ocf).toLocaleString('en-GB') + '%') + '</td></tr>').join('');
   const L = (x.ledger || []).slice().sort((a, b) => b.announced_date < a.announced_date ? -1 : 1);
   const money = v => v < 1e9 ? '$' + Math.round(v / 1e6) + 'm' : '$' + (v / 1e9).toFixed(1) + 'bn';
   byId('dealsum').textContent = 'All ' + L.length + ' deals, newest first';

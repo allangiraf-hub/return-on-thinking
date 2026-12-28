@@ -73,7 +73,7 @@ Promise.all([load('dials'), load('map'), load('trajectory').catch(() => null)]).
   const social = h10 >= 1 ? 'The value to the world is larger still: ' + times(h10) + ' of the cost over ten years.'
     : h30 >= 1 ? 'Counting the value to the world, it covers the cost only over a longer horizon: ' + times(h10) + ' at ten years, ' + times(h30) + ' at thirty.'
     : 'Counting the value to the world, it still falls short: ' + times(h10) + ' at ten years, ' + times(h30) + ' at thirty.';
-  put('reading', 'In ' + q + ', earnings cover about ' + Math.round(cp.cp_mid * 100) + '% of the capital cost. ' + social + ' Financing is ' + stage(f.stage) + ' overall, at ' + pct(f.F) + ', with the strain at the edge, among the young cloud companies, not at the centre. Whether the dot travels up and to the right, as past booms did, or stalls, is the open question.');
+  put('reading', 'In ' + q + ', earnings cover about ' + Math.round(cp.cp_mid * 100) + '% of the capital cost. ' + social + ' Financing is ' + stage(f.stage) + ' overall, at ' + pct(f.F) + ', with most of the strain at the edge, among the young cloud companies. Whether the dot travels up and to the right, as past booms did, or stalls, is the open question.');
   bars('flow', [
     { label: 'What the capital costs', value: fl.capital_cost_usd, text: bn(fl.capital_cost_usd) + ' a year', colour: GREY },
     { label: 'What it earns its owners', value: fl.private_earnings_flow_usd, text: bn(fl.private_earnings_flow_usd) + ' a year', colour: ORANGE },

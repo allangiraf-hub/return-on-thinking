@@ -9,6 +9,30 @@ import pandas as pd
 from potindicators import edgar as pe
 
 
+def signed_quarters(raw: pd.DataFrame) -> pd.DataFrame:
+    """Quarterly values from year-to-date filings, KEEPING negative quarters.
+
+    potindicators.quarterly_values drops usd <= 0, which is right for capex and silently deletes
+    every quarter of cash burn from operating cash flow. A difference that spans more than one
+    quarter (an annual figure with no quarterly filings behind it) is not a quarter and is left out.
+    """
+    if raw.empty:
+        return raw
+    d = raw[raw["form"].isin(["10-K", "10-Q"])].copy()
+    d = d[(d["end"] - d["start"]).dt.days < 400]
+    d = d.sort_values("filed").drop_duplicates(["start", "end"], keep="last")
+    rows = []
+    for start, grp in d.groupby("start"):
+        prev, prev_end = 0.0, start
+        for _, r in grp.sort_values("end").iterrows():
+            if (r["end"] - prev_end).days <= 100:
+                rows.append({"period_end": r["end"], "usd": r["val"] - prev, "filed": r["filed"]})
+            prev, prev_end = r["val"], r["end"]
+    if not rows:
+        return pd.DataFrame()
+    return pd.DataFrame(rows).sort_values("filed").drop_duplicates("period_end", keep="last").sort_values("period_end")
+
+
 def _quarters(raw: pd.DataFrame) -> pd.DataFrame:
     """Defensive wrapper: quarterly_values raises on frames that yield no
     quarters (young filers, sparse tags); treat that as 'no data'."""
@@ -32,7 +56,7 @@ def run() -> list[str]:
             raw = pe.concept_with_fallback(int(firm.cik), tags)
             if raw.empty:
                 continue
-            q = _quarters(raw)
+            q = signed_quarters(raw) if concept == "ocf" else _quarters(raw)
             if q.empty:
                 continue
             df = pd.DataFrame(

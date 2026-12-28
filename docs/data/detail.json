@@ -3770,6 +3770,22 @@
    "notes": "Q3-2026 shareholder letter (SEC 6-K Ex. 99.2, 0001104659-26-126008). LOW = recurring basis used by the dial: (Nebius AI cloud revenue $973.8m - ~$325m the letter calls non-recurring asset-light revenue) x 4. HIGH = the stated headline, one month x 12; recurring Q3 revenue averages ~$216m a month against ~$533m implied for September, so the headline very probably annualises part of the one-off (our inference; the letter does not say which month booked it). Nebius retires the ARR metric after its February 2027 update.",
    "entered_by": "claude+allan",
    "pr_number": null
+  },
+  {
+   "ticker": "EV",
+   "entity": "Exponential View (ecosystem)",
+   "year": 2026,
+   "quarter": 4,
+   "call_date": "2026-12-07",
+   "metric": "ecosystem_total",
+   "value_usd_low": 212000000000.0,
+   "value_usd_high": 372000000000.0,
+   "basis": "triangulation",
+   "sentence": "Exponential View, AI Investment Brief, 7 Dec 2026: deduplicated AI revenue of $212bn over the trailing twelve months and $372bn annualised in November.",
+   "tier": "T2",
+   "notes": "EXTERNAL TRIANGULATION ONLY - supersedes the 25 Jun 2026 row; free part of a paywalled series (https://www.investmentbrief.ai/p/ai-investment-brief-monday-12); same publisher and definition as before. NOT summed into Cp.",
+   "entered_by": "claude+allan",
+   "pr_number": null
   }
  ],
  "ledger": [

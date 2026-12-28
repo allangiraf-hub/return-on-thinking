@@ -68,7 +68,7 @@ Promise.all([load('dials'), load('detail')]).then(([d, x]) => {
   if (eco && eco.cp_eco_mid != null) {
     byId('ecopanel').hidden = false;
     byId('cpeco').textContent = times(eco.cp_eco_mid) + ', between ' + times(eco.cp_eco_low) + ' and ' + times(eco.cp_eco_high);
-    byId('econ').textContent = 'This counts what the whole AI industry earns (applications, models and hosting, without double counting) over the same capital cost. Revenue is $' + (eco.ecosystem_revenue_low_usd / 1e9).toFixed(0) + '–' + (eco.ecosystem_revenue_high_usd / 1e9).toFixed(0) + 'bn, an outside estimate by Exponential View (tier T2), not a filed number. The gap of ' + eco.wedge_mid.toFixed(2) + ' is value captured by the application makers and AI labs rather than the owners of the capital.';
+    byId('econ').textContent = 'This counts what the whole AI industry earns (applications, models and hosting, without double counting) over the same capital cost. Revenue is $' + (eco.ecosystem_revenue_low_usd / 1e9).toFixed(0) + '–' + (eco.ecosystem_revenue_high_usd / 1e9).toFixed(0) + 'bn, from the past twelve months to the current annual rate: an outside estimate by Exponential View (' + day(eco.as_of) + ', tier T2), not a filed number. The gap of ' + eco.wedge_mid.toFixed(2) + ' is mostly a difference in scope: revenue earned outside the eight companies counted above, or not yet disclosed by them.';
   }
   const big = v => '$' + (v / 1e9).toFixed(v < 1e10 ? 1 : 0) + 'bn';
   byId('rev').tBodies[0].innerHTML = x.ai_revenue.filter(r => r.basis === 'realized' && r.metric === 'ai_arr').sort((a, b) => a.entity === b.entity ? (b.call_date < a.call_date ? -1 : 1) : a.entity < b.entity ? -1 : 1)

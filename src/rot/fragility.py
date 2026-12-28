@@ -19,7 +19,7 @@ import pandas as pd
 
 from .assumptions import load
 from .config import CURATED
-from .seriesio import read_series
+from .seriesio import trailing_year
 from .universe import load_universe
 
 STAGE_COLOR = {"hedge": "#1D9E75", "speculative": "#BA7517", "ponzi": "#E24B4A"}
@@ -30,29 +30,17 @@ _DRAWN_DEFAULT = {"abs": 1.0, "convertible_notes": 1.0, "private_credit": 0.7, "
                   "lease": 0.5, "vendor": 0.5, "equity": 1.0, "equity_loop": 1.0}
 
 
-def _t4(sid: str, asof=None) -> float | None:
-    try:
-        df = read_series(sid).sort_values("date")
-    except FileNotFoundError:
-        return None
-    if asof is not None:
-        df = df[df["date"] <= pd.Timestamp(asof)]
-    df = df.tail(4)
-    return float(df["value"].sum()) if len(df) == 4 else None
-
-
 def _ext_share(tickers: list[str], asof=None) -> float | None:
-    cap = ocf = 0.0
-    n = 0
+    """Share of the group's capex its own members cannot fund: each firm's shortfall counts and
+    one firm's surplus does not offset another's (v5.3; netted before, which read 0% at the
+    centre while Amazon and Oracle were short by about $90bn)."""
+    cap = short = 0.0
     for t in tickers:
-        tl = t.lower()
-        c = _t4(f"edgar_{tl}_capex_q", asof) or _t4(f"fmp_{tl}_capex_q", asof)
-        o = _t4(f"edgar_{tl}_ocf_q", asof) or _t4(f"fmp_{tl}_ocf_q", asof)
-        if c and o:
+        c, o = trailing_year(t, "capex", asof), trailing_year(t, "ocf", asof)
+        if c and o is not None:
             cap += c
-            ocf += o
-            n += 1
-    return max(0.0, (cap - ocf) / cap) if cap and n else None
+            short += min(c, max(0.0, c - o))
+    return short / cap if cap else None
 
 
 def _ai_capex_ttm(asof=None) -> float:
@@ -65,7 +53,7 @@ def _ai_capex_ttm(asof=None) -> float:
         bucket = uni.loc[tk, "bucket"]
         if bucket not in ("hyperscaler", "neocloud"):
             continue
-        c = _t4(f"edgar_{tk.lower()}_capex_q", asof) or _t4(f"fmp_{tk.lower()}_capex_q", asof)
+        c = trailing_year(tk, "capex", asof)
         if c:
             tot += c * a["ai_capex_share"][bucket]["mid"]
     return tot

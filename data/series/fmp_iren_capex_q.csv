@@ -1,0 +1,17 @@
+series_id,date,value,unit,source_url,retrieved_at,tier
+fmp_iren_capex_q,2022-12-31,32328000,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:50:45+00:00,T2
+fmp_iren_capex_q,2023-03-31,28964000,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:50:45+00:00,T2
+fmp_iren_capex_q,2023-06-30,22444000,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:50:45+00:00,T2
+fmp_iren_capex_q,2023-09-30,32007500,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:50:45+00:00,T2
+fmp_iren_capex_q,2023-12-31,46198000,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:50:45+00:00,T2
+fmp_iren_capex_q,2024-03-31,119287000,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:50:45+00:00,T2
+fmp_iren_capex_q,2024-06-30,296607000,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:50:45+00:00,T2
+fmp_iren_capex_q,2024-09-30,383388999,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:50:45+00:00,T2
+fmp_iren_capex_q,2024-12-31,187562000,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:50:45+00:00,T2
+fmp_iren_capex_q,2025-03-31,443804000,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:50:45+00:00,T2
+fmp_iren_capex_q,2025-06-30,242652924,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:50:45+00:00,T2
+fmp_iren_capex_q,2025-09-30,280611000,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:50:45+00:00,T2
+fmp_iren_capex_q,2025-12-31,836855000,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:50:45+00:00,T2
+fmp_iren_capex_q,2026-03-31,980200481,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:50:45+00:00,T2
+fmp_iren_capex_q,2026-06-30,1978200000,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:50:45+00:00,T2
+fmp_iren_capex_q,2026-09-30,4824000000,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:50:45+00:00,T2

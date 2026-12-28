@@ -159,3 +159,4 @@ td { font-variant-numeric: tabular-nums; }
   .text { font-size: 11pt; line-height: 1.5; padding-top: 0; }
 }
 .text--flush { padding-top: 0; }
+@media (max-width: 37.5rem) { #f1 { min-width: 0; } #f1 th, #f1 td { padding-right: .75rem; } #f1 th:last-child, #f1 td:last-child { padding-right: 0; } }

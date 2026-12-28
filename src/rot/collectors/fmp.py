@@ -84,6 +84,13 @@ def append_hits(rows: list[dict]) -> int:
     return len(new)
 
 
+def _signed(concept: str, v) -> float:
+    """Capex arrives negative and is stored positive; cash flow keeps its sign (abs() used to turn
+    Nebius's cash burn into cash earned); net repayment of debt is not an issue of debt."""
+    v = float(v or 0)
+    return abs(v) if concept == "capex" else v if concept == "ocf" else max(0.0, v)
+
+
 def run() -> list[str]:
     """Weekly mode: scan only the latest transcript per ticker; pull NBIS statements."""
     written = []
@@ -95,7 +102,7 @@ def run() -> list[str]:
         if dates:
             y, q = sorted(dates)[-1]
             append_hits(scan_transcript(firm.ticker, y, q))
-    for ticker in FOREIGN_FILERS:
+    for ticker in sorted(FOREIGN_FILERS | {"IREN"}):   # IREN: capex only, see seriesio.VENDOR_FIRST
         try:
             rows = _get("cash-flow-statement", symbol=ticker, period="quarter", limit=40)
         except requests.HTTPError:
@@ -107,16 +114,19 @@ def run() -> list[str]:
             rows = r.json()
         for concept, field in [("capex", "capitalExpenditure"), ("ocf", "operatingCashFlow"),
                                ("debt_issued", "netDebtIssuance")]:
+            if ticker not in FOREIGN_FILERS and concept != "capex":
+                continue
             df = pd.DataFrame(
                 {
                     "date": [r["date"] for r in rows],
-                    "value": [abs(r.get(field) or 0) for r in rows],
+                    "value": [_signed(concept, r.get(field)) for r in rows],
                     "unit": "USD",
                     "source_url": f"{BASE}/cash-flow-statement?symbol={ticker}",
                     "tier": "T2",
                 }
             )
-            df = df[df["value"] > 0]
+            # an operating cash flow of exactly zero is the vendor's blank for an unfiled quarter
+            df = df[df["value"] != 0] if concept == "ocf" else df[df["value"] > 0]
             if not df.empty:
                 sid = f"fmp_{ticker.lower()}_{concept}_q"
                 write_series(sid, df)
