@@ -47,10 +47,17 @@
 <section><h2>Customers who pay in advance</h2>
 <p id="adv"></p>
 <p>This money can go back. Oracle says about $13.3bn of its prepayments will be refunded, because of steps it took after new US rules in November 2026 (<a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm">quarterly report</a>).</p></section>
+<section><h2>Suppliers who finance their customers</h2>
+<p id="supn"></p>
+<div class="table-wrap table-wrap--text" tabindex="0" role="region" aria-label="What suppliers put behind their customers"><table id="sup"><thead><tr><th scope="col">Supplier</th><th scope="col" class="n">Paid in 2026</th><th scope="col" class="n">Promised</th><th scope="col" class="n">Guaranteed</th></tr></thead><tbody></tbody></table></div>
+<p id="supg"></p>
+<details><summary>Every item and its source</summary>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Supplier support, item by item"><table id="supd"><thead><tr><th scope="col">Supplier</th><th scope="col">For</th><th scope="col" class="n">Amount</th><th scope="col">What it is</th></tr></thead><tbody></tbody></table></div></details>
+<p class="small">From the suppliers’ latest reports and Anthropic’s prospectus. Do not add the columns: cash paid is gone, a promise may never be drawn, and a guarantee costs nothing unless the customer defaults. Nvidia’s cash includes stakes in companies that are not its customers. This site is built with Claude, which is made by Anthropic, one of the two laboratories.</p></section>
 <section><h2>What it leaves out</h2>
-<p>The gap shows the need for outside money, not how close a crash is. All capital spending counts, including Amazon’s warehouses. Leases, dividends and share buybacks do not. <span id="cushion"></span></p></section>
+<p>The gap shows the need for outside money, not how close a crash is. All capital spending counts, including Amazon’s warehouses. Leases, dividends, share buybacks and stakes in customers do not. Amazon alone paid $60bn into OpenAI and Anthropic in the first nine months of 2026, on top of its capital spending. <span id="cushion"></span></p></section>
 <section><h2>The deal ledger</h2>
-<p>Every externally financed arrangement: one row, one primary document. Deals reported only in the press are left out until a primary source is found; their absence is itself a finding. We give no totals for now: some rows are bank loans backed by a supplier’s guarantee, and some are whole funding rounds in which a supplier took only a part. They are being sorted.</p>
+<p>Every externally financed arrangement: one row, one primary document. Deals reported only in the press are left out until a primary source is found; their absence is itself a finding. We take no totals from this list. It shows whole funding rounds and bank loans, not each supplier’s own part; the supplier table above does that.</p>
 <details id="deals"><summary id="dealsum">The deals</summary>
 <div class="table-wrap" tabindex="0" role="region" aria-label="The deal ledger"><table id="ledger"><thead><tr><th scope="col">Deal</th><th scope="col" class="n">Amount</th><th scope="col">Type</th><th scope="col">Where</th><th scope="col">Announced</th></tr></thead><tbody></tbody></table></div>
 <p class="small">F3 is credit-like finance to the owners of computing. F4 is vendor or circular capital; “circular” marks money that comes back to the party that provided it. Each deal links to its primary document.</p></details></section>
@@ -89,6 +96,13 @@ Promise.all([load('dials'), load('trajectory'), load('detail')]).then(([d, tj, x
   const adv = g.firms.filter(f => f.advances_usd > 1e9).sort((p, q) => q.advances_usd - p.advances_usd);
   byId('adv').textContent = 'Money received before the service is delivered counts in operating cash flow, but it is a form of finance. Over the past year these balances rose by ' + list(adv.map(f => bn1(f.advances_usd) + ' at ' + name(f))) + '. Part of that is ordinary: Microsoft’s customers have long paid for software a year ahead. We take all of it out.';
   byId('cushion').textContent = 'The five large companies hold ' + bn(a.cash_usd) + ' in cash and owe ' + bn(a.debt_usd) + ', leases included; the four young ones hold ' + bn(b.cash_usd) + ' and owe ' + bn(b.debt_usd) + '.';
+  const s = d.supplier_support, T = s.total, two = s.to_two_labs, z = v => v ? bn1(v) : 'none';
+  byId('supn').textContent = 'The companies that sell chips and computing also finance the customers who buy them. In 2026 they paid up to ' + bn(T.paid) + ' for shares, promised a further ' + bn(T.promised) + ' in shares and loans, and guaranteed customers’ rents, leases and debts up to ' + bn(T.guaranteed) + '.';
+  byId('supg').textContent = 'Of the guarantees, ' + bn(s.guaranteed_in_force_usd) + ' was in force or signed with landlords at the latest reports; the rest starts as sites and machines are delivered. At least ' + bn(two.guaranteed) + ' covers what OpenAI and Anthropic owe, and the two received at least ' + bn(two.paid) + ' of the cash. If one of them stopped paying, part of the loss would travel back to its suppliers.';
+  byId('sup').tBodies[0].innerHTML = s.suppliers.slice().sort((p, q) => (q.paid + q.promised + q.guaranteed) - (p.paid + p.promised + p.guaranteed))
+    .map(r => '<tr><td>' + esc(r.supplier) + '</td><td class="n">' + z(r.paid) + '</td><td class="n">' + z(r.promised) + '</td><td class="n">' + z(r.guaranteed) + '</td></tr>').join('');
+  const kind = { equity_paid: 'Shares bought', equity_promised: 'Shares promised', loan_promised: 'Loan promised', guarantee: 'Guarantee' };
+  byId('supd').tBodies[0].innerHTML = s.rows.map(r => '<tr><td>' + esc(r.supplier) + '</td><td>' + esc(r.beneficiary) + '</td><td class="n">' + bn1(r.amount_usd) + '</td><td><a href="' + esc(r.source_url) + '">' + kind[r.kind] + '</a>. ' + esc(r.note) + '.</td></tr>').join('');
   const L = (x.ledger || []).slice().sort((a, b) => b.announced_date < a.announced_date ? -1 : 1);
   const money = v => v < 1e9 ? '$' + Math.round(v / 1e6) + 'm' : '$' + (v / 1e9).toFixed(1) + 'bn';
   byId('dealsum').textContent = 'All ' + L.length + ' deals, newest first';

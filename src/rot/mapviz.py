@@ -24,6 +24,7 @@ from .assumptions import load
 from .dials import cp_band, cs_band, cp_ecosystem_band
 from .fragility import fragility
 from .gap import funding_gap
+from .supplier import support
 from .ticker import build as build_ticker  # reuse F1 etc.
 
 MAP_FILE = SITE_DATA / "map.json"
@@ -32,7 +33,7 @@ TRAJ_FILE = SITE_DATA / "trajectory.json"
 # Single source of truth for the version string the site prints (v5.2 audit:
 # this was hard-coded to "v5" here while the methodology page and the working
 # paper had moved to v5.2).
-METHODOLOGY_VERSION = "v6"
+METHODOLOGY_VERSION = "v6.1"
 
 
 def _trail_from_trajectory(n: int, q: str, point: dict) -> list:
@@ -93,6 +94,7 @@ def assemble() -> dict:
         "earnings_cp_ecosystem": cp_ecosystem_band(),
         "benefit_cs": cs,
         "funding_gap": funding_gap(),
+        "supplier_support": support(),
         "fragility_f": {**frag, "superseded": "Replaced on the site by funding_gap in v6 (2026-12-28); kept here for two quarters."},
         "flows": flows,
         "methodology_version": METHODOLOGY_VERSION,

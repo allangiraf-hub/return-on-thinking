@@ -280,6 +280,311 @@
   ],
   "note": "Capital spending beyond own cash (operating cash flow less the rise in customers' advance payments), summed over the firms that fall short, trailing four quarters. The need for outside money, not a probability of a crash."
  },
+ "supplier_support": {
+  "total": {
+   "paid": 165100000000.0,
+   "promised": 107800000000.0,
+   "guaranteed": 274200000000.0
+  },
+  "to_two_labs": {
+   "paid": 106000000000.0,
+   "promised": 69500000000.0,
+   "guaranteed": 177000000000.0
+  },
+  "guaranteed_in_force_usd": 71000000000.0,
+  "suppliers": [
+   {
+    "supplier": "AMD",
+    "paid": 3500000000.0,
+    "promised": 2600000000.0,
+    "guaranteed": 8500000000.0
+   },
+   {
+    "supplier": "Alphabet",
+    "paid": 30000000000.0,
+    "promised": 10000000000.0,
+    "guaranteed": 75700000000.0
+   },
+   {
+    "supplier": "Amazon",
+    "paid": 60000000000.0,
+    "promised": 15000000000.0,
+    "guaranteed": 0.0
+   },
+   {
+    "supplier": "Broadcom",
+    "paid": 1000000000.0,
+    "promised": 59200000000.0,
+    "guaranteed": 72000000000.0
+   },
+   {
+    "supplier": "Micron",
+    "paid": 1000000000.0,
+    "promised": 0.0,
+    "guaranteed": 0.0
+   },
+   {
+    "supplier": "Microsoft",
+    "paid": 1000000000.0,
+    "promised": 1000000000.0,
+    "guaranteed": 0.0
+   },
+   {
+    "supplier": "Nvidia",
+    "paid": 68100000000.0,
+    "promised": 20000000000.0,
+    "guaranteed": 118000000000.0
+   },
+   {
+    "supplier": "TSMC",
+    "paid": 500000000.0,
+    "promised": 0.0,
+    "guaranteed": 0.0
+   }
+  ],
+  "rows": [
+   {
+    "supplier": "Nvidia",
+    "kind": "equity_paid",
+    "beneficiary": "Several",
+    "amount_usd": 58100000000,
+    "in_force_usd": null,
+    "as_of": "2026-10-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "note": "Purchases of equity securities, nine months from 26 January 2026 (cash flow statement). Includes stakes in companies that are not customers"
+   },
+   {
+    "supplier": "Nvidia",
+    "kind": "equity_paid",
+    "beneficiary": "Anthropic",
+    "amount_usd": 10000000000,
+    "in_force_usd": null,
+    "as_of": "2026-11-20",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "note": "Private placement at the IPO"
+   },
+   {
+    "supplier": "Nvidia",
+    "kind": "equity_promised",
+    "beneficiary": "Several",
+    "amount_usd": 20000000000,
+    "in_force_usd": null,
+    "as_of": "2026-10-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "note": "Equity investment commitments, subject to contingencies; may include the Anthropic purchase of November"
+   },
+   {
+    "supplier": "Nvidia",
+    "kind": "guarantee",
+    "beneficiary": "OpenAI",
+    "amount_usd": 105000000000,
+    "in_force_usd": 0.0,
+    "as_of": "2026-10-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "note": "SB Energy leases, Ohio. A cap; each guarantee starts with its lease, the first scheduled for fiscal 2029"
+   },
+   {
+    "supplier": "Nvidia",
+    "kind": "guarantee",
+    "beneficiary": "Several",
+    "amount_usd": 13000000000,
+    "in_force_usd": 13000000000.0,
+    "as_of": "2026-10-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "note": "Neocloud leases 3.5 and power and GPU systems 9.5"
+   },
+   {
+    "supplier": "Amazon",
+    "kind": "equity_paid",
+    "beneficiary": "OpenAI",
+    "amount_usd": 50000000000,
+    "in_force_usd": null,
+    "as_of": "2026-09-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+    "note": "Series C preferred: 15.0 in Q1, 13.7 in Q2, 21.3 in Q3 2026"
+   },
+   {
+    "supplier": "Amazon",
+    "kind": "equity_paid",
+    "beneficiary": "Anthropic",
+    "amount_usd": 10000000000,
+    "in_force_usd": null,
+    "as_of": "2026-09-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+    "note": "Series G 5.0 and Series H 5.0, both Q2 2026"
+   },
+   {
+    "supplier": "Amazon",
+    "kind": "equity_promised",
+    "beneficiary": "Anthropic",
+    "amount_usd": 15000000000,
+    "in_force_usd": null,
+    "as_of": "2026-09-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+    "note": "Facility released as Amazon delivers computing capacity"
+   },
+   {
+    "supplier": "Alphabet",
+    "kind": "equity_paid",
+    "beneficiary": "Anthropic",
+    "amount_usd": 30000000000,
+    "in_force_usd": null,
+    "as_of": "2026-11-20",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "note": "Series G-2 10.0, a further 10.0 that cut the facility from 30.0 to 20.0, and 10.0 at the IPO"
+   },
+   {
+    "supplier": "Alphabet",
+    "kind": "equity_promised",
+    "beneficiary": "Anthropic",
+    "amount_usd": 10000000000,
+    "in_force_usd": null,
+    "as_of": "2026-11-20",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "note": "What is left of the facility after the IPO purchase; tied to milestones through 2030"
+   },
+   {
+    "supplier": "Alphabet",
+    "kind": "guarantee",
+    "beneficiary": "Several",
+    "amount_usd": 75700000000,
+    "in_force_usd": 48000000000.0,
+    "as_of": "2026-09-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+    "note": "Data-centre lease and energy backstops: 48.0 signed with data-centre providers, 27.7 to be put in place, of which 10.0 for the Crux AI venture. Excludes 22.8 of other guarantees, mostly for its own power supply"
+   },
+   {
+    "supplier": "Broadcom",
+    "kind": "equity_paid",
+    "beneficiary": "Anthropic",
+    "amount_usd": 1000000000,
+    "in_force_usd": null,
+    "as_of": "2026-11-20",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "note": "Private placement at the IPO"
+   },
+   {
+    "supplier": "Broadcom",
+    "kind": "loan_promised",
+    "beneficiary": "Oracle",
+    "amount_usd": 15700000000,
+    "in_force_usd": null,
+    "as_of": "2026-11-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000094/avgo-20261101.htm",
+    "note": "Broadcom does not name the customer. Oracle reports a supplier loan of the same size, last draw date and term"
+   },
+   {
+    "supplier": "Broadcom",
+    "kind": "loan_promised",
+    "beneficiary": "Anthropic lease vehicle",
+    "amount_usd": 1500000000,
+    "in_force_usd": null,
+    "as_of": "2026-11-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000094/avgo-20261101.htm",
+    "note": "Loan facility to the October 2026 leasing entity"
+   },
+   {
+    "supplier": "Broadcom",
+    "kind": "loan_promised",
+    "beneficiary": "Anthropic",
+    "amount_usd": 42000000000,
+    "in_force_usd": null,
+    "as_of": "2026-11-20",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "note": "Convertible notes Anthropic may issue to Broadcom, or a partner, only to pay its chip leases"
+   },
+   {
+    "supplier": "Broadcom",
+    "kind": "guarantee",
+    "beneficiary": "Anthropic",
+    "amount_usd": 72000000000,
+    "in_force_usd": 1500000000.0,
+    "as_of": "2026-11-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000094/avgo-20261101.htm",
+    "note": "Residual value guarantees capped at 43 (October 2026) and 29 (June 2026). Broadcom does not name the lessee; its June and October releases do. Excludes up to 5.5 on interest rate swaps"
+   },
+   {
+    "supplier": "AMD",
+    "kind": "equity_paid",
+    "beneficiary": "Anthropic",
+    "amount_usd": 2500000000,
+    "in_force_usd": null,
+    "as_of": "2026-11-20",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "note": "Private placement at the IPO"
+   },
+   {
+    "supplier": "AMD",
+    "kind": "equity_paid",
+    "beneficiary": "Meta",
+    "amount_usd": 1000000000,
+    "in_force_usd": null,
+    "as_of": "2026-11-03",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+    "note": "Equity offering of a public company, October 2026; named in the release of 27 October"
+   },
+   {
+    "supplier": "AMD",
+    "kind": "equity_promised",
+    "beneficiary": "Several",
+    "amount_usd": 2600000000,
+    "in_force_usd": null,
+    "as_of": "2026-11-20",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+    "note": "Commitments of up to 5.1 at 26 September less the 2.5 bought in November"
+   },
+   {
+    "supplier": "AMD",
+    "kind": "guarantee",
+    "beneficiary": "Several",
+    "amount_usd": 8500000000,
+    "in_force_usd": 8500000000.0,
+    "as_of": "2026-09-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+    "note": "Data-centre leases 7.7 and partner debt 0.75"
+   },
+   {
+    "supplier": "Microsoft",
+    "kind": "equity_paid",
+    "beneficiary": "Anthropic",
+    "amount_usd": 1000000000,
+    "in_force_usd": null,
+    "as_of": "2026-11-20",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "note": "Private placement at the IPO. Its part of the February round is not disclosed"
+   },
+   {
+    "supplier": "Microsoft",
+    "kind": "equity_promised",
+    "beneficiary": "OpenAI",
+    "amount_usd": 1000000000,
+    "in_force_usd": null,
+    "as_of": "2026-09-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+    "note": "Commitment of 13.0, of which 12.0 funded, mostly before 2026"
+   },
+   {
+    "supplier": "Micron",
+    "kind": "equity_paid",
+    "beneficiary": "Anthropic",
+    "amount_usd": 1000000000,
+    "in_force_usd": null,
+    "as_of": "2026-11-20",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "note": "Private placement at the IPO"
+   },
+   {
+    "supplier": "TSMC",
+    "kind": "equity_paid",
+    "beneficiary": "Anthropic",
+    "amount_usd": 500000000,
+    "in_force_usd": null,
+    "as_of": "2026-11-20",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "note": "Private placement at the IPO"
+   }
+  ]
+ },
  "fragility_f": {
   "F": 0.8934778837564273,
   "stage": "ponzi",
@@ -306,5 +611,5 @@
   "social_value_flow_usd": 122739520007.664,
   "capital_cost_usd": 211947060124.06247
  },
- "methodology_version": "v6"
+ "methodology_version": "v6.1"
 }

@@ -5,7 +5,7 @@ import sys
 import traceback
 
 from .collectors import census_c30, damodaran, edgar, eia, fmp, fmp_revenue, fred, treasury, vastai
-from . import backfill as backfill_mod, datapackage, gap, mapviz, ticker
+from . import backfill as backfill_mod, datapackage, gap, mapviz, supplier, ticker
 
 COLLECTORS = {
     "edgar": edgar.run,
@@ -46,6 +46,10 @@ def weekly() -> int:
     if holes:
         print('[FAIL] advance payments missing, read them by hand into cash_flow_fill.csv:', holes)
         failures.append('advances')
+    old = supplier.stale()
+    if old:
+        print('[FAIL] supplier_support.csv is a filing cycle behind, read the latest reports:', old)
+        failures.append('supplier_support')
     datapackage.build()
     print(f"[ok] ticker built; failures: {failures or 'none'}")
     return 1 if failures else 0

@@ -206,6 +206,43 @@
    }
   },
   {
+   "name": "edgar_amzn_advances_q",
+   "path": "data/series/edgar_amzn_advances_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "edgar_amzn_capex_q",
    "path": "data/series/edgar_amzn_capex_q.csv",
    "format": "csv",
@@ -282,6 +319,43 @@
   {
    "name": "edgar_amzn_ocf_q",
    "path": "data/series/edgar_amzn_ocf_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "edgar_apld_advances_q",
+   "path": "data/series/edgar_apld_advances_q.csv",
    "format": "csv",
    "schema": {
     "fields": [
@@ -428,6 +502,43 @@
    }
   },
   {
+   "name": "edgar_crwv_advances_q",
+   "path": "data/series/edgar_crwv_advances_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "edgar_crwv_capex_q",
    "path": "data/series/edgar_crwv_capex_q.csv",
    "format": "csv",
@@ -539,6 +650,43 @@
    }
   },
   {
+   "name": "edgar_googl_advances_q",
+   "path": "data/series/edgar_googl_advances_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "edgar_googl_capex_q",
    "path": "data/series/edgar_googl_capex_q.csv",
    "format": "csv",
@@ -613,6 +761,43 @@
    }
   },
   {
+   "name": "edgar_iren_advances_q",
+   "path": "data/series/edgar_iren_advances_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "edgar_iren_capex_q",
    "path": "data/series/edgar_iren_capex_q.csv",
    "format": "csv",
@@ -652,6 +837,43 @@
   {
    "name": "edgar_iren_ocf_q",
    "path": "data/series/edgar_iren_ocf_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "edgar_meta_advances_q",
+   "path": "data/series/edgar_meta_advances_q.csv",
    "format": "csv",
    "schema": {
     "fields": [
@@ -763,6 +985,43 @@
   {
    "name": "edgar_meta_ocf_q",
    "path": "data/series/edgar_meta_ocf_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "edgar_msft_advances_q",
+   "path": "data/series/edgar_msft_advances_q.csv",
    "format": "csv",
    "schema": {
     "fields": [
@@ -948,6 +1207,43 @@
   {
    "name": "edgar_nvda_ocf_q",
    "path": "data/series/edgar_nvda_ocf_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "edgar_orcl_advances_q",
+   "path": "data/series/edgar_orcl_advances_q.csv",
    "format": "csv",
    "schema": {
     "fields": [
@@ -2243,6 +2539,43 @@
   {
    "name": "fmp_iren_revenue_q",
    "path": "data/series/fmp_iren_revenue_q.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "series_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_at",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fmp_meta_advances_q",
+   "path": "data/series/fmp_meta_advances_q.csv",
    "format": "csv",
    "schema": {
     "fields": [
