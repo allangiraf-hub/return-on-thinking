@@ -93,6 +93,48 @@ def _signed(concept: str, v) -> float:
     return abs(v) if concept == "capex" else v if concept == "ocf" else max(0.0, v)
 
 
+ADVANCE_LINE = re.compile(r"increasedecreasein.*(deferredrevenue|contractwithcustomerliability)")
+
+
+def advances(rows: list[dict]) -> pd.DataFrame:
+    """Rise in customers' advance payments, by quarter, from as-reported cash flow statements.
+
+    Sums every deferred-revenue and contract-liability line, because Oracle files large
+    prepayments on a line of its own. A statement with no such line gives no row."""
+    out = []
+    for r in rows or []:
+        hit = [float(v or 0) for k, v in (r.get("data") or {}).items() if ADVANCE_LINE.match(k)]
+        if hit:
+            out.append({"date": r["date"], "value": sum(hit)})
+    return pd.DataFrame(out, columns=["date", "value"])
+
+
+def _store(sid: str, df: pd.DataFrame, path: str, ticker: str) -> list[str]:
+    if df.empty:
+        return []
+    df = df.drop_duplicates("date").assign(unit="USD", source_url=f"{BASE}/{path}?symbol={ticker}", tier="T2")
+    write_series(sid, df)
+    return [sid]
+
+
+def run_funding() -> list[str]:
+    """Advance payments, cash held and debt for every builder: the inputs of the funding gap."""
+    uni, written = load_universe(), []
+    for t in uni[uni.bucket.isin(["hyperscaler", "neocloud"])].ticker:
+        path = "cash-flow-statement-as-reported"
+        try:
+            adv = advances(_get(path, symbol=t, period="quarter", limit=20))
+        except requests.HTTPError:
+            adv = pd.DataFrame()   # foreign filers have no as-reported statement; see cash_flow_fill.csv
+        written += _store(f"fmp_{t.lower()}_advances_q", adv, path, t)
+        path = "balance-sheet-statement"
+        rows = [r for r in _get(path, symbol=t, period="quarter", limit=20) if r["date"] >= STARTS.get(t, "")]
+        for name, field in (("cash", "cashAndShortTermInvestments"), ("debt", "totalDebt")):
+            df = pd.DataFrame([{"date": r["date"], "value": float(r.get(field) or 0)} for r in rows])
+            written += _store(f"fmp_{t.lower()}_{name}_q", df, path, t)
+    return written
+
+
 def run() -> list[str]:
     """Weekly mode: scan only the latest transcript per ticker; pull NBIS statements."""
     written = []

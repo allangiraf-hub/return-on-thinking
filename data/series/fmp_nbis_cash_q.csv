@@ -1,0 +1,10 @@
+series_id,date,value,unit,source_url,retrieved_at,tier
+fmp_nbis_cash_q,2024-09-30,2288200000.0,USD,https://financialmodelingprep.com/stable/balance-sheet-statement?symbol=NBIS,2026-12-28T12:16:39+00:00,T2
+fmp_nbis_cash_q,2024-12-31,2449600000.0,USD,https://financialmodelingprep.com/stable/balance-sheet-statement?symbol=NBIS,2026-12-28T12:16:39+00:00,T2
+fmp_nbis_cash_q,2025-03-31,1447000000.0,USD,https://financialmodelingprep.com/stable/balance-sheet-statement?symbol=NBIS,2026-12-28T12:16:39+00:00,T2
+fmp_nbis_cash_q,2025-06-30,1679300000.0,USD,https://financialmodelingprep.com/stable/balance-sheet-statement?symbol=NBIS,2026-12-28T12:16:39+00:00,T2
+fmp_nbis_cash_q,2025-09-30,4794800000.0,USD,https://financialmodelingprep.com/stable/balance-sheet-statement?symbol=NBIS,2026-12-28T12:16:39+00:00,T2
+fmp_nbis_cash_q,2025-12-31,3678100000.0,USD,https://financialmodelingprep.com/stable/balance-sheet-statement?symbol=NBIS,2026-12-28T12:16:39+00:00,T2
+fmp_nbis_cash_q,2026-03-31,9298200000.0,USD,https://financialmodelingprep.com/stable/balance-sheet-statement?symbol=NBIS,2026-12-28T12:16:39+00:00,T2
+fmp_nbis_cash_q,2026-06-30,8042100000.0,USD,https://financialmodelingprep.com/stable/balance-sheet-statement?symbol=NBIS,2026-12-28T12:16:39+00:00,T2
+fmp_nbis_cash_q,2026-09-30,7425600000.0,USD,https://financialmodelingprep.com/stable/balance-sheet-statement?symbol=NBIS,2026-12-28T12:16:39+00:00,T2

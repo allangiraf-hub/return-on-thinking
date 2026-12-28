@@ -1,0 +1,6 @@
+series_id,date,value,unit,source_url,retrieved_at,tier
+fmp_crwv_advances_q,2025-03-31,-15904000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=CRWV,2026-12-28T12:16:39+00:00,T2
+fmp_crwv_advances_q,2025-06-30,758796000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=CRWV,2026-12-28T12:16:39+00:00,T2
+fmp_crwv_advances_q,2026-03-31,575000000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=CRWV,2026-12-28T12:16:39+00:00,T2
+fmp_crwv_advances_q,2026-06-30,790000000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=CRWV,2026-12-28T12:16:39+00:00,T2
+fmp_crwv_advances_q,2026-09-30,2127000000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement-as-reported?symbol=CRWV,2026-12-28T12:16:39+00:00,T2

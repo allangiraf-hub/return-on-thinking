@@ -13,6 +13,7 @@ COLLECTORS = {
     "treasury": treasury.run,
     "fmp": fmp.run,
     "fmp_revenue": fmp_revenue.run,
+    "fmp_funding": fmp.run_funding,
     "eia": eia.run,
     "vastai": vastai.run,
     "damodaran": damodaran.run,

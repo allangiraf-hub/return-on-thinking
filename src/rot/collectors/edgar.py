@@ -46,7 +46,9 @@ from ..config import TAG_CAPEX, TAG_DEBT_ISSUED, TAG_OCF
 from ..seriesio import write_series
 from ..universe import load_universe
 
-CONCEPTS = {"capex": TAG_CAPEX, "ocf": TAG_OCF, "debt_issued": TAG_DEBT_ISSUED}
+TAG_ADVANCES = ["IncreaseDecreaseInContractWithCustomerLiability", "IncreaseDecreaseInDeferredRevenue"]
+CONCEPTS = {"capex": TAG_CAPEX, "ocf": TAG_OCF, "debt_issued": TAG_DEBT_ISSUED, "advances": TAG_ADVANCES}
+SIGNED = {"ocf", "advances"}
 
 
 def run() -> list[str]:
@@ -56,7 +58,7 @@ def run() -> list[str]:
             raw = pe.concept_with_fallback(int(firm.cik), tags)
             if raw.empty:
                 continue
-            q = signed_quarters(raw) if concept == "ocf" else _quarters(raw)
+            q = signed_quarters(raw) if concept in SIGNED else _quarters(raw)
             if q.empty:
                 continue
             df = pd.DataFrame(

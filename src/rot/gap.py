@@ -1,0 +1,99 @@
+"""The funding gap (v6): what the AI builders spend beyond the cash they earn.
+
+Replaces the 0-to-1 fragility index on the site. That index divided the shortfall by spending at
+the weakest location; the young cloud companies have always funded almost nothing themselves, so
+it sat near its limit, and it FELL when lenders withdrew or customers paid in advance.
+
+own cash = operating cash flow - rise in customers' advance payments
+gap      = sum over firms of max(0, capital spending - own cash), trailing four quarters
+
+It measures the need for outside money. It is not a probability of a crash. All capital spending
+counts, not only AI; leases, dividends and share buybacks do not.
+"""
+from __future__ import annotations
+
+import pandas as pd
+
+from .seriesio import quarters, read_series
+from .universe import load_universe
+
+FLAT = 0.05            # a move under 5% of last year's spending is "flat"
+NONE = 0.01            # own cash under 1% of spending counts as none
+STALE_DAYS = 365       # a firm that stops filing keeps its last figures for a year, then leaves
+GROUPS = {"large": "hyperscaler", "specialist": "neocloud"}
+
+
+def _sum(ticker: str, end: pd.Timestamp, n: int) -> tuple[float, float, float] | None:
+    """(spending, operating cash, advances) over the n quarters to `end`; None if one is missing."""
+    idx = [end - pd.offsets.MonthEnd(3 * i) for i in range(n)]
+    c, o, a = (quarters(ticker, k) for k in ("capex", "ocf", "advances"))
+    if any(q not in c.index or q not in o.index for q in idx):
+        return None
+    return float(c[idx].sum()), float(o[idx].sum()), float(sum(a.get(q, 0.0) for q in idx))
+
+
+def _latest(ticker: str, asof: pd.Timestamp) -> pd.Timestamp | None:
+    c, o = quarters(ticker, "capex", asof), quarters(ticker, "ocf", asof)
+    both = c.index.intersection(o.index)
+    return both.max() if len(both) and (asof - both.max()).days <= STALE_DAYS else None
+
+
+def _level(ticker: str, name: str, end: pd.Timestamp) -> float | None:
+    try:
+        s = read_series(f"fmp_{ticker.lower()}_{name}_q")
+    except FileNotFoundError:
+        return None
+    s = s[s["date"] <= end].sort_values("date")
+    return float(s["value"].iloc[-1]) if len(s) else None
+
+
+def words(spend: float, spend0: float, cash: float, cash0: float) -> str:
+    """How spending and own cash moved on a year earlier, in one phrase. For groups, never one firm."""
+    ds, dc, flat = spend - spend0, cash - cash0, FLAT * spend0
+    if ds > flat:
+        return "building on less cash" if dc < -flat else "paying its way" if dc >= ds else "building faster than cash"
+    if ds < -flat:
+        return "in retreat" if dc < -flat else "slowing"
+    return "holding steady"
+
+
+def funding_gap(asof=None) -> dict:
+    asof = pd.Timestamp(asof) if asof is not None else pd.Timestamp.today().normalize()
+    uni = load_universe()
+    firms, groups = [], {}
+    for g, bucket in GROUPS.items():
+        now = [0.0, 0.0]; ago = [0.0, 0.0]
+        for t in uni[uni.bucket == bucket].ticker:
+            end = _latest(t, asof)
+            year = _sum(t, end, 4) if end is not None else None
+            if year is None:
+                continue
+            spend, ocf, adv = year
+            own = ocf - adv
+            firms.append({"ticker": t, "group": g, "to": end.date().isoformat(), "spending_usd": spend,
+                          "operating_cash_usd": ocf, "advances_usd": adv, "own_cash_usd": own,
+                          "gap_usd": max(0.0, spend - own), "gap_before_advances_usd": max(0.0, spend - ocf),
+                          "covers": "all" if own >= spend else "part" if own > NONE * spend else "none",
+                          "cash_usd": _level(t, "cash", end), "debt_usd": _level(t, "debt", end)})
+            q1, q0 = _sum(t, end, 1), _sum(t, end - pd.offsets.MonthEnd(12), 1)
+            if q1 and q0:   # same firms on both sides
+                now = [now[0] + q1[0], now[1] + q1[1] - q1[2]]
+                ago = [ago[0] + q0[0], ago[1] + q0[1] - q0[2]]
+        mine = [f for f in firms if f["group"] == g]
+        tot = lambda k: sum(f[k] or 0.0 for f in mine)
+        groups[g] = {"firms": len(mine), "spending_usd": tot("spending_usd"), "own_cash_usd": tot("own_cash_usd"),
+                     "gap_usd": tot("gap_usd"), "cash_usd": tot("cash_usd"), "debt_usd": tot("debt_usd"),
+                     "quarter": {"spending_usd": now[0], "spending_year_ago_usd": ago[0],
+                                 "own_cash_usd": now[1], "own_cash_year_ago_usd": ago[1]},
+                     "direction": words(now[0], ago[0], now[1], ago[1]) if ago[0] else None}
+    spend = sum(f["spending_usd"] for f in firms)
+    gap = sum(f["gap_usd"] for f in firms)
+    return {"gap_usd": gap, "gap_before_advances_usd": sum(f["gap_before_advances_usd"] for f in firms),
+            "spending_usd": spend, "share_of_spending": gap / spend if spend else None,
+            "advances_usd": sum(f["advances_usd"] for f in firms),
+            "covered": {k: sum(f["spending_usd"] for f in firms if f["covers"] == k) / spend if spend else None
+                        for k in ("all", "part", "none")},
+            "groups": groups, "firms": firms,
+            "note": "Capital spending beyond own cash (operating cash flow less the rise in customers' advance "
+                    "payments), summed over the firms that fall short, trailing four quarters. The need for "
+                    "outside money, not a probability of a crash."}

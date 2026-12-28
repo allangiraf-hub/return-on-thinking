@@ -107,9 +107,9 @@ function boomMap(el, dials, map, tj) {
 }
 
 // One of the three trajectories, with the revision band, the called moves and the open last point.
-function trajectory(el, S, key, band, label, fmt, ref) {
+function trajectory(el, S, key, band, label, fmt, ref, ends) {
   const v = S.map(p => Array.isArray(p[key]) ? p[key][1] : p[key]), n = v.length;
-  const max = Math.max(...v.map(q => q * (1 + band)), ref || 0) * 1.1;
+  const max = Math.max(...v.map(q => q * (1 + band)), ref || 0) * (ends ? 1.2 : 1.1);
   draw(el, `${label}: ${fmt(v[0])} in ${quarter(S[0].quarter)}, ${fmt(v[n - 1])} in ${quarter(S[n - 1].quarter)}`, w => {
     const h = 230, x = i => 8 + (w - 16) * i / (n - 1), y = q => h - 28 - (h - 60) * q / max;
     let s = `<path d="${v.map((q, i) => (i ? 'L' : 'M') + x(i) + ' ' + y(q * (1 + band))).join('')}${v.map((q, i) => 'L' + x(i) + ' ' + y(q * (1 - band))).reverse().join('')}Z" fill="${LIGHT}"/>`;
@@ -121,19 +121,9 @@ function trajectory(el, S, key, band, label, fmt, ref) {
         s += `<path d="M${x(i) - 6} ${cy}L${x(i) + 6} ${cy}L${x(i)} ${cy + 10 * d}Z" fill="${INK}"/>`; }
     });
     s += `<circle cx="${x(n - 1)}" cy="${y(v[n - 1])}" r="5" fill="${PAGE}" stroke="${INK}" stroke-width="2.5"/>`;
+    if (ends) s += text(0, y(v[0]) - 12, fmt(v[0])) + text(w, y(v[n - 1]) - 14, fmt(v[n - 1]), 'text-anchor="end" font-weight="600"');
     s += text(0, h - 8, quarter(S[0].quarter)) + text(w, h - 8, quarter(S[n - 1].quarter), 'text-anchor="end"');
     return { h, body: s };
-  });
-}
-
-// Fragility on its scale from hedge to Ponzi.
-function scale(el, F) {
-  draw(el, `Fragility ${pct(F)} on a scale where 33% marks speculative and 75% marks Ponzi`, w => {
-    const at = v => w * v, cx = Math.max(8, Math.min(w - 8, at(F)));
-    return { h: 62, body: `<rect x="0" y="12" width="${w}" height="12" fill="${LIGHT}"/>`
-      + line(at(.33), 6, at(.33), 30) + line(at(.75), 6, at(.75), 30)
-      + `<circle cx="${cx}" cy="18" r="9" fill="${ORANGE}"/>`
-      + text(0, 50, 'Hedge') + text(at(.33), 50, 'Speculative') + text(at(.75), 50, 'Ponzi') };
   });
 }
 

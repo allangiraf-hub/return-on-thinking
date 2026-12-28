@@ -2,12 +2,12 @@
  "generated_at": "2026-12-28",
  "quarter": "2026-Q4",
  "earnings_cp": {
-  "cp_low": 0.09764013764793501,
-  "cp_mid": 0.263783833689371,
-  "cp_high": 0.5790508901469162,
+  "cp_low": 0.09757760772561709,
+  "cp_mid": 0.2635621601323549,
+  "cp_high": 0.5784346258367429,
   "realized_ai_revenue_usd": 111722450000.0,
-  "user_cost_mid_usd": 211768948152.3784,
-  "K_total_mid_usd": 1040873117592.4884,
+  "user_cost_mid_usd": 211947060124.06247,
+  "K_total_mid_usd": 1041670191736.2595,
   "firms": [
    "MSFT",
    "AMZN",
@@ -74,13 +74,13 @@
   "note": "v3: AI-attributed revenue of every measurable K-holder (stated AI ARR + cloud-segment x AI-share + neocloud total) over the AI-attributed user cost of the same firms. Meta excluded (AI monetized via ad uplift, no revenue line). Population-consistent."
  },
  "earnings_cp_ecosystem": {
-  "cp_eco_low": 0.21363209890461154,
-  "cp_eco_mid": 0.6894306331207051,
-  "cp_eco_high": 1.702139254174495,
+  "cp_eco_low": 0.21349528633069562,
+  "cp_eco_mid": 0.6888512627376827,
+  "cp_eco_high": 1.7003277248406454,
   "ecosystem_revenue_low_usd": 212000000000.0,
   "ecosystem_revenue_high_usd": 372000000000.0,
-  "kholder_cp_mid": 0.263783833689371,
-  "wedge_mid": 0.4256467994313341,
+  "kholder_cp_mid": 0.2635621601323549,
+  "wedge_mid": 0.4252891026053278,
   "as_of": "2026-12-07",
   "source": "Exponential View, deduplicated; tier T2",
   "note": "Ecosystem quasi-rents (full GenAI stack, deduplicated) over the K-holder user cost - the ecosystem line the framework reports ALONGSIDE the K-holder Cp (S2). Revenue is an external-model estimate (EV), banded from trailing twelve months to run-rate, flagged distinct from the filed K-holder line and NOT put on the trajectory. The wedge (ecosystem minus K-holder) is mostly scope: revenue earned outside the eight firms, or not yet disclosed by them."
@@ -88,24 +88,197 @@
  "benefit_cs": {
   "cs": {
    "low": {
-    "h10": 0.08428335345835061,
-    "h30": 0.08428335345835064,
+    "h10": 0.08423700471927276,
+    "h30": 0.0842370047192728,
     "annual_flow_usd": 29223695239.92
    },
    "mid": {
-    "h10": 0.639783825953826,
-    "h30": 1.0631428783862258,
+    "h10": 0.6393228472442479,
+    "h30": 1.0623768599088987,
     "annual_flow_usd": 122739520007.664
    },
    "high": {
-    "h10": 3.526859639579458,
-    "h30": 11.590199715353783,
+    "h10": 3.5236316562736874,
+    "h30": 11.579591702839808,
     "annual_flow_usd": 374063299070.976
    }
   },
   "exposed_wage_bill_usd": 3247077248880.0,
   "macro_crosscheck_flow_usd": 178378200000.0,
   "note": "v3: economy-wide AI productivity value built as a per-occupation sum over SOC major groups (usage-weighted wage bill x effect x adoption x social share), over the AI-attributed user cost of all K-holders. A projection, not realized value. 30y illustrative."
+ },
+ "funding_gap": {
+  "gap_usd": 169182469481.0,
+  "gap_before_advances_usd": 133492714481.0,
+  "spending_usd": 768221265481.0,
+  "share_of_spending": 0.22022622528559033,
+  "advances_usd": 48969755000.0,
+  "covered": {
+   "all": 0.520895499748304,
+   "part": 0.44512216123813786,
+   "none": 0.03398233901355815
+  },
+  "groups": {
+   "large": {
+    "firms": 5,
+    "spending_usd": 709807000000.0,
+    "own_cash_usd": 694509000000.0,
+    "gap_usd": 110371000000.0,
+    "cash_usd": 561154000000.0,
+    "debt_usd": 848762000000.0,
+    "quarter": {
+     "spending_usd": 232748000000.0,
+     "spending_year_ago_usd": 109304000000.0,
+     "own_cash_usd": 184605000000.0,
+     "own_cash_year_ago_usd": 168513000000.0
+    },
+    "direction": "building faster than cash"
+   },
+   "specialist": {
+    "firms": 4,
+    "spending_usd": 58414265481.0,
+    "own_cash_usd": -397204000.0,
+    "gap_usd": 58811469481.0,
+    "cash_usd": 19486509000.0,
+    "debt_usd": 98989708000.0,
+    "quarter": {
+     "spending_usd": 23640098000.0,
+     "spending_year_ago_usd": 3874913000.0,
+     "own_cash_usd": -3945666000.0,
+     "own_cash_year_ago_usd": 1648705000.0
+    },
+    "direction": "building on less cash"
+   }
+  },
+  "firms": [
+   {
+    "ticker": "MSFT",
+    "group": "large",
+    "to": "2026-09-30",
+    "spending_usd": 135921000000.0,
+    "operating_cash_usd": 195878000000.0,
+    "advances_usd": 8837000000.0,
+    "own_cash_usd": 187041000000.0,
+    "gap_usd": 0.0,
+    "gap_before_advances_usd": 0.0,
+    "covers": "all",
+    "cash_usd": 64643000000.0,
+    "debt_usd": 133931000000.0
+   },
+   {
+    "ticker": "GOOGL",
+    "group": "large",
+    "to": "2026-09-30",
+    "spending_usd": 159804000000.0,
+    "operating_cash_usd": 179551000000.0,
+    "advances_usd": 4443000000.0,
+    "own_cash_usd": 175108000000.0,
+    "gap_usd": 0.0,
+    "gap_before_advances_usd": 0.0,
+    "covers": "all",
+    "cash_usd": 265098000000.0,
+    "debt_usd": 142933000000.0
+   },
+   {
+    "ticker": "AMZN",
+    "group": "large",
+    "to": "2026-09-30",
+    "spending_usd": 215192000000.0,
+    "operating_cash_usd": 168300000000.0,
+    "advances_usd": 3164000000.0,
+    "own_cash_usd": 165136000000.0,
+    "gap_usd": 50056000000.0,
+    "gap_before_advances_usd": 46892000000.0,
+    "covers": "part",
+    "cash_usd": 114226000000.0,
+    "debt_usd": 271949000000.0
+   },
+   {
+    "ticker": "META",
+    "group": "large",
+    "to": "2026-09-30",
+    "spending_usd": 104438000000.0,
+    "operating_cash_usd": 133087000000.0,
+    "advances_usd": 0.0,
+    "own_cash_usd": 133087000000.0,
+    "gap_usd": 0.0,
+    "gap_before_advances_usd": 0.0,
+    "covers": "all",
+    "cash_usd": 82449000000.0,
+    "debt_usd": 112095000000.0
+   },
+   {
+    "ticker": "ORCL",
+    "group": "large",
+    "to": "2026-11-30",
+    "spending_usd": 94452000000.0,
+    "operating_cash_usd": 51281000000.0,
+    "advances_usd": 17144000000.0,
+    "own_cash_usd": 34137000000.0,
+    "gap_usd": 60315000000.0,
+    "gap_before_advances_usd": 43171000000.0,
+    "covers": "part",
+    "cash_usd": 34738000000.0,
+    "debt_usd": 187854000000.0
+   },
+   {
+    "ticker": "CRWV",
+    "group": "specialist",
+    "to": "2026-09-30",
+    "spending_usd": 27617761000.0,
+    "operating_cash_usd": 7196949000.0,
+    "advances_usd": 3492000000.0,
+    "own_cash_usd": 3704949000.0,
+    "gap_usd": 23912812000.0,
+    "gap_before_advances_usd": 20420812000.0,
+    "covers": "part",
+    "cash_usd": 5589000000.0,
+    "debt_usd": 66219000000.0
+   },
+   {
+    "ticker": "NBIS",
+    "group": "specialist",
+    "to": "2026-09-30",
+    "spending_usd": 17486700000.0,
+    "operating_cash_usd": 5065400000.0,
+    "advances_usd": 9387700000.0,
+    "own_cash_usd": -4322300000.0,
+    "gap_usd": 21809000000.0,
+    "gap_before_advances_usd": 12421300000.0,
+    "covers": "none",
+    "cash_usd": 7425600000.0,
+    "debt_usd": 16072300000.0
+   },
+   {
+    "ticker": "APLD",
+    "group": "specialist",
+    "to": "2026-08-31",
+    "spending_usd": 4690549000.0,
+    "operating_cash_usd": 235137000.0,
+    "advances_usd": 37850000.0,
+    "own_cash_usd": 197287000.0,
+    "gap_usd": 4493262000.0,
+    "gap_before_advances_usd": 4455412000.0,
+    "covers": "part",
+    "cash_usd": 2949909000.0,
+    "debt_usd": 6483408000.0
+   },
+   {
+    "ticker": "IREN",
+    "group": "specialist",
+    "to": "2026-09-30",
+    "spending_usd": 8619255481.0,
+    "operating_cash_usd": 2487065000.0,
+    "advances_usd": 2464205000.0,
+    "own_cash_usd": 22860000.0,
+    "gap_usd": 8596395481.0,
+    "gap_before_advances_usd": 6132190481.0,
+    "covers": "none",
+    "cash_usd": 3522000000.0,
+    "debt_usd": 10215000000.0
+   }
+  ],
+  "note": "Capital spending beyond own cash (operating cash flow less the rise in customers' advance payments), summed over the firms that fall short, trailing four quarters. The need for outside money, not a probability of a crash."
  },
  "fragility_f": {
   "F": 0.8934778837564273,
@@ -125,12 +298,13 @@
    "ai_capex_ttm_usd": 590769515481.0,
    "edge_plus_offbalance_variant": 0.8204970914299203
   },
-  "note": "v3 (S9.3): F = max(centre, edge, off-balance ledger leverage) + circularity bonus. The weakest-link located leverage now includes SPV/ABS finance engineered to stay out of the filed capex/OCF ratio, plus a reciprocal-capital bonus. Ledger intensity is coarse (commitments not draws; discovery bias), reported, and binds only if it exceeds the filed edge; equity finance is excluded from leverage."
+  "note": "v3 (S9.3): F = max(centre, edge, off-balance ledger leverage) + circularity bonus. The weakest-link located leverage now includes SPV/ABS finance engineered to stay out of the filed capex/OCF ratio, plus a reciprocal-capital bonus. Ledger intensity is coarse (commitments not draws; discovery bias), reported, and binds only if it exceeds the filed edge; equity finance is excluded from leverage.",
+  "superseded": "Replaced on the site by funding_gap in v6 (2026-12-28); kept here for two quarters."
  },
  "flows": {
   "private_earnings_flow_usd": 55861225000.0,
   "social_value_flow_usd": 122739520007.664,
-  "capital_cost_usd": 211768948152.3784
+  "capital_cost_usd": 211947060124.06247
  },
- "methodology_version": "v5.3"
+ "methodology_version": "v6"
 }

@@ -3,6 +3,9 @@
 # full back-series (CI will enforce from P2). Review notes for Allan inline.
 version: 2
 status: active   # v2: population-consistent attribution, F max-aggregator, Cs banded appropriability (adversarial review 2026-06-13)
+# CHANGELOG 2026-12-28 (v6): the fragility index and its Minsky stages leave the site; the funding gap (src/rot/gap.py)
+# takes their place. The parameters under `fragility` below serve only the retired index, kept in the data until mid-2027.
+# Two missing Nebius quarters (Q1, Q2 2025) entered by hand. No parameter changed.
 # CHANGELOG 2026-12-28 (v5.3): no parameter changed. (1) Quarters of negative operating cash flow restored: the
 # collector dropped them (EDGAR) or flipped their sign (Nebius). Trailing-year sums now require four consecutive
 # quarters, and the debt weight uses the same trailing year as capex. Nebius starts in July 2024 (Yandex before). (2) IREN capex now includes GPUs, which it

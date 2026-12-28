@@ -1,0 +1,11 @@
+ticker,date,concept,value,source_url,tier,note
+NBIS,2025-03-31,capex,543900000,https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm,T1,First half 1054.5m less second quarter 510.6m; the vendor feed has no March or June 2025 quarter
+NBIS,2025-03-31,ocf,-184300000,https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm,T1,First half -352.0m less second quarter -167.7m
+NBIS,2025-06-30,capex,510600000,https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm,T1,Second quarter as reported
+NBIS,2025-06-30,ocf,-167700000,https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm,T1,Second quarter as reported
+NBIS,2025-12-31,advances,1556000000,https://www.sec.gov/Archives/edgar/data/0001513845/000110465926064092/nbis-20260331xex99d2.htm,T1,Deferred revenue of 1577.5m at December 2025 less about 21m at September 2025 (vendor balance sheet)
+NBIS,2026-03-31,advances,3200600000,https://www.sec.gov/Archives/edgar/data/0001513845/000110465926064092/nbis-20260331xex99d2.htm,T1,Increase in deferred revenue in the quarter as reported
+NBIS,2026-06-30,advances,1197100000,https://www.sec.gov/Archives/edgar/data/0001513845/000110465926094844/nbis-20260812xex99d2.htm,T1,5975.2m at June less 4778.1m at March
+NBIS,2026-09-30,advances,3434000000,https://www.sec.gov/Archives/edgar/data/0001513845/000110465926126238/nbis-ex99d2.htm,T1,Increase in deferred revenue in the quarter as reported
+ORCL,2026-05-31,advances,4592000000,https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/R8.htm,T1,Fiscal-year line for prepayments with a significant financing component; the 10-Q says none in the first half and the vendor shows none in the third quarter; ordinary deferred revenue of the quarter not included
+ORCL,2026-11-30,advances,-2591000000,https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm,T1,First half 11867m + 902m less first quarter 11363m + 3997m; the vendor omits the prepayment line in this quarter

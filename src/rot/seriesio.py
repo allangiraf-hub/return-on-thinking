@@ -10,7 +10,7 @@ import datetime as dt
 
 import pandas as pd
 
-from .config import SERIES
+from .config import CURATED, SERIES
 
 REQUIRED = ["series_id", "date", "value", "unit", "source_url", "retrieved_at", "tier"]
 TIERS = {"T1", "T2", "T3"}
@@ -71,12 +71,43 @@ def read_series(series_id: str) -> pd.DataFrame:
 VENDOR_FIRST = {("IREN", "capex")}
 
 
+def _fill(df: pd.DataFrame, ticker: str, concept: str) -> pd.DataFrame:
+    """Add the hand-read quarters no feed supplies (data/curated/cash_flow_fill.csv). They win over
+    the feed for the same date: each row is there because the feed is empty or wrong."""
+    p = CURATED / "cash_flow_fill.csv"
+    if not p.exists():
+        return df
+    c = pd.read_csv(p, parse_dates=["date"])
+    c = c[(c["ticker"] == ticker.upper()) & (c["concept"] == concept)]
+    if c.empty:
+        return df
+    return pd.concat([df[~df["date"].isin(c["date"])], c[["date", "value"]]], ignore_index=True).sort_values("date")
+
+
+def quarters(ticker: str, concept: str, asof=None) -> pd.Series:
+    """Every quarter known from any source, by quarter-end: curated, then the first source in order."""
+    order = ("fmp", "edgar") if (ticker.upper(), concept) in VENDOR_FIRST or concept == "advances" else ("edgar", "fmp")
+    s = pd.Series(dtype=float)
+    for src in order:
+        try:
+            d = read_series(f"{src}_{ticker.lower()}_{concept}_q")
+        except FileNotFoundError:
+            continue
+        s = s.combine_first(pd.Series(d["value"].values, index=d["date"] + pd.offsets.MonthEnd(0)).groupby(level=0).last())
+    c = _fill(pd.DataFrame({"date": pd.to_datetime([]), "value": []}), ticker, concept)
+    if len(c):
+        c = pd.Series(c["value"].values.astype(float), index=pd.DatetimeIndex(c["date"]) + pd.offsets.MonthEnd(0))
+        s = c.combine_first(s) if len(s) else c
+    s = s.sort_index()
+    return s if asof is None or s.empty else s[s.index <= pd.Timestamp(asof)]
+
+
 def flow_series(ticker: str, concept: str, asof=None) -> pd.DataFrame | None:
     """One firm's quarterly cash-flow line, oldest first, truncated at asof."""
     order = ("fmp", "edgar") if (ticker.upper(), concept) in VENDOR_FIRST else ("edgar", "fmp")
     for src in order:
         try:
-            df = read_series(f"{src}_{ticker.lower()}_{concept}_q").sort_values("date")
+            df = _fill(read_series(f"{src}_{ticker.lower()}_{concept}_q"), ticker, concept).sort_values("date")
         except FileNotFoundError:
             continue
         return df if asof is None else df[df["date"] <= pd.Timestamp(asof)]
@@ -90,7 +121,7 @@ def trailing_year(ticker: str, concept: str, asof=None) -> float | None:
     order = ("fmp", "edgar") if (ticker.upper(), concept) in VENDOR_FIRST else ("edgar", "fmp")
     for src in order:
         try:
-            df = read_series(f"{src}_{ticker.lower()}_{concept}_q").sort_values("date")
+            df = _fill(read_series(f"{src}_{ticker.lower()}_{concept}_q"), ticker, concept).sort_values("date")
         except FileNotFoundError:
             continue
         d = (df if asof is None else df[df["date"] <= pd.Timestamp(asof)]).tail(4)

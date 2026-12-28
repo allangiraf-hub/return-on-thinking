@@ -1,0 +1,11 @@
+series_id,date,value,unit,source_url,retrieved_at,tier
+fmp_crwv_cash_q,2023-12-31,219515000.0,USD,https://financialmodelingprep.com/stable/balance-sheet-statement?symbol=CRWV,2026-12-28T12:16:39+00:00,T2
+fmp_crwv_cash_q,2024-09-30,1356427000.0,USD,https://financialmodelingprep.com/stable/balance-sheet-statement?symbol=CRWV,2026-12-28T12:16:39+00:00,T2
+fmp_crwv_cash_q,2024-12-31,1361083000.0,USD,https://financialmodelingprep.com/stable/balance-sheet-statement?symbol=CRWV,2026-12-28T12:16:39+00:00,T2
+fmp_crwv_cash_q,2025-03-31,1276456000.0,USD,https://financialmodelingprep.com/stable/balance-sheet-statement?symbol=CRWV,2026-12-28T12:16:39+00:00,T2
+fmp_crwv_cash_q,2025-06-30,1152883000.0,USD,https://financialmodelingprep.com/stable/balance-sheet-statement?symbol=CRWV,2026-12-28T12:16:39+00:00,T2
+fmp_crwv_cash_q,2025-09-30,1941848000.0,USD,https://financialmodelingprep.com/stable/balance-sheet-statement?symbol=CRWV,2026-12-28T12:16:39+00:00,T2
+fmp_crwv_cash_q,2025-12-31,3980000000.0,USD,https://financialmodelingprep.com/stable/balance-sheet-statement?symbol=CRWV,2026-12-28T12:16:39+00:00,T2
+fmp_crwv_cash_q,2026-03-31,3043000000.0,USD,https://financialmodelingprep.com/stable/balance-sheet-statement?symbol=CRWV,2026-12-28T12:16:39+00:00,T2
+fmp_crwv_cash_q,2026-06-30,6412000000.0,USD,https://financialmodelingprep.com/stable/balance-sheet-statement?symbol=CRWV,2026-12-28T12:16:39+00:00,T2
+fmp_crwv_cash_q,2026-09-30,5589000000.0,USD,https://financialmodelingprep.com/stable/balance-sheet-statement?symbol=CRWV,2026-12-28T12:16:39+00:00,T2

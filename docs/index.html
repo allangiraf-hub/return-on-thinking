@@ -34,7 +34,7 @@
 <li><a class="row" href="fragility.html"><span class="row__n">3</span><span class="row__t">Whose money burns if it goes wrong?</span><span class="row__k" id="k3">&nbsp;</span><span class="row__v" id="v3">&nbsp;</span></a></li>
 </ul></section>
 <div class="text">
-<p>Three measured numbers, from public filings. The first two set what AI brings in against what its capital costs: ×1.00 means it pays for itself. The third shows how far the build leans on outside money. There is no crash prediction here; the direction of travel is the signal.</p>
+<p>Three measured numbers, from public filings. The first two set what AI brings in against what its capital costs: ×1.00 means it pays for itself. The third is in dollars: what the builders spent beyond the cash they earned. There is no crash prediction here; the direction of travel is the signal.</p>
 <p class="small" id="meta">Loading the latest numbers.</p>
 <noscript><p class="small">The numbers and charts on this page are drawn from the published data by a script, which your browser has turned off. The same data is in the <a href="https://github.com/allangiraf-hub/return-on-thinking/tree/main/docs/data">repository</a>.</p></noscript>
 
@@ -46,8 +46,8 @@
 <p>The map divides by capital cost on both axes, which can tie them to the level of interest rates. These are the raw annual amounts instead.</p>
 <figure class="fig"><div id="flow"></div></figure></section>
 <section aria-labelledby="h-tj"><h2 id="h-tj">Is it moving?</h2>
-<p>The point of this page is the direction, not the level. Each line is the middle estimate at past quarter-ends, rebuilt from filed capital spending and the AI revenue firms had disclosed by then. The grey band is the revision range, 20% either side. A move is only called, with a triangle, when the line leaves the previous quarter’s band and the next quarter confirms it, so one noisy quarter never counts.</p>
-<figure class="fig fig--wide"><div class="trio"><div><p class="fig__title">Earnings</p><div id="tj_cp"></div></div><div><p class="fig__title">Benefit, 10 years</p><div id="tj_cs"></div></div><div><p class="fig__title">Fragility</p><div id="tj_f"></div></div></div>
+<p>The point of this page is the direction, not the level. The first two lines are middle estimates at past quarter-ends, rebuilt from filed capital spending and the AI revenue firms had disclosed by then. The grey band is the revision range, 20% either side. A move is only called, with a triangle, when the line leaves the previous quarter’s band and the next quarter confirms it, so one noisy quarter never counts.</p>
+<figure class="fig fig--wide"><div class="trio"><div><p class="fig__title">Earnings</p><div id="tj_cp"></div></div><div><p class="fig__title">Benefit, 10 years</p><div id="tj_cs"></div></div><div><p class="fig__title">Funding gap, past year</p><div id="tj_f"></div></div></div>
 <figcaption id="calls"></figcaption></figure></section>
 <p class="small">Levels are uncertain to a factor of several. Benefit is a bounded estimate, before subtracting harms. © Allan Pedersen.</p>
 </div>
@@ -62,18 +62,18 @@
 <script src="charts.js"></script>
 <script>
 Promise.all([load('dials'), load('map'), load('trajectory').catch(() => null)]).then(([d, m, tj]) => {
-  const cp = d.earnings_cp, cs = d.benefit_cs.cs, f = d.fragility_f, fl = d.flows, q = quarter(d.quarter);
+  const cp = d.earnings_cp, cs = d.benefit_cs.cs, g = d.funding_gap, fl = d.flows, q = quarter(d.quarter);
   const put = (id, s) => { byId(id).textContent = s; };
   put('k1', 'Earnings, ' + q); put('v1', times(cp.cp_mid));
   put('k2', 'Benefit over 10 years'); put('v2', times(cs.mid.h10));
-  put('k3', 'Fragility: ' + stage(f.stage)); put('v3', pct(f.F));
+  put('k3', 'Funding gap, past year'); put('v3', bn(g.gap_usd));
   byId('meta').innerHTML = 'Last assembled ' + day(d.generated_at) + ', for ' + q + '. <a href="methodology.html">How the numbers are made</a>.';
   boomMap('map', d, m, tj);
   const h10 = cs.mid.h10, h30 = cs.mid.h30;
   const social = h10 >= 1 ? 'The value to the world is larger still: ' + times(h10) + ' of the cost over ten years.'
     : h30 >= 1 ? 'Counting the value to the world, it covers the cost only over a longer horizon: ' + times(h10) + ' at ten years, ' + times(h30) + ' at thirty.'
     : 'Counting the value to the world, it still falls short: ' + times(h10) + ' at ten years, ' + times(h30) + ' at thirty.';
-  put('reading', 'In ' + q + ', earnings cover about ' + Math.round(cp.cp_mid * 100) + '% of the capital cost. ' + social + ' Financing is ' + stage(f.stage) + ' overall, at ' + pct(f.F) + ', with most of the strain at the edge, among the young cloud companies. Whether the dot travels up and to the right, as past booms did, or stalls, is the open question.');
+  put('reading', 'In ' + q + ', earnings cover about ' + Math.round(cp.cp_mid * 100) + '% of the capital cost. ' + social + ' Over the past year the builders spent ' + bn(g.gap_usd) + ' more than their own cash, ' + pct(g.share_of_spending) + ' of what they spent. Whether the dot travels up and to the right, as past booms did, or stalls, is the open question.');
   bars('flow', [
     { label: 'What the capital costs', value: fl.capital_cost_usd, text: bn(fl.capital_cost_usd) + ' a year', colour: GREY },
     { label: 'What it earns its owners', value: fl.private_earnings_flow_usd, text: bn(fl.private_earnings_flow_usd) + ' a year', colour: ORANGE },
@@ -83,9 +83,9 @@ Promise.all([load('dials'), load('map'), load('trajectory').catch(() => null)]).
     const S = tj.series, band = tj.revision_band || 0.2, calls = [];
     trajectory('tj_cp', S, 'cp', band, 'Earnings', times, 1);
     trajectory('tj_cs', S, 'cs10', band, 'Benefit over 10 years', times, 1);
-    trajectory('tj_f', S, 'F', band, 'Fragility', pct, null);
-    for (const p of S) for (const k in (p.calls || {})) if (p.calls[k]) calls.push(({ cp: 'earnings', cs10: 'benefit', F: 'fragility' })[k] + ' ' + p.calls[k] + ' in ' + quarter(p.quarter));
-    put('calls', (calls.length ? 'Moves called so far: ' + calls.join('; ') + '. ' : 'No moves called yet. ') + 'The open dot is the current quarter, not yet closed.');
+    trajectory('tj_f', S.filter(p => p.quarter >= '2024-Q3'), 'gap_usd', 0, 'Funding gap over the past year', bn, null, true);
+    for (const p of S) for (const k of ['cp', 'cs10']) if ((p.calls || {})[k]) calls.push(({ cp: 'earnings', cs10: 'benefit' })[k] + ' ' + p.calls[k] + ' in ' + quarter(p.quarter));
+    put('calls', (calls.length ? 'Moves called so far: ' + calls.join('; ') + '. ' : 'No moves called yet. ') + 'The open dot is the current quarter, not yet closed. The funding gap is an amount from filed accounts, so it has no band and no calls; it starts when CoreWeave’s accounts allow a full year.');
   }
 }).catch(failed);
 </script>

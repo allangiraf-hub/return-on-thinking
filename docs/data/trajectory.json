@@ -20,6 +20,14 @@
    "F": 0.8046211054401303,
    "stage": "ponzi",
    "color": "#E24B4A",
+   "gap_usd": 10177226790.0,
+   "gap_share": 0.0643110665858836,
+   "gap_large_usd": 9894000000.0,
+   "gap_specialist_usd": 283226790.0,
+   "gap_direction": {
+    "large": "holding steady",
+    "specialist": "slowing"
+   },
    "ai_revenue_usd": 0.0,
    "user_cost_usd": 61926600709.31423,
    "K_total_usd": 316361451349.0311,
@@ -45,6 +53,14 @@
    "F": 0.7625352750442707,
    "stage": "ponzi",
    "color": "#E24B4A",
+   "gap_usd": 312743000.0,
+   "gap_share": 0.0020150272920374094,
+   "gap_large_usd": 0.0,
+   "gap_specialist_usd": 312743000.0,
+   "gap_direction": {
+    "large": "slowing",
+    "specialist": "in retreat"
+   },
    "ai_revenue_usd": 0.0,
    "user_cost_usd": 64708880242.50293,
    "K_total_usd": 328805796177.62714,
@@ -70,6 +86,14 @@
    "F": 0.8412962064482266,
    "stage": "ponzi",
    "color": "#E24B4A",
+   "gap_usd": 364450000.0,
+   "gap_share": 0.0023894508782579304,
+   "gap_large_usd": 0.0,
+   "gap_specialist_usd": 364450000.0,
+   "gap_direction": {
+    "large": "slowing",
+    "specialist": "building on less cash"
+   },
    "ai_revenue_usd": 0.0,
    "user_cost_usd": 67274912394.965675,
    "K_total_usd": 342899225912.9974,
@@ -95,6 +119,14 @@
    "F": 0.8688036223012752,
    "stage": "ponzi",
    "color": "#E24B4A",
+   "gap_usd": 318401500.0,
+   "gap_share": 0.0020586860811574004,
+   "gap_large_usd": 0.0,
+   "gap_specialist_usd": 318401500.0,
+   "gap_direction": {
+    "large": "paying its way",
+    "specialist": "slowing"
+   },
    "ai_revenue_usd": 0.0,
    "user_cost_usd": 71907033639.45117,
    "K_total_usd": 362995572081.61383,
@@ -120,6 +152,14 @@
    "F": 0.8453706499723808,
    "stage": "ponzi",
    "color": "#E24B4A",
+   "gap_usd": 502486500.0,
+   "gap_share": 0.0030609919022405617,
+   "gap_large_usd": 0.0,
+   "gap_specialist_usd": 502486500.0,
+   "gap_direction": {
+    "large": "paying its way",
+    "specialist": "building on less cash"
+   },
    "ai_revenue_usd": 0.0,
    "user_cost_usd": 76322230472.9211,
    "K_total_usd": 383739372660.8725,
@@ -145,6 +185,14 @@
    "F": 0.8957716095141782,
    "stage": "ponzi",
    "color": "#E24B4A",
+   "gap_usd": 613129501.0,
+   "gap_share": 0.003319830771281599,
+   "gap_large_usd": 0.0,
+   "gap_specialist_usd": 613129501.0,
+   "gap_direction": {
+    "large": "building faster than cash",
+    "specialist": "building faster than cash"
+   },
    "ai_revenue_usd": 0.0,
    "user_cost_usd": 81745177828.82976,
    "K_total_usd": 410495749861.46967,
@@ -170,6 +218,14 @@
    "F": 0.7104619536160398,
    "stage": "speculative",
    "color": "#BA7517",
+   "gap_usd": 6566105000.0,
+   "gap_share": 0.03039557415682769,
+   "gap_large_usd": 0.0,
+   "gap_specialist_usd": 6566105000.0,
+   "gap_direction": {
+    "large": "building faster than cash",
+    "specialist": "building on less cash"
+   },
    "ai_revenue_usd": 0.0,
    "user_cost_usd": 87278360119.50462,
    "K_total_usd": 439720771566.19525,
@@ -195,6 +251,14 @@
    "F": 0.717340226316232,
    "stage": "speculative",
    "color": "#BA7517",
+   "gap_usd": 7298517000.0,
+   "gap_share": 0.02929982031036051,
+   "gap_large_usd": 0.0,
+   "gap_specialist_usd": 7298517000.0,
+   "gap_direction": {
+    "large": "paying its way",
+    "specialist": "building faster than cash"
+   },
    "ai_revenue_usd": 0.0,
    "user_cost_usd": 94665793487.90863,
    "K_total_usd": 477224547782.8641,
@@ -208,21 +272,29 @@
    "quarter": "2025-Q1",
    "asof": "2025-03-31",
    "cp": [
-    0.029916172861465105,
-    0.06459365862220728,
-    0.1255884225490481
+    0.029872699643602816,
+    0.06451331627267645,
+    0.12539543441665885
    ],
    "cs10": [
-    0.18844695589995283,
-    1.3199767407769456,
-    7.29049514967918
+    0.18821669614910652,
+    1.3185965753928994,
+    7.281061356394374
    ],
    "F": 0.8974644950799319,
    "stage": "ponzi",
    "color": "#E24B4A",
+   "gap_usd": 9290769000.0,
+   "gap_share": 0.03305089207284633,
+   "gap_large_usd": 0.0,
+   "gap_specialist_usd": 9290769000.0,
+   "gap_direction": {
+    "large": "building faster than cash",
+    "specialist": "building on less cash"
+   },
    "ai_revenue_usd": 13000000000.0,
-   "user_cost_usd": 100629073172.90898,
-   "K_total_usd": 513588584132.56744,
+   "user_cost_usd": 100754392667.19215,
+   "K_total_usd": 514107708671.0839,
    "calls": {
     "cp": null,
     "cs10": null,
@@ -233,21 +305,29 @@
    "quarter": "2025-Q2",
    "asof": "2025-06-30",
    "cp": [
-    0.03718817644416476,
-    0.09910344664822973,
-    0.22759253676858773
+    0.037099535552267304,
+    0.09889133966384485,
+    0.22698849931280407
    ],
    "cs10": [
-    0.16970184363216081,
-    1.2030795662827514,
-    6.650616684162697
+    0.1693620910378246,
+    1.2009168424680676,
+    6.635765275038691
    ],
-   "F": 0.9159389605939671,
+   "F": 0.9273090767905015,
    "stage": "ponzi",
    "color": "#E24B4A",
+   "gap_usd": 13158346923.0,
+   "gap_share": 0.04052206205541105,
+   "gap_large_usd": 548000000.0,
+   "gap_specialist_usd": 12610346923.0,
+   "gap_direction": {
+    "large": "building faster than cash",
+    "specialist": "building on less cash"
+   },
    "ai_revenue_usd": 21861580000.0,
-   "user_cost_usd": 110296769382.79578,
-   "K_total_usd": 561579679373.0034,
+   "user_cost_usd": 110533339290.94652,
+   "K_total_usd": 562562719310.7076,
    "calls": {
     "cp": "up",
     "cs10": null,
@@ -258,21 +338,29 @@
    "quarter": "2025-Q3",
    "asof": "2025-09-30",
    "cp": [
-    0.04382045503627062,
-    0.11344791723519289,
-    0.25363245555655806
+    0.043742253208840016,
+    0.11326043725978695,
+    0.2531142934128887
    ],
    "cs10": [
-    0.1530956298528146,
-    1.0950519083827677,
-    6.055759166592818
+    0.15286723374394287,
+    1.0935394117277268,
+    6.045401626994931
    ],
-   "F": 0.8235940257604402,
+   "F": 0.8537404195754433,
    "stage": "ponzi",
    "color": "#E24B4A",
+   "gap_usd": 19798970924.0,
+   "gap_share": 0.05331217507634067,
+   "gap_large_usd": 6279000000.0,
+   "gap_specialist_usd": 13519970924.0,
+   "gap_direction": {
+    "large": "paying its way",
+    "specialist": "building faster than cash"
+   },
    "ai_revenue_usd": 27361561000.0,
-   "user_cost_usd": 120590847618.98177,
-   "K_total_usd": 613606629320.6954,
+   "user_cost_usd": 120790461620.94725,
+   "K_total_usd": 614548411561.7771,
    "calls": {
     "cp": null,
     "cs10": null,
@@ -283,21 +371,29 @@
    "quarter": "2025-Q4",
    "asof": "2025-12-31",
    "cp": [
-    0.040636399048963504,
-    0.10679177455769108,
-    0.23847260641965803
+    0.04057387199024401,
+    0.10662027358181678,
+    0.23799249426381075
    ],
    "cs10": [
-    0.13648090203558494,
-    0.9942517158927308,
-    5.502850820794249
+    0.13630388239409696,
+    0.9929038885582931,
+    5.493476875987068
    ],
-   "F": 0.740597967032836,
-   "stage": "speculative",
-   "color": "#BA7517",
+   "F": 0.7780390281334716,
+   "stage": "ponzi",
+   "color": "#E24B4A",
+   "gap_usd": 29370397924.0,
+   "gap_share": 0.06846818464505268,
+   "gap_large_usd": 13348000000.0,
+   "gap_specialist_usd": 16022397924.0,
+   "gap_direction": {
+    "large": "building faster than cash",
+    "specialist": "building faster than cash"
+   },
    "ai_revenue_usd": 28650844000.0,
-   "user_cost_usd": 134143496157.1981,
-   "K_total_usd": 684349070148.4908,
+   "user_cost_usd": 134359268821.4888,
+   "K_total_usd": 685251739464.4806,
    "calls": {
     "cp": null,
     "cs10": null,
@@ -308,21 +404,29 @@
    "quarter": "2026-Q1",
    "asof": "2026-03-31",
    "cp": [
-    0.05223371536983979,
-    0.1561755132619986,
-    0.3756444227416206
+    0.05217602686674698,
+    0.15598579472138221,
+    0.3750736296798814
    ],
    "cs10": [
-    0.1204617594387672,
-    0.890833166700759,
-    4.926970447003441
+    0.12034875064915608,
+    0.8899159082170587,
+    4.92061041358988
    ],
-   "F": 0.7072883597765545,
+   "F": 0.6698647743648375,
    "stage": "speculative",
    "color": "#BA7517",
+   "gap_usd": 50734909405.0,
+   "gap_share": 0.09970387956697041,
+   "gap_large_usd": 26990000000.0,
+   "gap_specialist_usd": 23744909405.0,
+   "gap_direction": {
+    "large": "building faster than cash",
+    "specialist": "building faster than cash"
+   },
    "ai_revenue_usd": 46960242000.0,
-   "user_cost_usd": 150344445871.0372,
-   "K_total_usd": 772252305441.3137,
+   "user_cost_usd": 150527303091.53845,
+   "K_total_usd": 773117891002.282,
    "calls": {
     "cp": "up",
     "cs10": null,
@@ -333,21 +437,29 @@
    "quarter": "2026-Q2",
    "asof": "2026-06-30",
    "cp": [
-    0.10072556466749462,
-    0.2691902826160819,
-    0.5933586225372788
+    0.10063790703214133,
+    0.2689083613558571,
+    0.5925757804986265
    ],
    "cs10": [
-    0.10423111866514634,
-    0.7825667993148598,
-    4.3257286334848715
+    0.10415376310232802,
+    0.7818678239672633,
+    4.320846941693066
    ],
    "F": 0.6734749126940038,
    "stage": "speculative",
    "color": "#BA7517",
+   "gap_usd": 72855913481.0,
+   "gap_share": 0.12041999585048026,
+   "gap_large_usd": 39404000000.0,
+   "gap_specialist_usd": 33451913481.0,
+   "gap_direction": {
+    "large": "building faster than cash",
+    "specialist": "building faster than cash"
+   },
    "ai_revenue_usd": 92712582000.0,
-   "user_cost_usd": 172206405630.59683,
-   "K_total_usd": 877159527343.635,
+   "user_cost_usd": 172386945375.2495,
+   "K_total_usd": 877989948983.8684,
    "calls": {
     "cp": "up",
     "cs10": null,
@@ -358,21 +470,29 @@
    "quarter": "2026-Q3",
    "asof": "2026-09-30",
    "cp": [
-    0.0990844358665482,
-    0.2652748557311648,
-    0.5797039998653544
+    0.09901954415358044,
+    0.26504743373617196,
+    0.579075087496531
    ],
    "cs10": [
-    0.08541951637848214,
-    0.6454059550256673,
-    3.553592354704411
+    0.08537164324758313,
+    0.6449330278163862,
+    3.550286726328026
    ],
    "F": 0.8934778837564273,
    "stage": "ponzi",
    "color": "#E24B4A",
+   "gap_usd": 155239469481.0,
+   "gap_share": 0.20714359130526339,
+   "gap_large_usd": 96428000000.0,
+   "gap_specialist_usd": 58811469481.0,
+   "gap_direction": {
+    "large": "building faster than cash",
+    "specialist": "building on less cash"
+   },
    "ai_revenue_usd": 111027270000.0,
-   "user_cost_usd": 209268363739.15024,
-   "K_total_usd": 1020611967681.3651,
+   "user_cost_usd": 209447924914.67105,
+   "K_total_usd": 1021409041825.1362,
    "calls": {
     "cp": null,
     "cs10": null,
@@ -383,21 +503,29 @@
    "quarter": "2026-Q4",
    "asof": "2026-12-28",
    "cp": [
-    0.09764013764793501,
-    0.263783833689371,
-    0.5790508901469162
+    0.09757760772561709,
+    0.2635621601323549,
+    0.5784346258367429
    ],
    "cs10": [
-    0.08428335345835061,
-    0.639783825953826,
-    3.526859639579458
+    0.08423700471927276,
+    0.6393228472442479,
+    3.5236316562736874
    ],
    "F": 0.8934778837564273,
    "stage": "ponzi",
    "color": "#E24B4A",
+   "gap_usd": 169182469481.0,
+   "gap_share": 0.22022622528559033,
+   "gap_large_usd": 110371000000.0,
+   "gap_specialist_usd": 58811469481.0,
+   "gap_direction": {
+    "large": "building faster than cash",
+    "specialist": "building on less cash"
+   },
    "ai_revenue_usd": 111722450000.0,
-   "user_cost_usd": 211768948152.3784,
-   "K_total_usd": 1040873117592.4884,
+   "user_cost_usd": 211947060124.06247,
+   "K_total_usd": 1041670191736.2595,
    "provisional": true,
    "calls": {
     "cp": null,

@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
-<title>Fragility — The Return on Thinking</title>
-<meta name="description" content="How far the AI build leans on outside money, and where.">
+<title>The funding gap — The Return on Thinking</title>
+<meta name="description" content="What the AI builders spend beyond the cash they earn, and who can still pay.">
 <meta name="author" content="Allan Pedersen">
 <link rel="canonical" href="https://returns.priceofthinking.com/fragility.html">
-<meta property="og:title" content="Fragility">
-<meta property="og:description" content="How far the AI build leans on outside money, and where.">
+<meta property="og:title" content="The funding gap">
+<meta property="og:description" content="What the AI builders spend beyond the cash they earn, and who can still pay.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://returns.priceofthinking.com/fragility.html">
 <meta property="og:image" content="https://priceofthinking.com/images/og.png">
@@ -24,29 +24,37 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="head is-book">
 <div class="head__top"><a href="index.html">The Return on Thinking</a><a href="https://priceofthinking.com/">The book</a></div>
-<h1>Fragility: whose money burns if it goes wrong?</h1>
+<h1>The funding gap: whose money burns if it goes wrong?</h1>
 </header>
 <main id="main">
 <div class="text">
-<p>The question is not how much is borrowed, but where the borrowing sits. At the centre, among the largest cloud companies, most still pay from their own cash flow, but not all of them. Fragility gathers at the edge, among the young cloud companies known as neoclouds. In every past crisis the financing was the part that moved fast.</p>
+<p>When a company builds faster than it earns, someone else’s money fills the gap: lenders, new shareholders, or customers who pay in advance. That is the money at risk if the boom goes wrong. This page adds up the gap, company by company, from filed accounts.</p>
 <p class="small" id="meta">Loading the latest numbers.</p>
 <noscript><p class="small">The numbers and charts on this page are drawn from the published data by a script, which your browser has turned off. The same data is in the <a href="https://github.com/allangiraf-hub/return-on-thinking/tree/main/docs/data">repository</a>.</p></noscript>
 
-<section><h2>The index</h2><p class="num" id="f">&nbsp;</p>
-<div id="fbar"></div>
-<p id="fn" style="margin-top:1.5rem"></p></section>
-<section><h2>How to read a fall</h2>
-<p>The index measures how much of the build leans on outside money, not how close a crash is. It can fall for a bad reason. If lenders withdraw and companies are forced to cut back, the shortfall shrinks and the index drops. Money that customers pay in advance also counts as cash flow, and lowers it. Read it beside the spending in the table below.</p></section>
+<section><h2>The gap</h2><p class="num" id="gap">&nbsp;</p>
+<p id="gapn"></p>
+<figure class="fig"><p class="fig__title">Spending beyond own cash, past four quarters</p><div id="gapline"></div>
+<figcaption>Starts when CoreWeave’s accounts allow a full year. Nebius joins in mid-2025.</figcaption></figure></section>
+<section><h2>Is it growing?</h2>
+<p id="dir"></p>
+<figure class="fig"><p class="fig__title">The five large companies, latest quarter</p><div id="qbars"></div></figure>
+<p>If spending and own cash both fall, the gap shrinks because the money has run out. The page would then say “in retreat”, and a smaller gap would not be good news. US shale companies’ accounts showed exactly that from early 2015, when the oil boom ended. The words confirm a bust; they do not predict one.</p></section>
 <section><h2>Firm by firm</h2>
-<p>Capital spending over the past year, divided by operating cash flow. Above 100%, the build takes more than the whole company generates.</p>
-<div class="table-wrap table-wrap--text" tabindex="0" role="region" aria-label="Capital spending against cash flow by company"><table id="f1"><thead><tr><th scope="col">Company</th><th scope="col" class="n">Capital spending</th><th scope="col" class="n">Cash flow</th><th scope="col" class="n">Ratio</th></tr></thead><tbody></tbody></table></div>
-<p class="small">Trailing four quarters. The five largest cloud companies come first, then the neoclouds. Sources: SEC EDGAR XBRL; Financial Modeling Prep for Nebius, for IREN’s capital spending and for early quarters missing from EDGAR.</p></section>
+<p id="cover"></p>
+<div class="table-wrap table-wrap--text" tabindex="0" role="region" aria-label="Capital spending against own cash by company"><table id="f1"><thead><tr><th scope="col">Company</th><th scope="col" class="n">Capital spending</th><th scope="col" class="n">Own cash</th><th scope="col" class="n">Gap</th></tr></thead><tbody></tbody></table></div>
+<p class="small" id="asof"></p></section>
+<section><h2>Customers who pay in advance</h2>
+<p id="adv"></p>
+<p>This money can go back. Oracle says about $13.3bn of its prepayments will be refunded, because of steps it took after new US rules in November 2026 (<a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm">quarterly report</a>).</p></section>
+<section><h2>What it leaves out</h2>
+<p>The gap shows the need for outside money, not how close a crash is. All capital spending counts, including Amazon’s warehouses. Leases, dividends and share buybacks do not. <span id="cushion"></span></p></section>
 <section><h2>The deal ledger</h2>
-<p>Every externally financed arrangement: one row, one primary document. Deals reported only in the press are left out until a primary source is found; their absence is itself a finding.</p>
+<p>Every externally financed arrangement: one row, one primary document. Deals reported only in the press are left out until a primary source is found; their absence is itself a finding. We give no totals for now: some rows are bank loans backed by a supplier’s guarantee, and some are whole funding rounds in which a supplier took only a part. They are being sorted.</p>
 <details id="deals"><summary id="dealsum">The deals</summary>
 <div class="table-wrap" tabindex="0" role="region" aria-label="The deal ledger"><table id="ledger"><thead><tr><th scope="col">Deal</th><th scope="col" class="n">Amount</th><th scope="col">Type</th><th scope="col">Where</th><th scope="col">Announced</th></tr></thead><tbody></tbody></table></div>
 <p class="small">F3 is credit-like finance to the owners of computing. F4 is vendor or circular capital; “circular” marks money that comes back to the party that provided it. Each deal links to its primary document.</p></details></section>
-<p class="small">The index is the weakest link, either the filed borrowing at the edge or the off-balance-sheet ledger, plus an allowance for circular deals. Below 33% is hedge finance, up to 75% speculative, above that Ponzi, in Hyman Minsky’s terms. © Allan Pedersen.</p>
+<p class="small">Until December 2026 this page showed a fragility index and a stage named after Hyman Minsky. The index could fall for bad reasons, and Minsky’s stages compare income with debt payments, which we do not collect. <a href="methodology.html">How the numbers are made</a>. © Allan Pedersen.</p>
 </div>
 <nav class="field is-essay" aria-label="Other pages"><ul class="rows" role="list">
 <li><a class="row" href="earnings.html"><span class="row__t">Earnings: does it pay for itself?</span></a></li>
@@ -58,15 +66,29 @@
 </main>
 <script src="charts.js"></script>
 <script>
-Promise.all([load('dials'), load('ticker'), load('detail')]).then(([d, t, x]) => {
-  const f = d.fragility_f, c = f.components;
-  byId('meta').textContent = 'Assembled ' + day(d.generated_at) + ', for ' + quarter(d.quarter) + '. Methodology ' + (d.methodology_version || 'v5') + '.';
-  byId('f').textContent = pct(f.F) + ', ' + stage(f.stage);
-  scale('fbar', f.F);
-  byId('fn').textContent = 'The largest cloud companies cannot pay for ' + pct(c.centre_external_share) + ' of their build from their own cash flow, the neoclouds for ' + pct(c.edge_external_share) + '. Each company’s shortfall is counted; one company’s surplus does not hide another’s. Off-balance-sheet borrowing in the ledger adds up to ' + pct(c.off_balance_ledger_intensity) + ' of AI capital spending, counting what has been drawn. The index takes the largest of these and adds ' + Math.round(c.circularity_bonus_applied * 100) + ' points for ' + c.circularity_flags + ' open circular deals. The ledger holds ' + bn(c.ledger_debt_like_usd) + ' of drawn debt-like finance; ' + bn(c.ledger_off_balance_debt_usd) + ' drawn off the balance sheet, out of ' + bn(c.ledger_off_balance_committed_usd) + ' committed; and ' + bn(c.ledger_equity_usd) + ' of circular equity. The drawn amounts are coarse estimates.';
-  const bn1 = v => Math.abs(v) < 1e10 ? (v < 0 ? '−' : '') + '$' + (Math.abs(v) / 1e9).toFixed(1) + 'bn' : bn(v);
-  byId('f1').tBodies[0].innerHTML = (t.financing_f1 || []).sort((a, b) => (a.bucket > b.bucket) - (a.bucket < b.bucket) || (b.capex_share_of_ocf ?? Infinity) - (a.capex_share_of_ocf ?? Infinity))
-    .map(r => '<tr><td>' + esc(NAMES[r.ticker] || r.ticker) + '</td><td class="n">' + bn1(r.capex_t4q_usd) + '</td><td class="n">' + bn1(r.ocf_t4q_usd) + '</td><td class="n">' + (r.capex_share_of_ocf == null ? 'no cash flow' : Math.round(100 * r.capex_share_of_ocf).toLocaleString('en-GB') + '%') + '</td></tr>').join('');
+Promise.all([load('dials'), load('trajectory'), load('detail')]).then(([d, tj, x]) => {
+  const g = d.funding_gap, a = g.groups.large, b = g.groups.specialist, name = f => NAMES[f.ticker] || f.ticker;
+  const list = q => q.length < 2 ? q.join('') : q.slice(0, -1).join(', ') + ' and ' + q[q.length - 1];
+  const bn1 = v => { const n = Math.abs(v) / 1e9, s = n < 0.05 ? '0' : n < 10 ? n.toFixed(1) : Math.round(n).toLocaleString('en-GB'); return (v < 0 && s !== '0' ? '−' : '') + '$' + s + 'bn'; };
+  byId('meta').textContent = 'Assembled ' + day(d.generated_at) + ', for ' + quarter(d.quarter) + '. Methodology ' + (d.methodology_version || 'v6') + '.';
+  byId('gap').textContent = bn(g.gap_usd);
+  byId('gapn').textContent = 'Over the past year the nine builders spent ' + bn(g.gap_usd) + ' beyond the cash they earned, ' + pct(g.share_of_spending) + ' of their capital spending. ' + bn(a.gap_usd) + ' of it is at the five large companies and ' + bn(b.gap_usd) + ' at the four young cloud companies. One company’s surplus does not hide another’s shortfall. Counting customers’ advance payments as earned, the gap would be ' + bn(g.gap_before_advances_usd) + '.';
+  const S = tj.series.filter(p => p.quarter >= '2024-Q3');
+  trajectory('gapline', S, 'gap_usd', 0, 'Funding gap over the past year', bn, null, true);
+  const move = q => 'Capital spending was ' + bn1(q.spending_usd) + ', against ' + bn1(q.spending_year_ago_usd) + ' a year earlier. Own cash was ' + bn1(q.own_cash_usd) + ', against ' + bn1(q.own_cash_year_ago_usd) + '.';
+  byId('dir').textContent = 'In their latest quarter the five large companies were ' + a.direction + '. ' + move(a.quarter) + ' The young cloud companies were ' + b.direction + '. ' + move(b.quarter);
+  bars('qbars', [
+    { label: 'Capital spending', value: a.quarter.spending_usd, text: bn(a.quarter.spending_usd), colour: ORANGE },
+    { label: 'Own cash', value: Math.max(0, a.quarter.own_cash_usd), text: bn(a.quarter.own_cash_usd), colour: INK },
+  ], 'Capital spending ' + bn(a.quarter.spending_usd) + ', own cash ' + bn(a.quarter.own_cash_usd));
+  const all = g.firms.filter(f => f.covers === 'all'), near = g.firms.filter(f => Math.abs(f.own_cash_usd / f.spending_usd - 1) < .15);
+  byId('cover').textContent = 'Own cash is operating cash flow, less the rise in customers’ advance payments. Over the past year it covered all the capital spending of ' + (all.length ? list(all.map(name)) : 'none of them') + ', who make up ' + pct(g.covered.all) + ' of the total.' + (near.length ? ' Within 15% of the line: ' + list(near.map(name)) + '.' : '');
+  byId('f1').tBodies[0].innerHTML = g.firms.slice().sort((p, q) => (p.group > q.group) - (p.group < q.group) || q.spending_usd - p.spending_usd)
+    .map(f => '<tr><td>' + esc(name(f)) + '</td><td class="n">' + bn1(f.spending_usd) + '</td><td class="n">' + bn1(f.own_cash_usd) + '</td><td class="n">' + (f.gap_usd ? bn1(f.gap_usd) : 'none') + '</td></tr>').join('');
+  byId('asof').textContent = 'Four quarters to the latest filing, between ' + month(g.firms.map(f => f.to).sort()[0]) + ' and ' + month(g.firms.map(f => f.to).sort().pop()) + '. Sources: company filings through SEC EDGAR and Financial Modeling Prep, and quarters read by hand from filings of Nebius and Oracle.';
+  const adv = g.firms.filter(f => f.advances_usd > 1e9).sort((p, q) => q.advances_usd - p.advances_usd);
+  byId('adv').textContent = 'Money received before the service is delivered counts in operating cash flow, but it is a form of finance. Over the past year these balances rose by ' + list(adv.map(f => bn1(f.advances_usd) + ' at ' + name(f))) + '. Part of that is ordinary: Microsoft’s customers have long paid for software a year ahead. We take all of it out.';
+  byId('cushion').textContent = 'The five large companies hold ' + bn(a.cash_usd) + ' in cash and owe ' + bn(a.debt_usd) + ', leases included; the four young ones hold ' + bn(b.cash_usd) + ' and owe ' + bn(b.debt_usd) + '.';
   const L = (x.ledger || []).slice().sort((a, b) => b.announced_date < a.announced_date ? -1 : 1);
   const money = v => v < 1e9 ? '$' + Math.round(v / 1e6) + 'm' : '$' + (v / 1e9).toFixed(1) + 'bn';
   byId('dealsum').textContent = 'All ' + L.length + ' deals, newest first';

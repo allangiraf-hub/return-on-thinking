@@ -11,7 +11,9 @@ What actually varies historically, and how sourced:
   - Cp numerator (AI revenue): the most recent figure a firm had STATED on an
     earnings call as of that quarter (data/curated/ai_revenue.csv, call_date
     filter). Zero before any firm disclosed AI revenue - an honest "switch-on".
-  - F: trailing-4q capex vs operating cash flow per tier, truncated at quarter-end.
+  - Funding gap (v6): trailing-4q capex beyond own cash, firm by firm, truncated at
+    quarter-end. No calls are marked on it: it is an amount, not an estimate with a band.
+  - F: the old fragility index, kept in the data for two quarters.
   - Cs numerator: the structural productivity-value flow (employment x wage x
     usage x effect x adoption x appropriability) is a forward PROJECTION and does
     not have a quarterly history; it is held at its assumption value, so only Cs's
@@ -32,6 +34,7 @@ import pandas as pd
 from .config import SITE_DATA
 from .dials import cp_band, cs_band
 from .fragility import fragility
+from .gap import funding_gap
 
 
 def _quarter_ends(start: str, end: str) -> list[pd.Timestamp]:
@@ -42,6 +45,7 @@ def _point(asof: pd.Timestamp) -> dict:
     cp = cp_band(asof=asof)
     cs = cs_band(asof=asof)
     frag = fragility(asof=asof)
+    gap = funding_gap(asof=asof)
     cs10 = {k: cs["cs"][k]["h10"] for k in ("low", "mid", "high")}
     q = f"{asof.year}-Q{(asof.month - 1)//3 + 1}"
     return {
@@ -50,6 +54,9 @@ def _point(asof: pd.Timestamp) -> dict:
         "cp": [cp["cp_low"], cp["cp_mid"], cp["cp_high"]],
         "cs10": [cs10["low"], cs10["mid"], cs10["high"]],
         "F": frag["F"], "stage": frag["stage"], "color": frag["color"],
+        "gap_usd": gap["gap_usd"], "gap_share": gap["share_of_spending"],
+        "gap_large_usd": gap["groups"]["large"]["gap_usd"], "gap_specialist_usd": gap["groups"]["specialist"]["gap_usd"],
+        "gap_direction": {g: v["direction"] for g, v in gap["groups"].items()},
         "ai_revenue_usd": cp["realized_ai_revenue_usd"],
         "user_cost_usd": cp["user_cost_mid_usd"],
         "K_total_usd": cp["K_total_mid_usd"],

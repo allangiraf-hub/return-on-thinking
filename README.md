@@ -10,7 +10,7 @@ Three measured dials and a map, from public primary sources, free to everyone.
 
 | Dial | Question | Cadence |
 |---|---|---|
-| Debt (F) | Whose money burns if it goes wrong - and where does the leverage sit? | weekly |
+| Funding gap | Whose money burns if it goes wrong - what do the builders spend beyond their own cash? | weekly |
 | Earnings (Cp) | Is the machinery paying for itself? Quasi-rents vs user cost, as a range | quarterly |
 | Benefit (Cs) | Is the world getting value even where investors aren't? | quarterly |
 
