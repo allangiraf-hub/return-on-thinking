@@ -35,7 +35,7 @@
 <section><h2>The gap</h2><p class="num" id="gap">&nbsp;</p>
 <p id="gapn"></p>
 <figure class="fig"><p class="fig__title">Spending beyond own cash, past four quarters</p><div id="gapline"></div>
-<figcaption>Starts when CoreWeave’s accounts allow a full year. Nebius joins in mid-2025.</figcaption></figure></section>
+<figcaption>Starts when CoreWeave’s accounts allow a full year. Nebius joins in mid-2025. The share is not a record: in mid-2022 the gap was $33bn, also 22% of spending, but almost all of it was Amazon’s, after its warehouse expansion.</figcaption></figure></section>
 <section><h2>Is it growing?</h2>
 <p id="dir"></p>
 <figure class="fig"><p class="fig__title">The five large companies, latest quarter</p><div id="qbars"></div></figure>
@@ -53,7 +53,7 @@
 <p id="supg"></p>
 <details><summary>Every item and its source</summary>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Supplier support, item by item"><table id="supd"><thead><tr><th scope="col">Supplier</th><th scope="col">For</th><th scope="col" class="n">Amount</th><th scope="col">What it is</th></tr></thead><tbody></tbody></table></div></details>
-<p class="small">From the suppliers’ latest reports and Anthropic’s prospectus. Do not add the columns: cash paid is gone, a promise may never be drawn, and a guarantee costs nothing unless the customer defaults. Nvidia’s cash includes stakes in companies that are not its customers. This site is built with Claude, which is made by Anthropic, one of the two laboratories.</p></section>
+<p class="small">From the suppliers’ latest reports and releases and Anthropic’s prospectus. Do not add the columns: cash paid is gone, a promise may never be drawn, and a guarantee costs nothing unless the customer defaults, and Broadcom’s only what the returned machines then fail to fetch. Nvidia’s cash includes stakes in companies that are not its customers; Microsoft’s part of Anthropic’s February round is not disclosed and is missing. This site is built with Claude, which is made by Anthropic, one of the two laboratories.</p></section>
 <section><h2>What it leaves out</h2>
 <p>The gap shows the need for outside money, not how close a crash is. All capital spending counts, including Amazon’s warehouses. Leases, dividends, share buybacks and stakes in customers do not. Amazon alone paid $60bn into OpenAI and Anthropic in the first nine months of 2026, on top of its capital spending. <span id="cushion"></span></p></section>
 <section><h2>The deal ledger</h2>
@@ -96,9 +96,9 @@ Promise.all([load('dials'), load('trajectory'), load('detail')]).then(([d, tj, x
   const adv = g.firms.filter(f => f.advances_usd > 1e9).sort((p, q) => q.advances_usd - p.advances_usd);
   byId('adv').textContent = 'Money received before the service is delivered counts in operating cash flow, but it is a form of finance. Over the past year these balances rose by ' + list(adv.map(f => bn1(f.advances_usd) + ' at ' + name(f))) + '. Part of that is ordinary: Microsoft’s customers have long paid for software a year ahead. We take all of it out.';
   byId('cushion').textContent = 'The five large companies hold ' + bn(a.cash_usd) + ' in cash and owe ' + bn(a.debt_usd) + ', leases included; the four young ones hold ' + bn(b.cash_usd) + ' and owe ' + bn(b.debt_usd) + '.';
-  const s = d.supplier_support, T = s.total, two = s.to_two_labs, z = v => v ? bn1(v) : 'none';
-  byId('supn').textContent = 'The companies that sell chips and computing also finance the customers who buy them. In 2026 they paid up to ' + bn(T.paid) + ' for shares, promised a further ' + bn(T.promised) + ' in shares and loans, and guaranteed customers’ rents, leases and debts up to ' + bn(T.guaranteed) + '.';
-  byId('supg').textContent = 'Of the guarantees, ' + bn(s.guaranteed_in_force_usd) + ' was in force or signed with landlords at the latest reports; the rest starts as sites and machines are delivered. At least ' + bn(two.guaranteed) + ' covers what OpenAI and Anthropic owe, and the two received at least ' + bn(two.paid) + ' of the cash. If one of them stopped paying, part of the loss would travel back to its suppliers.';
+  const s = d.supplier_support, T = s.total, two = s.to_two_labs, z = v => v ? bn1(v) : 'none', got = b => s.rows.filter(r => r.kind === 'equity_paid' && r.beneficiary === b).reduce((n, r) => n + r.amount_usd, 0);
+  byId('supn').textContent = 'The companies that sell chips and computing also finance the customers who buy them. In 2026 they paid about ' + bn(T.paid) + ' for shares, promised a further ' + bn(T.promised) + ' in shares and loans, and guaranteed customers’ rents, leases and debts up to ' + bn(T.guaranteed) + '.';
+  byId('supg').textContent = 'Of the guarantees, ' + bn(s.guaranteed_in_force_usd) + ' was in force or signed with landlords at the latest reports; the rest starts as sites and machines are delivered. At least ' + bn(two.guaranteed) + ' covers what OpenAI and Anthropic owe, and the two received at least ' + bn(two.paid) + ' of the cash: ' + bn(got('Anthropic')) + ' to Anthropic and ' + bn(got('OpenAI')) + ' to OpenAI. If one of them stopped paying, part of the loss would travel back to its suppliers.';
   byId('sup').tBodies[0].innerHTML = s.suppliers.slice().sort((p, q) => (q.paid + q.promised + q.guaranteed) - (p.paid + p.promised + p.guaranteed))
     .map(r => '<tr><td>' + esc(r.supplier) + '</td><td class="n">' + z(r.paid) + '</td><td class="n">' + z(r.promised) + '</td><td class="n">' + z(r.guaranteed) + '</td></tr>').join('');
   const kind = { equity_paid: 'Shares bought', equity_promised: 'Shares promised', loan_promised: 'Loan promised', guarantee: 'Guarantee' };

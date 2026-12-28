@@ -1,9 +1,10 @@
 supplier,kind,beneficiary,amount_usd,in_force_usd,as_of,source_url,note
 Nvidia,equity_paid,Several,58100000000,,2026-10-25,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm,"Purchases of equity securities, nine months from 26 January 2026 (cash flow statement). Includes stakes in companies that are not customers"
 Nvidia,equity_paid,Anthropic,10000000000,,2026-11-20,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,Private placement at the IPO
-Nvidia,equity_promised,Several,20000000000,,2026-10-25,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm,"Equity investment commitments, subject to contingencies; may include the Anthropic purchase of November"
+Nvidia,equity_promised,Several,20000000000,,2026-10-25,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm,"Equity investment commitments, subject to contingencies; may include the Anthropic purchase of November and the Meta one of October"
 Nvidia,guarantee,OpenAI,105000000000,0,2026-10-25,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm,"SB Energy leases, Ohio. A cap; each guarantee starts with its lease, the first scheduled for fiscal 2029"
 Nvidia,guarantee,Several,13000000000,13000000000,2026-10-25,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm,Neocloud leases 3.5 and power and GPU systems 9.5
+Nvidia,equity_paid,Meta,3000000000,,2026-10-27,https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Meta-to-Expand-Collaboration-on-Muse-and-Muse-Family-of-Models-Amid-Robust-Growth/default.aspx,"Announced part in Meta's share offering, after the date of Nvidia's quarterly report"
 Amazon,equity_paid,OpenAI,50000000000,,2026-09-30,https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm,"Series C preferred: 15.0 in Q1, 13.7 in Q2, 21.3 in Q3 2026"
 Amazon,equity_paid,Anthropic,10000000000,,2026-09-30,https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm,"Series G 5.0 and Series H 5.0, both Q2 2026"
 Amazon,equity_promised,Anthropic,15000000000,,2026-09-30,https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm,Facility released as Amazon delivers computing capacity

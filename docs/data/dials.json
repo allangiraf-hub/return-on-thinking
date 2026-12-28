@@ -282,7 +282,7 @@
  },
  "supplier_support": {
   "total": {
-   "paid": 165100000000.0,
+   "paid": 168100000000.0,
    "promised": 107800000000.0,
    "guaranteed": 274200000000.0
   },
@@ -331,7 +331,7 @@
    },
    {
     "supplier": "Nvidia",
-    "paid": 68100000000.0,
+    "paid": 71100000000.0,
     "promised": 20000000000.0,
     "guaranteed": 118000000000.0
    },
@@ -371,7 +371,7 @@
     "in_force_usd": null,
     "as_of": "2026-10-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
-    "note": "Equity investment commitments, subject to contingencies; may include the Anthropic purchase of November"
+    "note": "Equity investment commitments, subject to contingencies; may include the Anthropic purchase of November and the Meta one of October"
    },
    {
     "supplier": "Nvidia",
@@ -392,6 +392,16 @@
     "as_of": "2026-10-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
     "note": "Neocloud leases 3.5 and power and GPU systems 9.5"
+   },
+   {
+    "supplier": "Nvidia",
+    "kind": "equity_paid",
+    "beneficiary": "Meta",
+    "amount_usd": 3000000000,
+    "in_force_usd": null,
+    "as_of": "2026-10-27",
+    "source_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Meta-to-Expand-Collaboration-on-Muse-and-Muse-Family-of-Models-Amid-Robust-Growth/default.aspx",
+    "note": "Announced part in Meta's share offering, after the date of Nvidia's quarterly report"
    },
    {
     "supplier": "Amazon",
