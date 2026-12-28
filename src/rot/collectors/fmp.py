@@ -31,6 +31,8 @@ PATTERN = re.compile(
 MONEY = re.compile(r"\$\s?\d[\d,.]*\s*(billion|million|bn|mn|m\b|b\b)", re.I)
 
 FOREIGN_FILERS = {"NBIS"}  # no us-gaap XBRL; statements come via FMP
+STARTS = {"NBIS": "2024-07-01"}  # before this the ticker is Yandex N.V., a search company, not a neocloud
+GAP_FILL = {"APLD", "CRWV", "IREN"}  # young filers: EDGAR lacks some quarters; see seriesio.trailing_year
 
 
 def _key() -> str:
@@ -102,7 +104,7 @@ def run() -> list[str]:
         if dates:
             y, q = sorted(dates)[-1]
             append_hits(scan_transcript(firm.ticker, y, q))
-    for ticker in sorted(FOREIGN_FILERS | {"IREN"}):   # IREN: capex only, see seriesio.VENDOR_FIRST
+    for ticker in sorted(FOREIGN_FILERS | GAP_FILL):
         try:
             rows = _get("cash-flow-statement", symbol=ticker, period="quarter", limit=40)
         except requests.HTTPError:
@@ -114,7 +116,7 @@ def run() -> list[str]:
             rows = r.json()
         for concept, field in [("capex", "capitalExpenditure"), ("ocf", "operatingCashFlow"),
                                ("debt_issued", "netDebtIssuance")]:
-            if ticker not in FOREIGN_FILERS and concept != "capex":
+            if ticker not in FOREIGN_FILERS and concept == "debt_issued":
                 continue
             df = pd.DataFrame(
                 {
@@ -127,6 +129,7 @@ def run() -> list[str]:
             )
             # an operating cash flow of exactly zero is the vendor's blank for an unfiled quarter
             df = df[df["value"] != 0] if concept == "ocf" else df[df["value"] > 0]
+            df = df[df["date"] >= STARTS.get(ticker, "")]
             if not df.empty:
                 sid = f"fmp_{ticker.lower()}_{concept}_q"
                 write_series(sid, df)

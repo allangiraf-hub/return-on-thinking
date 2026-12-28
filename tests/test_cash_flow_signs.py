@@ -36,3 +36,18 @@ def test_trailing_year_needs_consecutive_quarters(monkeypatch, dates, ok):
 def test_no_firm_loses_its_burn_quarters():
     for sid in ("edgar_crwv_ocf_q", "edgar_apld_ocf_q", "fmp_nbis_ocf_q"):
         assert (seriesio.read_series(sid)["value"] < 0).any(), sid
+
+
+def test_edge_is_measured_at_every_past_quarter():
+    """F must never read zero at the edge merely because no neocloud had four quarters on file."""
+    from rot.fragility import _ext_share
+    from rot.universe import load_universe
+    uni = load_universe()
+    edge = uni[uni.bucket == "neocloud"].ticker.tolist()
+    for q in pd.date_range("2023-12-31", "2026-09-30", freq="QE"):
+        assert _ext_share(edge, asof=q) is not None, q
+
+
+def test_nebius_starts_after_yandex():
+    for c in ("capex", "ocf", "debt_issued"):
+        assert (seriesio.read_series(f"fmp_nbis_{c}_q")["date"] >= "2024-07-01").all()

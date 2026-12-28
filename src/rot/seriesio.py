@@ -84,12 +84,16 @@ def flow_series(ticker: str, concept: str, asof=None) -> pd.DataFrame | None:
 
 
 def trailing_year(ticker: str, concept: str, asof=None) -> float | None:
-    """Sum of the last four CONSECUTIVE quarters. Returns None when one is missing: summing the
-    last four rows whatever their dates is what hid cash-burn quarters until v5.3."""
-    df = flow_series(ticker, concept, asof)
-    if df is None or len(df) < 4:
-        return None
-    d = df.tail(4)
-    if (d["date"].iloc[-1] - d["date"].iloc[0]).days > 290:
-        return None
-    return float(d["value"].sum())
+    """Sum of the last four CONSECUTIVE quarters, from the first source that has them. Returns
+    None when none does: summing the last four rows whatever their dates is what hid cash-burn
+    quarters until v5.3."""
+    order = ("fmp", "edgar") if (ticker.upper(), concept) in VENDOR_FIRST else ("edgar", "fmp")
+    for src in order:
+        try:
+            df = read_series(f"{src}_{ticker.lower()}_{concept}_q").sort_values("date")
+        except FileNotFoundError:
+            continue
+        d = (df if asof is None else df[df["date"] <= pd.Timestamp(asof)]).tail(4)
+        if len(d) == 4 and (d["date"].iloc[-1] - d["date"].iloc[0]).days <= 290:
+            return float(d["value"].sum())
+    return None

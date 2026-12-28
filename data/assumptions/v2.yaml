@@ -5,7 +5,7 @@ version: 2
 status: active   # v2: population-consistent attribution, F max-aggregator, Cs banded appropriability (adversarial review 2026-06-13)
 # CHANGELOG 2026-12-28 (v5.3): no parameter changed. (1) Quarters of negative operating cash flow restored: the
 # collector dropped them (EDGAR) or flipped their sign (Nebius). Trailing-year sums now require four consecutive
-# quarters, and the debt weight uses the same trailing year as capex. (2) IREN capex now includes GPUs, which it
+# quarters, and the debt weight uses the same trailing year as capex. Nebius starts in July 2024 (Yandex before). (2) IREN capex now includes GPUs, which it
 # reports on a separate line. (3) The centre of F is no longer netted across firms. (4) Ecosystem band moved from
 # Exponential View's June figures ($110bn/$175bn) to December's ($212bn/$372bn). Back-series restated.
 # CHANGELOG 2026-12-28 (v5.2.2, data correction - no parameter changed): Nebius restored to the capital base. A

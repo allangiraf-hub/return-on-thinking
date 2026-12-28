@@ -1,0 +1,17 @@
+series_id,date,value,unit,source_url,retrieved_at,tier
+fmp_iren_ocf_q,2022-12-31,-3131500.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:54:52+00:00,T2
+fmp_iren_ocf_q,2023-03-31,5265000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:54:52+00:00,T2
+fmp_iren_ocf_q,2023-06-30,-71380000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:54:52+00:00,T2
+fmp_iren_ocf_q,2023-09-30,3875000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:54:52+00:00,T2
+fmp_iren_ocf_q,2023-12-31,17371000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:54:52+00:00,T2
+fmp_iren_ocf_q,2024-03-31,-102751000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:54:52+00:00,T2
+fmp_iren_ocf_q,2024-06-30,133723999.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:54:52+00:00,T2
+fmp_iren_ocf_q,2024-09-30,-3915000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:54:52+00:00,T2
+fmp_iren_ocf_q,2024-12-31,53556000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:54:52+00:00,T2
+fmp_iren_ocf_q,2025-03-31,93104000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:54:52+00:00,T2
+fmp_iren_ocf_q,2025-06-30,258755594.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:54:52+00:00,T2
+fmp_iren_ocf_q,2025-09-30,142353000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:54:52+00:00,T2
+fmp_iren_ocf_q,2025-12-31,71651000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:54:52+00:00,T2
+fmp_iren_ocf_q,2026-03-31,60549391.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:54:52+00:00,T2
+fmp_iren_ocf_q,2026-06-30,1811100000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:54:52+00:00,T2
+fmp_iren_ocf_q,2026-09-30,529000000.0,USD,https://financialmodelingprep.com/stable/cash-flow-statement?symbol=IREN,2026-12-28T11:54:52+00:00,T2
