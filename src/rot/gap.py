@@ -20,6 +20,7 @@ from .universe import load_universe
 FLAT = 0.05            # a move under 5% of last year's spending is "flat"
 NONE = 0.01            # own cash under 1% of spending counts as none
 STALE_DAYS = 365       # a firm that stops filing keeps its last figures for a year, then leaves
+NO_ADVANCES = {"META"}   # files no deferred-revenue line in its cash flow statement
 GROUPS = {"large": "hyperscaler", "specialist": "neocloud"}
 
 
@@ -52,7 +53,7 @@ def missing_advances(asof=None) -> list[str]:
     understates the gap, so the weekly run fails loudly until they are read into cash_flow_fill.csv."""
     asof = pd.Timestamp(asof) if asof is not None else pd.Timestamp.today().normalize()
     uni, out = load_universe(), []
-    for t in uni[uni.bucket.isin(GROUPS.values())].ticker:
+    for t in uni[uni.bucket.isin(GROUPS.values()) & ~uni.ticker.isin(NO_ADVANCES)].ticker:
         end = _latest(t, asof)
         have = quarters(t, "advances").index
         out += [f"{t} {q.date()}" for q in (end - pd.offsets.MonthEnd(3 * i) for i in range(4)) if q not in have] if end is not None else []
